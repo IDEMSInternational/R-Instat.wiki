@@ -345,11 +345,11 @@ have to help us improve R-Instat. There are several ways you can provide
 your feedback:
 
 1. For general feedback you can contact us via email at
-[*R-Instat@AfricanMathsInitiative.net*](mailto:rinstat@africanmathsinitiative.net).
+[R-Instat@AfricanMathsInitiative.net](mailto:rinstat@africanmathsinitiative.net).
 
-2. Our [*issues
-page*](https://github.com/africanmathsinitiative/R-Instat/issues) on our
-[*GitHub*](https://github.com/africanmathsinitiative/R-Instat/) account
+2. Our [issues
+page](https://github.com/africanmathsinitiative/R-Instat/issues) on our
+[GitHub](https://github.com/africanmathsinitiative/R-Instat/) account
 can be used to report specific bugs or suggestions and this is the most
 direct way to contact the development team. Note that our issues page is
 publicly visible to anyone. It can be accessed here:
