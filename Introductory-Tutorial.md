@@ -1,0 +1,363 @@
+**This document is still in draft form and not yet complete**
+
+## Introduction
+
+Welcome to this R-Instat introductory tutorial. R-Instat is free, menu
+driven statistics software powered by R. It is designed to exploit the
+power of the R statistical system, while simultaneously being as easy
+to use as other traditional point and click statistics software such
+as SPSS, though the use through a menu and dialog-based design.
+
+R-Instat is the first product developed under the African Data
+Initiative (ADI), a collaborative project aiming to support improved
+statistics and data literacy across Africa. The overall aim of the
+African Data Initiative project stretches beyond producing this
+software, however we believe R-Instat is an important first step in
+achieving change.
+
+The original target audiences for R-Instat were described in the
+[crowd funding campaign](https://chuffed.org/project/africandatainitiative) which
+launched the development. We claimed there was a need for statistics
+software that is easy to use, free and open source and encourages good
+statistical practices.
+
+The “Instat” in “R-Instat” refers to a software first developed in the
+1970s with similar aims and target audiences as R-Instat, and much of
+the philosophy of R-Instat is inspired by Instat. Instat included a
+special menu for the analysis of climatic data and R-Instat follows
+this tradition, as well as including another special menu for the
+analysis of public procurement data.
+
+We have thought carefully about the R packages we use, but we have had
+to sometimes deviate from ‘standard’ R code to achieve the
+functionality of R-Instat. The R code, with the package names, can be
+seen in R-Instat’s log window. R users might also find this feature
+useful, for example, to learn the syntax of the
+[ggplot2](http://ggplot2.org/) package, which R-Instat’s graphics
+dialogs use. We have made it easy to open the log file in an RStudio
+script window for users who would like to transition into managing and
+writing R scripts.
+
+We **strongly recommend** following the [installation instructions](https://github.com/africanmathsinitiative/R-Instat/wiki/Installation-Guide) when installing R-Instat.
+In this document, we focus on introducing you to using R-Instat.
+
+The ADI (R-Instat) Team
+[R-Instat@AfricanMathsInitiative.net](mailto:R-Instat@AfricanMathsInitiative.net)
+
+## Table of Contents
+
+## Running R-Instat for the first time
+
+Once you have installed R-Instat, it is time to open it!
+
+When R-Instat runs for the very first time, if you have not used R
+before, or an updated version has been installed, you may see the message box asking, **“Would you like to use
+a personal library instead?”.** Click **Yes** for the software to proceed
+to install the required R packages onto your computer into a folder in
+your documents.
+
+If you do not see this message box (and no errors appear) then you can
+assume the R packages installed correctly as it is likely you already
+had the necessary folder structures.
+
+> ![](media/image17.png){width="6.268055555555556in"
+height="3.4173917322834644in"}
+
+When any command is taking a bit longer to run (in this case installing
+packages), you will see the “Sorry for the wait” dialog box (below),
+just to let you know R-Instat is still running and hasn’t frozen.
+
+> ![](media/image17.png){width="3.2152777777777777in"
+height="2.446068460192476in"}
+
+After clicking yes, another message box may appear saying: “*Would you
+like to create a personal library”*. Please click **Yes** again to allow
+R to install packages to the specified folder.
+
+> ![](media/image18.png){width="3.9583333333333335in"
+> height="1.96875in"}
+
+The very first time you use R-Instat this may take several minutes, as
+many R packages will be installed. Please be patient! After your first
+use, this will be much faster as packages will already be installed.
+
+Once the waiting dialog has disappeared you are ready to start using
+R-Instat!
+
+## Exploring R-Instat
+
+This section provides an initial set of examples to help you become
+familiar with R-Instat and its general features.
+
+### 1. The Installation.
+
+We hope it went smoothly. Please tell us. Currently R-Instat is a
+Windows only software. Mac and Linux users could use a virtual Windows
+machine to install it. We plan to make a cross platform version of
+R-Instat in the future.
+
+Once installed and opened you should see the screen that looks like
+this:
+
+  Fig. 1: R-Instat main Interface
+  -----------------------------------------------------------------------
+  ![](media/image3.jpg){width="6.041666666666667in" height="3.28125in"}
+
+### 2. A first task - Importing data from the library
+
+Go to ***File ⇒ Open From Library***. Click on the ***From Package***
+dropdown and choose ***ggplot2***. Choose the first example,
+***diamonds*** as shown in Fig. 8. You should see that a second
+***Help*** button is now enabled, just below the list of datasets.
+Click on that button to get further information about the dataset.
+This help is shown in a window in a browser. (It is the example
+dataset used by Hadley Wickham, the author of ggplot2, for many of the
+examples in his own documentation.)
+
+  Fig. 8. Using a library dataset
+  ![](media/image21.png){width="3.5625in" height="3.25in"}
+
+  Fig. 8 The diamonds data
+  ![](media/image22.jpg){width="6.25in" height="2.8020833333333335in"}
+
+Now return to the dialog, *select the **diamonds** dataset again* and
+press ***OK***. The dataset should open as a second data frame in
+R-Instat. If you scroll to the bottom you will see it appears to have
+just 1000 rows.
+
+However, now return to the ***View*** menu, Fig. 6 and choose ***Data
+Frame Metadata*** and you will see, Fig. 8 that the data frame has 10
+columns and 53940 rows. The data you see is just a window onto part of
+that data frame which is stored in full in the background.
+
+Fig. 8 also shows the column metadata which provides details on each
+of the columns in this data frame. In Fig. 8 the windows for both the
+Data View and the Column metadata are tabbed, so you can easily see
+the data or the metadata for each of the two data frames.
+
+### 3. Some Graphs
+
+Go to ***Describe ⇒ One Variable ⇒ Graph**.* ***Right-click*** in the
+variables selector and choose the option to **Add All**. (Or you can
+just select all the columns and then click on ***Add***.
+
+  Fig. 9 Using the one-variable graph dialog
+  > ![](media/image23.png){width="3.3333333333333335in" height="2.910416666666667in"}
+
+In the dialog in Fig. 9 the radio button changes from ***Facets*** to
+***Combine Graph***. That is because the selected variables are of
+different data types. Some columns are categorical while others are
+numeric. Press ***OK*** to give the results also shown in Fig. 9.
+
+If you choose just numeric columns, or just categorical, in the dialog
+in Fig. 9, then you can use facets - where the y-scale is usually
+identical for each graph. You can also use the ***Graph Options***
+button, see Fig. 9, to give different graphs than box plots and bar
+charts.
+
+Try also ***Describe ⇒ One Variable ⇒ Summarise*** to provide
+numerical summaries that parallel the graphs given above, see Fig. 9a.
+
+  Fig. 9a Numerical summaries for each column of data
+  > ![](media/image25.png){width="3.09375in" height="3.1354166666666665in"}
+
+### 4. A more ambitious analysis
+
+Go to the ***Describe ⇒ Multivariate ⇒ Correlations*** dialog. Use the
+***diamonds*** data frame. Note that only numeric columns are
+available for this dialog.
+
+  Fig. 10 The Correlations dialog
+  ![](media/image27.png){width="2.7916666666666665in" height="2.8020833333333335in"}
+
+Now it depends on the speed of your computer. If it is good, then copy
+over all the columns, see Fig. 10. Otherwise just copy 3 more columns
+over. Then choose the ***Options button*** and select the ***Pairwise
+Plot***. Then press ***Return***.
+
+When you press ***OK*** you see a graph below.
+
+  ------------------------------------------------------------------------------------
+  Fig. 10a A pairwise plot – or table?
+  ![](media/image29.png){width="3.4414063867016624in" height="3.7610422134733157in"}
+  ------------------------------------------------------------------------------------
+
+We would, at this point, like you to reflect on whether Fig. 10 is a
+graph or a table. The fact that these ideas have merged is one reason
+we have chosen to distinguish between **Describe** and **Model** in
+our menus in R-Instat, rather than the more traditional **Graphics**
+and **Statistics**.
+
+### 5. Saving your data
+
+Before using a different data set we choose to save these data, so you
+could resume later. This uses the ***File ⇒ Save As*** dialog, Fig. 7.
+
+  Fig. 7 Saving a data file
+  ![](media/image19.jpg){width="2.8871358267716536in" height="2.1238713910761153in"}
+
+Fig. 7 shows you could choose to save the data file, or the log file,
+or the contents of the output window. Here choose just to ***Save Data
+As*** in Fig. 7 (this include the meta-data).
+
+In the resulting dialog, also shown in Fig. 7, click on the Browse
+button and choose where you want to save your data files. Give it the
+name data1. It will add the RDS extension, to signify it is saved as
+an R data file.
+
+Then click on OK, Fig. 7 to confirm the saving.
+
+### 6. A second data set
+
+### 7. Preparing data for analysis
+
+### 8. A third data set
+
+### Looking at the R commands
+
+We are aiming for R-Instat to be accessible for beginners to statistics
+packages - but we assume that some of you may have some familiarity with
+R already. If not, then read, but omit this next task.
+
+Go to ***View ⇒ Log Window***. Copy the contents from the top to at
+least the first line that says ***mosaic*** (as shown in the Fig 3).
+Then open R (or an R environment like RStudio) and paste the contents.
+You should get the same graph.
+
+  Fig. 3 Copying contents in log window
+  ![https://lh3.googleusercontent.com/tnYICMQy2n3zGPczAsWU5Uocq3gKHel-Y9WnD1YYwuPcKcNfSyqhZMR2PUe9AvS67Whw3xWfBegVI1qnfYTRzEClDwU9zfJWt9zGKVPHryJCECwZtm5IDCKUz6br1Afk8QHztPq1](media/image6.png){width="4.10494094488189in" height="3.096953193350831in"}
+
+We are keen to encourage more experienced users to consider starting an
+analysis in R-Instat and finishing in R if they need to.
+
+And, in addition, if things go wrong, you could try running the last
+commands in R, or send us the R code that was generated and didn't do
+what you wanted.
+
+### 12. Saving your data again
+
+If you have followed this exploration then you now have 3 unconnected
+data frames in R-Instat. An analysis will often have multiple data
+frames, but usually they will be connected, e.g. from a multilevel
+survey, or in situations with primary data together with another data
+frame containing summary values. Unconnected data would usually be in
+separate analyses.
+
+The most common situation is to save the current data so the analysis
+can be resumed on a later occasion.
+
+  Fig. 12 Saving or exporting data and other aspects of an analysis
+  ![](media/image35.jpg){width="3.0196741032370955in" height="2.690255905511811in"}
+
+Within R-Instat the data frames plus the associated metadata are
+stored in an “Instat object”. If you save graphs or models, then these
+are added, as further metadata, to their corresponding data frame and
+will also be saved.
+
+You may also wish to save the contents of the output window, or the
+log file of R commands, using the menu options shown in Fig. 12.
+
+An alternative is to export data, etc. This option is also shown in
+Fig. 12. The data from a single data frame can be saved, Fig. 12a, as
+an RDS file to use in R, or in a wide range of other formats such as
+Excel, csv, SPSS or Stata.
+
+  Fig. 12a Exporting data
+  ![](media/image37.jpg){width="3.046580271216098in" height="1.2569805336832895in"}
+
+## An R-Instat Snapshot
+
+We provide a short description of where we are, menu by menu, and
+where we are heading in future versions.
+
+a)  **File Menu** You should be able to import data from a wide range of
+    software, thanks to the **rio** R package, which is included for
+    import and export. As shown above, we have now resolved how to
+    import value labels from SPSS and Stata.
+
+b)  **Different sized files.** We are reasonably happy with the way long
+    datasets are handled. In previous versions we faced speed issues
+    and timeout errors which crashed R-Instat when using wide data
+    sets. From Version 0.4 we have a substantial speed improvement for
+    wide data sets. The introduction of a maximum columns to display
+    has largely eliminated the occurrence of timeout crashes.
+
+c)  **Spreadsheet Operations.** We are fairly happy with the way the
+    spreadsheet is working, including right click menus for users
+    familiar with spreadsheet packages. The speed of refreshing the
+    grid has significantly improved in this version. The spreadsheet
+    is just a window onto your data, the default is to display only
+    the first 1000 rows and 30 columns. This can be changed in the
+    options. We would like to add **paste** facilities in the
+    spreadsheet in future versions.
+
+d)  **Prepare menu** This is reasonably complete. There are good
+    facilities for calculating new columns, for dealing with numeric
+    and factors and also some for manipulating text and date columns.
+    Merging and stacking facilities have been enhanced for this
+    version. The dialogs for filtering, appending and unstacking data
+    are also there, and will be enhanced further. We can now cope with
+    labelled data (from SPSS or Stata, as described above), but have
+    yet to add facilities for multiple missing value codes.
+
+e)  **Prepare menu continued.** We also have dialogs to manage keys and
+    links between data frames and to manage R objects, e.g. graphs,
+    models, and filters. These will be enhanced in later versions
+
+f)  **Describe menu.** You can summarise data quite well, and we now
+    have some dialogs for tables with html output. We have spent a
+    long time on graphics and have recently managed to implement
+    facilities for the powerful ***themes*** component of ggplot2.
+    This is still to be improved further as will other ggplot
+    features, particularly adding to our list of available geoms..
+
+g)  **Model menu.** There is still a lot to be added here. We are happy
+    with the structure of the menu, but improvements are needed for
+    the output from the fitting, the range of models that can be
+    processed, and also the facilities for choosing and using the
+    models.
+
+h)  **Climatic menu.** A lot of work has been done on general facilities
+    which relate to climatic data, such as handling dates and
+    calculating and summarising columns. We have begun implementing
+    tailored products, such as the inventory plot dialog, start of the
+    rains and spells and many more are almost complete, such as
+    extremes.
+
+i)  **Procurement menu.** This is for the analysis of procurement data
+    to study corruption risks. It is currently tailored to the
+    procurement data available in the R-Instat library. An expansion
+    of these facilities will be in future versions.
+
+j)  **Help menu.** There is a lot to do here to have good help
+    facilities. We will also add tooltips in dialogs. We have started
+    to produce a series of short videos to explain a range of aspects
+    concerning the use of R-Instat which will be available to users.
+
+Now you are "on your own"! We hope you will enjoy playing with
+R-Instat and look forward to your reflections and feedback.
+
+## Feedback and reporting bugs
+
+R-Instat is still under active development with many improvements and
+new features planned for future versions. We appreciate feedback you can
+have to help us improve R-Instat. There are several ways you can provide
+your feedback:
+
+1. For general feedback you can contact us via email at
+[*R-Instat@AfricanMathsInitiative.net*](mailto:rinstat@africanmathsinitiative.net).
+
+2. Our [*issues
+page*](https://github.com/africanmathsinitiative/R-Instat/issues) on our
+[*GitHub*](https://github.com/africanmathsinitiative/R-Instat/) account
+can be used to report specific bugs or suggestions and this is the most
+direct way to contact the development team. Note that our issues page is
+publicly visible to anyone. It can be accessed here:
+<https://github.com/africanmathsinitiative/R-Instat/issues>. Click the
+green **New Issue** button on the right side to send your message.
+
+When reporting a bug or problem, it’s most helpful to us if you can be
+as specific as possible and detail how to reproduce the bug, pasting the
+R code from the log file and attaching data if possible.
+
+R-Instat Team, African Data Initiative
