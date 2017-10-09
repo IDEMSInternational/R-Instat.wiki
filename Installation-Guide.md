@@ -1,0 +1,182 @@
+## Downloading R-Instat
+Download R-Instat from this link: http://www.r-instat.org/Download
+
+R-Instat is currently a Windows only software for Windows 7 or later. Mac and Linux users could use R-Instat through a virtual Windows machines.
+
+## R-Instat Prerequisites
+
+R-Instat requires the following software to be installed:
+
+1.  *.NET Framework* minimum version 4.5
+
+2.  *R* minimum version 3.4.0
+
+3.  *Rtools* minimum version 3.3.0
+
+If you already have these software installed, the installer should detect them, otherwise it will install them automatically for you. No internet connection is required during the entire installation because they are all bundled in the installer.
+
+## Step by step installation
+
+1.  Browse to where you have saved the R-Instat installer
+
+2.  **Right click** and then click **Open** to run it
+
+3.  If the software determines that you are lacking any of the prerequisites mentioned above, it will prompt you to install them. Otherwise it will go straight to installing R-Instat (go to [step 15](#step15)). If prerequisites are missing, the following dialog box will appear. Click **Next** to continue.
+
+
+> ![](media/image1.png){width="5.15625in" height="4.03125in"}
+
+4.  The following dialog shows all the prerequisites that need to be
+    installed. In the case displayed below, none of the prerequisites
+    were detected so they have been checked to be installed. It is not
+    recommended to change the default check boxes. Click **Next** to
+    start installing the checked prerequisites.
+
+> ![](media/image2.png){width="5.15625in" height="4.03125in"}
+
+### Installing Microsoft .NET Framework. 
+
+5.  The installer will extract the Microsoft .NET Framework files to be
+    installed. At the end of the procedure, a dialog will be displayed
+    (see below). Check the **I have read and accept the licence terms**
+    option, and then click **Install.** At the end of the installation,
+    click on **Finish**. The installer will then start installing the
+    next prerequisites if any, in our case: R for Windows 3.4.0
+
+> ![netframework.png](media/image3.png){width="5.177083333333333in"
+> height="4.729166666666667in"}
+
+### Installing R for Windows 3.4.0
+
+6.  You will be first asked to choose the language you wish to use
+    during the installation. Select your preferred language and then
+    click **OK**
+
+> ![R1.png](media/image4.png){width="4.4111843832021in"
+height="2.3281255468066493in"}
+
+7.  Click **Next** on the following dialog
+
+> ![](media/image5.png){width="5.197916666666667in" height="4.03125in"}
+
+8.  The following dialog then displays the license, which you accept by
+    clicking **Next.**
+
+> ![](media/image6.png){width="5.197916666666667in" height="4.03125in"}
+
+9.  Then click **Next** again on the following dialog to accept the
+    default path for R installation
+
+> ![](media/image7.png){width="5.197916666666667in" height="4.03125in"}
+
+10.  The subsequent dialog shows user installation options. Click
+    **Next** without changing any settings as all the displayed
+    components are necessary for R-Instat to run. Warning: if you do not
+    select all at this stage, R-Instat will not run.
+
+> ![](media/image8.png){width="5.197916666666667in" height="4.03125in"}
+
+11.  On the Startup Options dialog, either accept defaults or choose to
+    customise. We recommend accepting the defaults in most case. Then
+    click **Next**.
+
+> ![](media/image9.png){width="5.197916666666667in" height="4.03125in"}
+
+12.  Again, we recommend leaving all the default settings on the Select
+    Start Menu Folder dialog and clicking **Next**
+
+> ![](media/image10.png){width="5.197916666666667in" height="4.03125in"}
+
+13.  On the Select Additional Tasks dialog shown below, you can choose
+    which shortcuts to create. **Save version number in registry** must
+    be checked for R-Instat to run. Click **Next**. This will then run
+    an installation of R for Windows 3.4.0, at the end of which you
+    click on **Finish**. The installer will then proceed to installing
+    the next prerequisite, if any: in our case, Rtools.
+
+> ![](media/image11.png){width="5.520833333333333in" height="4.40625in"}
+
+### Installing Rtools
+
+14.  Just like in installing R, select the language you want to use.
+    Click Next on all dialogs until you get to the Select Additional
+    Tasks dialog where you need to check the **Edit the System PATH.**
+    This is necessary to enable R-Instat to export data to Excel files.
+    If **Edit the System PATH.** is not checked during installation,
+    you will not be able to export data from R-Instat as an Excel file without reinstalling Rtools.
+
+> ![T6.png](media/image12.png){width="5.25in"
+> height="3.6770833333333335in"}
+
+All other dialogs displayed during the Rtools installation can remain
+unchanged. We recommend leaving all defaults settings except the one
+explained above. Then click on **Install** on the Ready to Install
+dialog shown below. The installation of Rtools can take several
+minutes. Once this is done, the R-Instat main installation will start
+automatically.
+
+> ![](media/image13.png){width="5.239583333333333in"
+> height="4.229166666666667in"}
+
+### Installing R-Instat 
+
+<a name="step15"></a>15.  The first dialog to be displayed will be a welcome dialog. Click
+    > **Next** to proceed.
+
+> ![](media/image14.png){width="5.197916666666667in"
+> height="4.052083333333333in"}
+
+16.  On the Select Installation Folder dialog, we recommend leaving the
+    default path and clicking **Next**.
+
+> ![](media/image15.png){width="5.15625in" height="4.03125in"}
+
+17.  Finally, click **Install** when you reach the Ready to Install
+    dialog shown below. Click **Yes** if a pop up appears to allow the
+    installation to proceed. Click on **Finish** after completion of the
+    installation.
+
+> ![](media/image16.png){width="5.15625in" height="4.03125in"}
+
+After a successful installation, you should be able to see a new icon
+on your desktop with the name R-Instat 0.3.1 as well as a folder named
+R-Instat 0.3.1 from the main menu. There is another document which
+shows how to get started running R-Instat for the first time!
+
+## Running R-Instat for the first time
+
+Once you have installed R-Instat, it is time to open it!
+
+When R-Instat runs for the very first time, if you have not used R
+before, or an updated version has been installed, you may see the message box asking, **“Would you like to use
+a personal library instead?”.** Click **Yes** for the software to proceed
+to install the required R packages onto your computer into a folder in
+your documents.
+
+If you do not see this message box (and no errors appear) then you can
+assume the R packages installed correctly as it is likely you already
+had the necessary folder structures.
+
+> ![](media/image17.png){width="6.268055555555556in"
+height="3.4173917322834644in"}
+
+When any command is taking a bit longer to run (in this case installing
+packages), you will see the “Sorry for the wait” dialog box (below),
+just to let you know R-Instat is still running and hasn’t frozen.
+
+> ![](media/image17.png){width="3.2152777777777777in"
+height="2.446068460192476in"}
+
+After clicking yes, another message box may appear saying: “*Would you
+like to create a personal library”*. Please click **Yes** again to allow
+R to install packages to the specified folder.
+
+> ![](media/image18.png){width="3.9583333333333335in"
+> height="1.96875in"}
+
+The very first time you use R-Instat this may take several minutes, as
+many R packages will be installed. Please be patient! After your first
+use, this will be much faster as packages will already be installed.
+
+Once the waiting dialog has disappeared you are ready to start using
+R-Instat!
