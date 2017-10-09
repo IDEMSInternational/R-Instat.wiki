@@ -23,8 +23,7 @@ If you already have these software installed, the installer should detect them, 
 
 3.  If the software determines that you are lacking any of the prerequisites mentioned above, it will prompt you to install them. Otherwise it will go straight to installing R-Instat (go to [step 15](#step15)). If prerequisites are missing, the following dialog box will appear. Click **Next** to continue.
 
-
-> ![](media/image1.png){width="5.15625in" height="4.03125in"}
+![Welcome to the Prerequisites Steup Wizard](https://raw.github.com/africanmathsinitiative/R-Instat/master/docs/img/wiki/Installation-Guide/welcome-prerequisites.png)
 
 4.  The following dialog shows all the prerequisites that need to be
     installed. In the case displayed below, none of the prerequisites
