@@ -5,8 +5,8 @@
 Welcome to this R-Instat introductory tutorial. R-Instat is free, menu
 driven statistics software powered by R. It is designed to exploit the
 power of the R statistical system, while simultaneously being as easy
-to use as other traditional point and click statistics software such
-as SPSS, though the use through a menu and dialog-based design.
+to use as other traditional point and click statistics packages, 
+through a menu and dialog-based design.
 
 R-Instat is the first product developed under the African Data
 Initiative (ADI), a collaborative project aiming to support improved
@@ -21,15 +21,15 @@ launched the development. We claimed there was a need for statistics
 software that is easy to use, free and open source and encourages good
 statistical practices.
 
-The “Instat” in “R-Instat” refers to a software first developed in the
-1970s with similar aims and target audiences as R-Instat, and much of
+The “Instat” in “R-Instat” refers to a simple statistics package first developed in the
+1980s with similar aims and target audiences as R-Instat, and much of
 the philosophy of R-Instat is inspired by Instat. Instat included a
 special menu for the analysis of climatic data and R-Instat follows
 this tradition, as well as including another special menu for the
 analysis of public procurement data.
 
 We have thought carefully about the R packages we use, but we have had
-to sometimes deviate from ‘standard’ R code to achieve the
+sometimes to deviate from ‘standard’ R code to achieve the
 functionality of R-Instat. The R code, with the package names, can be
 seen in R-Instat’s log window. R users might also find this feature
 useful, for example, to learn the syntax of the
@@ -50,14 +50,14 @@ The ADI (R-Instat) Team
 
 Once you have installed R-Instat, it is time to open it!
 
-When R-Instat runs for the very first time, if you have not used R
-before, or an updated version has been installed, you may see the message box asking, **“Would you like to use
+When R-Instat runs for the very first time, then if you have not used R
+before, or an updated version or R has been installed, you may see the message box asking, **“Would you like to use
 a personal library instead?”.** Click **Yes** for the software to proceed
 to install the required R packages onto your computer into a folder in
 your documents.
 
 If you do not see this message box (and no errors appear) then you can
-assume the R packages installed correctly as it is likely you already
+assume the R packages were installed correctly as it is likely you already
 had the necessary folder structures.
 
 > ![](media/image17.png){width="6.268055555555556in"
