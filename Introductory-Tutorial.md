@@ -10,9 +10,9 @@ through a menu and dialog-based design.
 
 R-Instat is the first product developed under the African Data
 Initiative (ADI), a collaborative project aiming to support improved
-statistics and data literacy across Africa. The overall aim of the
+statistics and data literacy across Africa and beyond. The overall aim of the
 African Data Initiative project stretches beyond producing this
-software, however we believe R-Instat is an important first step in
+software, however R-Instat is an important first step in
 achieving change.
 
 The original target audiences for R-Instat were described in the
@@ -39,7 +39,7 @@ script window for users who would like to transition into managing and
 writing R scripts.
 
 We **strongly recommend** following the [installation instructions](https://github.com/africanmathsinitiative/R-Instat/wiki/Installation-Guide) when installing R-Instat.
-In this document, we focus on introducing you to using R-Instat.
+In this document, we focus on introducing you to using R-Instat once it is installed.
 
 The ADI (R-Instat) Team
 [R-Instat@AfricanMathsInitiative.net](mailto:R-Instat@AfricanMathsInitiative.net)
@@ -50,9 +50,13 @@ The ADI (R-Instat) Team
 
 Once you have installed R-Instat, it is time to open it!
 
-When R-Instat runs for the very first time, then if you have not used R
+When R-Instat runs for the very first time after installation, then if you have not used R
 before, or an updated version or R has been installed, you may see the message box asking, **“Would you like to use
-a personal library instead?”.** Click **Yes** for the software to proceed
+a personal library instead?”.
+
+> ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/personal%20library.png)
+
+&#8594; Click **Yes** for the software to proceed
 to install the required R packages onto your computer into a folder in
 your documents.
 
@@ -60,24 +64,18 @@ If you do not see this message box (and no errors appear) then you can
 assume the R packages were installed correctly as it is likely you already
 had the necessary folder structures.
 
-> ![](media/image17.png){width="6.268055555555556in"
-height="3.4173917322834644in"}
-
 When any command is taking a bit longer to run (in this case installing
-packages), you will see the “Sorry for the wait” dialog box (below),
+packages), you will see the “Sorry for the wait” dialog box (above),
 just to let you know R-Instat is still running and hasn’t frozen.
 
-> ![](media/image17.png){width="3.2152777777777777in"
-height="2.446068460192476in"}
-
 After clicking yes, another message box may appear saying: “*Would you
-like to create a personal library”*. Please click **Yes** again to allow
-R to install packages to the specified folder.
+like to create a personal library”*. 
 
-> ![](media/image18.png){width="3.9583333333333335in"
-> height="1.96875in"}
+&#8594; Please click **Yes** again to allow R to install packages to the specified folder.
 
-The very first time you use R-Instat this may take several minutes, as
+> ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/personal%20library%20again.png  )
+
+This very first time you use R-Instat may take several minutes, as
 many R packages will be installed. Please be patient! After your first
 use, this will be much faster as packages will already be installed.
 
@@ -99,41 +97,51 @@ R-Instat in the future.
 Once installed and opened you should see the screen that looks like
 this:
 
-  Fig. 1: R-Instat main Interface
-  -----------------------------------------------------------------------
-  ![](media/image3.jpg){width="6.041666666666667in" height="3.28125in"}
+| Fig. 1: R-Instat main Interface |
+| ------------- |
+| ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Introductory%20screen.png)|
 
 ### 2. A first task - Importing data from the library
 
-Go to ***File ⇒ Open From Library***. Click on the ***From Package***
-dropdown and choose ***ggplot2***. Choose the first example,
+&#8594; Go to ***File ⇒ Open From Library***. 
+
+&#8594; Click on the ***From Package***
+dropdown and choose ***ggplot2***. 
+
+&#8594; Choose the first example,
 ***diamonds*** as shown in Fig. 8. You should see that a second
 ***Help*** button is now enabled, just below the list of datasets.
-Click on that button to get further information about the dataset.
+
+&#8594; Click on that button to get further information about the dataset.
 This help is shown in a window in a browser. (It is the example
 dataset used by Hadley Wickham, the author of ggplot2, for many of the
 examples in his own documentation.)
 
-  Fig. 8. Using a library dataset
+| Fig. 2. Using a library dataset| |
+| ------------- |-----------|
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/menu%20File%20open%20from%20library.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/dialogue%20Open%20from%20library.png)|
+
+ 
+
   ![](media/image21.png){width="3.5625in" height="3.25in"}
 
-  Fig. 8 The diamonds data
+  Fig. 3 The diamonds data
+***
   ![](media/image22.jpg){width="6.25in" height="2.8020833333333335in"}
 
-Now return to the dialog, *select the **diamonds** dataset again* and
+&#8594; Now return to the dialog, *select the **diamonds** dataset again* and
 press ***OK***. The dataset should open as a second data frame in
-R-Instat. If you scroll to the bottom you will see it appears to have
-just 1000 rows.
+R-Instat. 
 
-However, now return to the ***View*** menu, Fig. 6 and choose ***Data
-Frame Metadata*** and you will see, Fig. 8 that the data frame has 10
-columns and 53940 rows. The data you see is just a window onto part of
-that data frame which is stored in full in the background.
+&#8594; If you scroll to the bottom you will see it appears to have
+just 1000 rows. It is just a window onto part of the data frame which is stored in full in R.
 
-Fig. 8 also shows the column metadata which provides details on each
-of the columns in this data frame. In Fig. 8 the windows for both the
-Data View and the Column metadata are tabbed, so you can easily see
-the data or the metadata for each of the two data frames.
+To see all the data, then one way is to <right click> on the bottom tab, Fig. 
+
+
+
+
+
 
 ### 3. Some Graphs
 
