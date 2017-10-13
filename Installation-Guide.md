@@ -54,6 +54,8 @@ If you already have these software installed, the installer should detect them, 
 > ![R1.png](media/image4.png){width="4.4111843832021in"
 height="2.3281255468066493in"}
 
+
+![test](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Installation-Guide/additionaltasksforR.png.png)
 7.  Click **Next** on the following dialog
 
 > ![](media/image5.png){width="5.197916666666667in" height="4.03125in"}
