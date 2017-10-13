@@ -138,8 +138,8 @@ automatically.
 > ![](media/image16.png){width="5.15625in" height="4.03125in"}
 
 After a successful installation, you should be able to see a new icon
-on your desktop with the name R-Instat 0.3.1 as well as a folder named
-R-Instat 0.3.1 from the main menu. There is another document which
+on your desktop with the name R-Instat 0.4.5 as well as a folder named
+R-Instat 0.4.5 from the main menu. There is another document which
 shows how to get started running R-Instat for the first time!
 
 ## Running R-Instat for the first time
