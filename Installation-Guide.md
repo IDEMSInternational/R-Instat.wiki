@@ -31,7 +31,7 @@ If you already have these software installed, the installer should detect them, 
     recommended to change the default check boxes. Click **Next** to
     start installing the checked prerequisites.
 
-> ![](media/image2.png){width="5.15625in" height="4.03125in"}
+![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/prerequisites%20install.png.png)
 
 ### Installing Microsoft .NET Framework. 
 
@@ -42,20 +42,15 @@ If you already have these software installed, the installer should detect them, 
     click on **Finish**. The installer will then start installing the
     next prerequisites if any, in our case: R for Windows 3.4.1
 
-> ![netframework.png](media/image3.png){width="5.177083333333333in"
-> height="4.729166666666667in"}
-
+![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/netframework.png.png)
 ### Installing R for Windows 3.4.1
 
 6.  You will be first asked to choose the language you wish to use
     during the installation. Select your preferred language and then
     click **OK**
 
-> ![R1.png](media/image4.png){width="4.4111843832021in"
-height="2.3281255468066493in"}
+![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/language.png.png)
 
-
-![test](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Installation-Guide/additionaltasksforR.png.png)
 7.  Click **Next** on the following dialog
 
 > ![](media/image5.png){width="5.197916666666667in" height="4.03125in"}
