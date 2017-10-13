@@ -68,6 +68,7 @@ height="2.3281255468066493in"}
 9.  Then click **Next** again on the following dialog to accept the
     default path for R installation
 
+![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/Rlicence.png.png)
 > ![](media/image7.png){width="5.197916666666667in" height="4.03125in"}
 
 10.  The subsequent dialog shows user installation options. Click
