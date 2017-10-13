@@ -185,10 +185,10 @@ Plot***. Then press ***Return***.
 
 When you press ***OK*** you see a graph below.
 
-  ------------------------------------------------------------------------------------
+  
   Fig. 10a A pairwise plot – or table?
   ![](media/image29.png){width="3.4414063867016624in" height="3.7610422134733157in"}
-  ------------------------------------------------------------------------------------
+
 
 We would, at this point, like you to reflect on whether Fig. 10 is a
 graph or a table. The fact that these ideas have merged is one reason
