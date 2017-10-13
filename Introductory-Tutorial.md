@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Welcome to this R-Instat introductory tutorial. R-Instat is free, menu
+Welcome to this R-Instat introductory tutorial. R-Instat is a free, menu
 driven statistics software powered by R. It is designed to exploit the
 power of the R statistical system, while simultaneously being as easy
 to use as other traditional point and click statistics packages, 
@@ -51,8 +51,8 @@ The ADI (R-Instat) Team
 Once you have installed R-Instat, it is time to open it!
 
 When R-Instat runs for the very first time after installation, then if you have not used R
-before, or an updated version or R has been installed, you may see the message box asking, **“Would you like to use
-a personal library instead?”.
+before, or an updated version or R has been installed, you may see the message box asking, *“Would you like to use
+a personal library instead?”*.
 
 > ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/personal%20library.png)
 
@@ -65,10 +65,10 @@ assume the R packages were installed correctly as it is likely you already
 had the necessary folder structures.
 
 When any command is taking a bit longer to run (in this case installing
-packages), you will see the “Sorry for the wait” dialog box (above),
+packages), you will see the *“Sorry for the wait”* dialog box (above),
 just to let you know R-Instat is still running and hasn’t frozen.
 
-After clicking yes, another message box may appear saying: “*Would you
+After clicking **Yes**, another message box may appear saying: “*Would you
 like to create a personal library”*. 
 
 &#8594; Please click **Yes** again to allow R to install packages to the specified folder.
