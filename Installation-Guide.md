@@ -71,7 +71,7 @@ height="2.3281255468066493in"}
 10.  The subsequent dialog shows user installation options. Click
     **Next** without changing any settings as all the displayed
     components are necessary for R-Instat to run.
-    ** Warning**: If you do not
+    ** Warning** : If you do not
     select all at this stage, R-Instat will not run.
 
 > ![](media/image8.png){width="5.197916666666667in" height="4.03125in"}
