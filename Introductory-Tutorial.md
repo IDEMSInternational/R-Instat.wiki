@@ -113,8 +113,8 @@ dropdown and choose ***ggplot2***.
 ***Help*** button is now enabled, just below the list of datasets.
 
 &#8594; Click on that button to get further information about the dataset.
-This help is shown in a window in a browser. (It is the example
-dataset used by Hadley Wickham, the author of ggplot2, for many of the
+This help is shown in a window in a browser. (It is the dataset used by 
+Hadley Wickham, the author of ggplot2, for many of the
 examples in his own documentation.)
 
 | Fig. 2. Using a library dataset| |
@@ -125,20 +125,23 @@ examples in his own documentation.)
 
   ![](media/image21.png){width="3.5625in" height="3.25in"}
 
-  Fig. 3 The diamonds data
-***
-  ![](media/image22.jpg){width="6.25in" height="2.8020833333333335in"}
+  
 
 &#8594; Now return to the dialog, *select the **diamonds** dataset again* and
-press ***OK***. The dataset should open as a second data frame in
-R-Instat. 
+press ***OK***.  
+
+| Fig. 3 The diamonds data |
+| ------------- |
+| ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/data%20diamonds.png)|
 
 &#8594; If you scroll to the bottom you will see it appears to have
 just 1000 rows. It is just a window onto part of the data frame which is stored in full in R.
 
-To see all the data, then one way is to <right click> on the bottom tab, Fig. 
+To see all the data, then one way is to <right click> on the bottom tab, Fig. 4 
 
-
+| Fig. 4. Viewing a data set| |
+| ------------- |-----------|
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/right-click%20bottom.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/R%20Viewer%20with%20dialonds.png)|
 
 
 
