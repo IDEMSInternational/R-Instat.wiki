@@ -53,18 +53,17 @@ If you already have these software installed, the installer should detect them, 
 
 7.  Click **Next** on the following dialog
 
-> ![](media/image5.png){width="5.197916666666667in" height="4.03125in"}
+![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/welcometoR.png.png)
 
 8.  The following dialog then displays the license, which you accept by
     clicking **Next.**
 
-> ![](media/image6.png){width="5.197916666666667in" height="4.03125in"}
+![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/Rlicence.png.png)
 
 9.  Then click **Next** again on the following dialog to accept the
     default path for R installation
 
-![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/Rlicence.png.png)
-> ![](media/image7.png){width="5.197916666666667in" height="4.03125in"}
+![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/Rlocation.png.png)
 
 10.  The subsequent dialog shows user installation options. Click
     **Next** without changing any settings as all the displayed
@@ -72,13 +71,13 @@ If you already have these software installed, the installer should detect them, 
 **Warning** : If you do not
     select all at this stage, R-Instat will not run.
 
-> ![](media/image8.png){width="5.197916666666667in" height="4.03125in"}
+![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/installationoptions.png.png)
 
 11.  On the Startup Options dialog, either accept defaults or choose to
     customise. We recommend accepting the defaults in most cases. Then
     click **Next**.
 
-> ![](media/image9.png){width="5.197916666666667in" height="4.03125in"}
+![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/startup.png.png)
 
 12.  Again, we recommend leaving all the default settings on the Select
     Start Menu Folder dialog and clicking **Next**
