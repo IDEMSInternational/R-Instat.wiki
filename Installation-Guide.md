@@ -9,7 +9,7 @@ R-Instat requires the following software to be installed:
 
 1.  *.NET Framework* minimum version 4.5
 
-2.  *R* minimum version 3.4.0
+2.  *R* minimum version 3.4.1
 
 3.  *Rtools* minimum version 3.3.0
 
@@ -40,12 +40,12 @@ If you already have these software installed, the installer should detect them, 
     (see below). Check the **I have read and accept the licence terms**
     option, and then click **Install.** At the end of the installation,
     click on **Finish**. The installer will then start installing the
-    next prerequisites if any, in our case: R for Windows 3.4.0
+    next prerequisites if any, in our case: R for Windows 3.4.1
 
 > ![netframework.png](media/image3.png){width="5.177083333333333in"
 > height="4.729166666666667in"}
 
-### Installing R for Windows 3.4.0
+### Installing R for Windows 3.4.1
 
 6.  You will be first asked to choose the language you wish to use
     during the installation. Select your preferred language and then
@@ -89,7 +89,7 @@ height="2.3281255468066493in"}
 13.  On the Select Additional Tasks dialog shown below, you can choose
     which shortcuts to create. **Save version number in registry** must
     be checked for R-Instat to run. Click **Next**. This will then run
-    an installation of R for Windows 3.4.0, at the end of which you
+    an installation of R for Windows 3.4.1, at the end of which you
     click on **Finish**. The installer will then proceed to installing
     the next prerequisite, if any: in our case, Rtools.
 
