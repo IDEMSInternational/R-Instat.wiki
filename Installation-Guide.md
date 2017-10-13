@@ -70,13 +70,14 @@ height="2.3281255468066493in"}
 
 10.  The subsequent dialog shows user installation options. Click
     **Next** without changing any settings as all the displayed
-    components are necessary for R-Instat to run. Warning: if you do not
+    components are necessary for R-Instat to run.
+    ** Warning**: If you do not
     select all at this stage, R-Instat will not run.
 
 > ![](media/image8.png){width="5.197916666666667in" height="4.03125in"}
 
 11.  On the Startup Options dialog, either accept defaults or choose to
-    customise. We recommend accepting the defaults in most case. Then
+    customise. We recommend accepting the defaults in most cases. Then
     click **Next**.
 
 > ![](media/image9.png){width="5.197916666666667in" height="4.03125in"}
@@ -98,7 +99,7 @@ height="2.3281255468066493in"}
 ### Installing Rtools
 
 14.  Just like in installing R, select the language you want to use.
-    Click Next on all dialogs until you get to the Select Additional
+    Click **Next** on all dialogs until you get to the Select Additional
     Tasks dialog where you need to check the **Edit the System PATH.**
     This is necessary to enable R-Instat to export data to Excel files.
     If **Edit the System PATH.** is not checked during installation,
@@ -166,7 +167,7 @@ just to let you know R-Instat is still running and hasn’t frozen.
 > ![](media/image17.png){width="3.2152777777777777in"
 height="2.446068460192476in"}
 
-After clicking yes, another message box may appear saying: “*Would you
+After clicking **Yes**, another message box may appear saying: “*Would you
 like to create a personal library”*. Please click **Yes** again to allow
 R to install packages to the specified folder.
 
