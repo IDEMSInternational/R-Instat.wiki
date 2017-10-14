@@ -175,7 +175,7 @@ Click on the little dialogue picture on the toolbar, see below, which takes you 
 
 | Fig. 7. Using the toolbar to return to a dialogue| |
 | ------------- |-----------|
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/describe%20one%20variable%20graph%20menu.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20one%20variable%20graph%20dialogue.png)|
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Last%20dialogue.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Last%2010%20dialogues.png)|
   
 
 If you choose just numeric columns, or just categorical, in the dialog
