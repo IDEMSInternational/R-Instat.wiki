@@ -161,7 +161,7 @@ just select all the columns and then click on ***Add***.
 
 | Fig. 6. One Variable graphs| |
 | ------------- |-----------|
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20one%20variable%20graph%20dialogue%20completed.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20one%20variabel%20graph%20diamonds%201.png){width="4in" height="4in"|
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20one%20variable%20graph%20dialogue%20completed.png){width="2.5in" height="2.5in"} | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20one%20variabel%20graph%20diamonds%201.png){width="2.5in" height="2.5in"}|
 
 
   Fig. 9 Using the one-variable graph dialog
