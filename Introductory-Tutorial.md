@@ -169,11 +169,14 @@ different data types. Some columns are categorical while others are numeric.
 | ------------- |-----------|
 |![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20one%20variable%20graph%20dialogue%20completed.png){width="2.5in" height="2.5in"} | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20one%20variabel%20graph%20diamonds%201.png){width="2.5in" height="2.5in"}|
 
+Often, the results from using a dialogue can be improved, so you wish to use it again. You could use the same menu options as in Fig. 5, but there is a quicker way.
 
-  Fig. 9 Using the one-variable graph dialog
-  > ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20one%20variabel%20graph%20diamonds%201.png){width="3.33in" height="2.91in"}
+Click on the little dialogue picture on the toolbar, see below, which takes you straight back to the previous dialogue.  (Or the next icon lets you return to any of the recently used dialogues.
 
- 
+| Fig. 7. Using the toolbar to return to a dialogue| |
+| ------------- |-----------|
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/describe%20one%20variable%20graph%20menu.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20one%20variable%20graph%20dialogue.png)|
+  
 
 If you choose just numeric columns, or just categorical, in the dialog
 in Fig. 9, then you can use facets - where the y-scale is usually
