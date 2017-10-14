@@ -150,14 +150,20 @@ These data are already well prepared for analysis, so we go straight to R-Instat
    
 ### 3. Some Graphs
 
-&#8594; Go to ***Describe ⇒ One Variable ⇒ Graph**.* ***Right-click*** in the
+&#8594; Go to ***Describe ⇒ One Variable ⇒ Graph**, Fig. 5.
+&#8594; * ***Right-click*** in the
 variables selector and choose the option to **Add All**. (Or you can
-just select all the columns and then click on ***Add***.
+just select all the columns and then click on ***Add***, Fig. 5.
 
 | Fig. 5. One Variable graphs dialogue| |
 | ------------- |-----------|
 |![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/describe%20one%20variable%20graph%20menu.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20one%20variable%20graph%20dialogue.png)|
 
+In the dialog in Fig. 5 the radio button changed from ***Facets*** to
+***Combine Graph***, see Fig. 6. That is because the selected variables are of
+different data types. Some columns are categorical while others are numeric.
+
+&#8594; Press ***OK*** to give the results also shown in Fig. 6.
 
 | Fig. 6. One Variable graphs| |
 | ------------- |-----------|
@@ -165,12 +171,9 @@ just select all the columns and then click on ***Add***.
 
 
   Fig. 9 Using the one-variable graph dialog
-  > ![](media/image23.png){width="3.3333333333333335in" height="2.910416666666667in"}
+  > ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20one%20variabel%20graph%20diamonds%201.png){width="3.33in" height="2.91in"}
 
-In the dialog in Fig. 9 the radio button changes from ***Facets*** to
-***Combine Graph***. That is because the selected variables are of
-different data types. Some columns are categorical while others are
-numeric. Press ***OK*** to give the results also shown in Fig. 9.
+ 
 
 If you choose just numeric columns, or just categorical, in the dialog
 in Fig. 9, then you can use facets - where the y-scale is usually
