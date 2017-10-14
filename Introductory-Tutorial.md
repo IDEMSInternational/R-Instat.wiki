@@ -134,21 +134,23 @@ press ***OK***.
 | ------------- |
 | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/data%20diamonds.png)|
 
-&#8594; If you scroll to the bottom you will see it appears to have
+&#8594; Scroll to the bottom of the data to see it appears to have
 just 1000 rows. It is just a window onto part of the data frame which is stored in full in R.
 
-To see all the data, then one way is to <right click> on the bottom tab, Fig. 4 
+&#8594; Use <right click> on the bottom tab, Fig. 4.
+&#8594; Choose the last option, namely **View Data**.  This is one way to see all the rows, also shown in Fig. 4.
 
 | Fig. 4. Viewing a data set| |
 | ------------- |-----------|
 |![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/right-click%20bottom.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/R%20Viewer%20with%20dialonds.png)|
 
+There are 10 columns (variables) of data in this file, of which 7 are **numeric** and 3  are **categorical**.  R calls categorical columns **factors** and they are denoted by an "f" after the column name.  These categorical columns are actually ordered, for example the second column, namely the **cut** of the diamonds ranges from **Fair** to **Ideal**.  Ordered categorical columns are denoted by "**(o.f)**" after the column name in R-Instat.
 
-
-
+These data are already well prepared for analysis, so we go straight to R-Instat's Describe menu and show some graphs
+   
 ### 3. Some Graphs
 
-Go to ***Describe ⇒ One Variable ⇒ Graph**.* ***Right-click*** in the
+&#8594; Go to ***Describe ⇒ One Variable ⇒ Graph**.* ***Right-click*** in the
 variables selector and choose the option to **Add All**. (Or you can
 just select all the columns and then click on ***Add***.
 
