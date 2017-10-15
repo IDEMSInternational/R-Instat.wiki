@@ -151,8 +151,8 @@ These data are already well prepared for analysis, so we go straight to R-Instat
 ### 3. Some Graphs
 
 &#8594; Go to ***Describe ⇒ One Variable ⇒ Graph**, Fig. 5.
-&#8594; * ***Right-click*** in the
-variables selector and choose the option to **Add All**. (Or you can
+
+&#8594; * ***Right-click*** in the variables selector and choose the option to **Add All**. (Or you can
 just select all the columns and then click on ***Add***, Fig. 5.
 
 | Fig. 5. One Variable graphs dialogue| |
@@ -211,9 +211,15 @@ You now see a sub-dialogue with just 2 tabs. One allows you to change the type o
 
 Often analyses involve numerical as well as graphical summaries.  We show this in R-Instat with a second dialogue, which is also shown on the menu in Fig. 5
 
-&#8594; Choose ***Describe ⇒ One Variable ⇒ Summarise***
+&#8594; Go to ***Describe ⇒ One Variable ⇒ Summarise***
 
-       
+&#8594; Select all the variables again (as you did with the first use of the Graph dialogue), see Fig. xxx
+
+&#8594; Press OK to give the results also shown in Fig. xxx
+
+| Fig. 10. The One Variable Summaries dialogue|With some results |
+| ------------- |-----------|
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Last%20dialogue.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Last%2010%20dialogues.png)|       
 
 
 
