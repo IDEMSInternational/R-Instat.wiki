@@ -146,7 +146,7 @@ just 1000 rows. It is just a window onto part of the data frame which is stored 
 
 There are 10 columns (variables) of data in this file, of which 7 are **numeric** and 3  are **categorical**.  R calls categorical columns **factors** and they are denoted by an "f" after the column name.  These categorical columns are actually ordered, for example the second column, namely the **cut** of the diamonds ranges from **Fair** to **Ideal**.  Ordered categorical columns are denoted by "**(o.f)**" after the column name in R-Instat.
 
-These data are already well prepared for analysis, so we go straight to R-Instat's Describe menu and show some graphs
+These data are already well prepared for analysis, so we go straight to R-Instat's Describe menu and show some graphs.
    
 ### 3. Some Graphs
 
@@ -169,14 +169,53 @@ different data types. Some columns are categorical while others are numeric.
 | ------------- |-----------|
 |![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20one%20variable%20graph%20dialogue%20completed.png){width="2.5in" height="2.5in"} | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20one%20variabel%20graph%20diamonds%201.png){width="2.5in" height="2.5in"}|
 
+You may already be familiar with boxplots?  We explain a little about them later, though this tutorial is primarily to show how to use R-Instat, rather than to teach statistics.
+
 Often, the results from using a dialogue can be improved, so you wish to use it again. You could use the same menu options as in Fig. 5, but there is a quicker way.
 
-Click on the little dialogue picture on the toolbar, see below, which takes you straight back to the previous dialogue.  (Or the next icon lets you return to any of the recently used dialogues.
+&#8594; Click on the little dialogue picture on the toolbar, see Fig. 7, which takes you straight back to the previous dialogue.  (Or the next icon lets you return to any of the recently used dialogues.
 
-| Fig. 7. Using the toolbar to return to a dialogue| |
+| Fig. 7. Use the toolbar to return to a dialogue|Or to any of the recent dialogues |
 | ------------- |-----------|
 |![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Last%20dialogue.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Last%2010%20dialogues.png)|
   
+You see the dialogue has "remembered" the settings just as you left it, when you pressed OK.  This is often what you want.
+
+&#8594; But this time press the **Reset** button at the bottom of the dialogue, to clear all the settings.
+
+&#8594; Then omit the first 4 variables and select the last 6, to put into the receiver.  
+
+As these are all numeric columns the radio buttons on the right have permitted you to do a facetted graph, so you can see what this is!
+
+&#8594; Also click on the checkbox to **Save Graph**.
+
+&#8594; Name it **One-Variable Diamonds**  (Notice you are including a "dash" and a space.)
+
+&#8594; Now click **OK**
+
+The dialogue didn't work.  Instead it gives a message that "The name cannot contain a space" (or a dash).  It is the name of an object in R and these are not allowed.
+
+&#8594; Click on **OK** to clear the message box and change the name to **OneVariableDiamonds** or **One_Variable_Diamonds** and then click **OK** again.
+
+This shows you a faceted graph.  This is a multiple graph where the y-axis, by default is the same for all the graphs.  This is often what is wanted for a multiple graph, because you don't then need the axis to be labelled for each variable.  However it isn't what we need here.  The different variables have very different scales and we need to reflect this in the graph.
+
+&#8594; Return to the same dialogue again. 
+
+&#8594; Click on the Graph Options button
+
+You now see a sub-dialogue with just 2 tabs. One allows you to change the type of graph that is shown.
+
+&#8594; Press on the tab labelled Display and then click on the "Free Scale Axis"
+
+&#8594; Press on the Return Tab and then on OK again, to give the graph shown in Fig. xxx.
+
+Often analyses involve numerical as well as graphical summaries.  We show this in R-Instat with a second dialogue, which is also shown on the menu in Fig. 5
+
+&#8594; Choose ***Describe ⇒ One Variable ⇒ Summarise***
+
+       
+
+
 
 If you choose just numeric columns, or just categorical, in the dialog
 in Fig. 9, then you can use facets - where the y-scale is usually
