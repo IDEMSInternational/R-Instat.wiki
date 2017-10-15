@@ -183,21 +183,27 @@ You see the dialogue has "remembered" the settings just as you left it, when you
 
 &#8594; But this time press the **Reset** button at the bottom of the dialogue, to clear all the settings.
 
-&#8594; Then omit the first 4 variables and select the last 6, to put into the receiver.  
+&#8594; Then omit the first 4 variables and select the last 6, (from to put into the receiver.  
 
 As these are all numeric columns the radio buttons on the right have permitted you to do a facetted graph, so you can see what this is!
 
 &#8594; Also click on the checkbox to **Save Graph**.
 
-&#8594; Name it **One-Variable Diamonds**  (Notice you are including a "dash" and a space.)
+&#8594; Name it **one-var diamonds**  (Notice you are including a "dash" and a space.)
 
 &#8594; Now click **OK**
 
 The dialogue didn't work.  Instead it gives a message that "The name cannot contain a space" (or a dash).  It is the name of an object in R and these are not allowed.
 
-&#8594; Click on **OK** to clear the message box and change the name to **OneVariableDiamonds** or **One_Variable_Diamonds** and then click **OK** again.
+&#8594; Click on **OK** to clear the message box. 
 
-This shows you a faceted graph.  This is a multiple graph where the y-axis, by default is the same for all the graphs.  This is often what is wanted for a multiple graph, because you don't then need the axis to be labelled for each variable.  However it isn't what we need here.  The different variables have very different scales and we need to reflect this in the graph.
+&#8594; Change the name to **OneVarDiamonds** or perhaps **one_var_diamonds**, Fig. 8, and click **OK** again.
+
+| Fig. 8. The One Variable Graph dialogue again|With a faceted graph |
+| ------------- |-----------|
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Last%20dialogue.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Last%2010%20dialogues.png)|
+
+This shows a **faceted** graph, Fig. 8.  This is a multiple graph where the y-axis, by default is the same for all the graphs.  This is often what is wanted for a multiple graph, because you don't then need the axis to be labelled for each variable.  However it isn't what we need here.  The different variables have very different scales and we need to reflect this in the graph.
 
 &#8594; Return to the same dialogue again. 
 
