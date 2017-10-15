@@ -219,7 +219,7 @@ Often analyses involve numerical as well as graphical summaries.  We show this i
 
 | Fig. 10. The One Variable Summaries dialogue|With some results |
 | ------------- |-----------|
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Last%20dialogue.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Last%2010%20dialogues.png)|       
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20one%20variable%20summary.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20one%20variable%20summary%20results.png){width="2.5in" height="2.5in"}|       
 
 
 
