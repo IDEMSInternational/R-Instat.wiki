@@ -167,7 +167,7 @@ different data types. Some columns are categorical while others are numeric.
 
 | Fig. 6. One Variable graphs| |
 | ------------- |-----------|
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20one%20variable%20graph%20dialogue%20completed.png width="2.5in" height="2.5in" ) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20one%20variabel%20graph%20diamonds%201.png width="2.5in" height="2.5in")|
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20one%20variable%20graph%20dialogue%20completed.png width=200px height=200px ) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20one%20variabel%20graph%20diamonds%201.png width=50px height=50px)|
 
 You may already be familiar with boxplots?  We explain a little about them later, though this tutorial is primarily to show how to use R-Instat, rather than to teach statistics.
 
