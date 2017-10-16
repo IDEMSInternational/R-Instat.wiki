@@ -223,7 +223,7 @@ You now see a sub-dialogue with just 2 tabs, Fig. 9. One tab allows you to chang
 
 | Fig. 10. The Describe menu again|With the View Graph dialogue |
 | ------------- |-----------|
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20one%20variable%20graph%20sub-dialogue.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20one%20variable%20graph%20dialogue%20completed%20again.png)|
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20menu%20view%20graph.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20view%20graph%20dialogue.png)|
 
 
 &#8594;  Press OK to show the graphs in a separate (interactive) window, Fig. 11.  
@@ -232,35 +232,45 @@ You now see a sub-dialogue with just 2 tabs, Fig. 9. One tab allows you to chang
 
 | Fig. 11. The View Graph results|Including a numerical summary |
 | ------------- |-----------|
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20one%20variable%20graph%20sub-dialogue.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20one%20variable%20graph%20dialogue%20completed%20again.png)|
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20view%20graph%20diamonds%20all.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20view%20graph%20diamonds%201.png)|
  
- 
+###4. Some summaries 
 
-Often analyses involve numerical as well as graphical summaries.  We show this in R-Instat with a second dialogue, which is also shown on the menu in Fig. 5
+Often analyses involve numerical as well as graphical summaries.  We show this in R-Instat with a further dialogue, which is also shown on the menu in Fig. 5
 
-&#8594; Go to ***Describe ⇒ One Variable ⇒ Summarise***
+&#8594; Go to ***Describe ⇒ One Variable ⇒ Summarise***.
 
-&#8594; Select all the variables again (as you did with the first use of the Graph dialogue), see Fig. xxx
+&#8594; Select all the variables again (as you did with for the first use of the Graph dialogue), Fig. 12.
 
-&#8594; Press OK to give the results also shown in Fig. xxx
+&#8594; Press OK to give the results also shown in Fig. 12.
 
-| Fig. 10. The One Variable Summaries dialogue|With some results |
+| Fig. 12. The One Variable Summarise dialogue|With some results |
 | ------------- |-----------|
 |![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20one%20variable%20summary.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20one%20variable%20summary%20results.png){width="2.5in" height="2.5in"}|       
 
+This is almost right, but the variable marked in a red box in Fig. 12 is not quite clear.  It has more than 7 levels (categories), so the remaining ones have been put together.
+
+&#8594; Return to the last dialogue.
+
+&#8594; In the dialogue, Fig. 12, change the **Maximum Factor Levels Shown** from 7 to 10.  Press **OK**.  
+
+The levels are now all given for that factor column.
+
+&#8594; Examine the correspondence between the values given for the x-variable in Fig. 12, with those for the boxplot for x in Fig. 11.  They are given together in Fig. 13 to help.
+
+In Fig. 13 the correspondence of the median in the 2 summaries is marked.  Are any other values the same?  Is the correspondence useful to understand (or to teach) what a boxplot provides.
+
+###5. A small challenge 
+
+&#8594; Return to the Describe > One Variable > Graph dialogue.  
+
+&#8594; With the same 6 variables, from Depth to z, change from a boxplot to a Violin Plot (Don't worry that you may not know what a violin plot is!0
+
+&#8594; Look at the curious shape (Fig. 13) for some of the variables, particularly for the one called **table**.  (This is showing something about the data that is not evident from a boxplot.)
+
+&#8594; Could you examine it further?  (Hint consider the dialogue **Describe > One Variable > Frequencies**.)      
 
 
-If you choose just numeric columns, or just categorical, in the dialog
-in Fig. 9, then you can use facets - where the y-scale is usually
-identical for each graph. You can also use the ***Graph Options***
-button, see Fig. 9, to give different graphs than box plots and bar
-charts.
-
-Try also ***Describe ⇒ One Variable ⇒ Summarise*** to provide
-numerical summaries that parallel the graphs given above, see Fig. 9a.
-
-  Fig. 9a Numerical summaries for each column of data
-  > ![](media/image25.png){width="3.09375in" height="3.1354166666666665in"}
 
 ### 4. A more ambitious analysis
 
