@@ -268,29 +268,36 @@ In Fig. 13 the correspondence of the median in the 2 summaries is marked.  Are a
 
 &#8594; Look at the curious shape (Fig. 13) for some of the variables, particularly for the one called **table**.  (This is showing something about the data that is not evident from a boxplot.)
 
-&#8594; Could you examine it further?  (Hint consider the dialogue **Describe > One Variable > Frequencies**.)      
+| Fig. 13 Curious results from a violin plot |
+| ------------- |
+| ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20Violin%20plot%20Diamonds.png)|
 
+&#8594; Examine this further?  (Hint consider the dialogue **Describe > One Variable > Frequencies**.)      
 
+### 6. A more ambitious analysis
 
-### 4. A more ambitious analysis
+&#8594; Go to the ***Describe ⇒ Multivariate ⇒ Correlations*** dialog.  (Note that only the numeric columns are
+visible for this dialog.)
 
-Go to the ***Describe ⇒ Multivariate ⇒ Correlations*** dialog. Use the
-***diamonds*** data frame. Note that only numeric columns are
-available for this dialog.
+&#8594; Select the **Multiple Columns** button at the top of the dialogue, Fig. 14. 
 
-  Fig. 10 The Correlations dialog
-  ![](media/image27.png){width="2.7916666666666665in" height="2.8020833333333335in"}
+&#8594;  Select the first 2 variables (Carat and Depth) and the last two (y and z), Fig. 14
+over. Then choose the ***Options button*** and .
 
-Now it depends on the speed of your computer. If it is good, then copy
-over all the columns, see Fig. 10. Otherwise just copy 3 more columns
-over. Then choose the ***Options button*** and select the ***Pairwise
-Plot***. Then press ***Return***.
+&#8594; Click on the Options button to go to the sub-dialogue, Fig. 14. 
 
-When you press ***OK*** you see a graph below.
+| Fig. 14. The Correlations dialogue|And sub-dialogue |
+| ------------- |-----------|
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20one%20variable%20summary.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20one%20variable%20summary%20results.png){width="2.5in" height="2.5in"}|       
 
+&#8594; Select the ***Pairwise Plot***. Then press ***Return*** 
+
+&#8594; Press ***OK*** to give the results shown in Fig. 15.
+
+ | Fig. 15 Correlations |
+| ------------- |
+| ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20Violin%20plot%20Diamonds.png)| 
   
-  Fig. 10a A pairwise plot – or table?
-  ![](media/image29.png){width="3.4414063867016624in" height="3.7610422134733157in"}
 
 
 We would, at this point, like you to reflect on whether Fig. 10 is a
