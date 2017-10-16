@@ -234,7 +234,7 @@ You now see a sub-dialogue with just 2 tabs, Fig. 9. One tab allows you to chang
 | ------------- |-----------|
 |![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20view%20graph%20diamonds%20all.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20view%20graph%20diamonds%201.png)|
  
-###4. Some summaries 
+### 4. Some summaries 
 
 Often analyses involve numerical as well as graphical summaries.  We show this in R-Instat with a further dialogue, which is also shown on the menu in Fig. 5
 
@@ -260,7 +260,7 @@ The levels are now all given for that factor column.
 
 In Fig. 13 the correspondence of the median in the 2 summaries is marked.  Are any other values the same?  Is the correspondence useful to understand (or to teach) what a boxplot provides.
 
-###5. A small challenge 
+###5.  A small challenge 
 
 &#8594; Return to the Describe > One Variable > Graph dialogue.  
 
@@ -298,7 +298,7 @@ over. Then choose the ***Options button*** and .
 | ------------- |
 | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20correlations%20diamonds.png)| 
   
-###7 Reflections
+### 7. Reflections
 
 It is easy to follow instructions without being clear on the main points being covered.  We list here some of the points that have been covered:
 
