@@ -207,13 +207,25 @@ This shows a **faceted** graph, Fig. 8.  This is a multiple graph where the y-ax
 
 &#8594; Return to the same dialogue again. 
 
-&#8594; Click on the Graph Options button
+&#8594; Click on the Graph Options button.
 
-You now see a sub-dialogue with just 2 tabs. One allows you to change the type of graph that is shown.
+You now see a sub-dialogue with just 2 tabs, Fig. 9. One tab allows you to change the type of graph that is shown.
 
-&#8594; Press on the tab labelled Display and then click on the "Free Scale Axis"
+&#8594; Press on the tab labelled **Display** and then click on the **Free Scale Axis**
 
-&#8594; Press on the Return Tab and then on OK again, to give the graph shown in Fig. xxx.
+&#8594; Press on the **Return** button and then on **OK** again, to give the graph also shown in Fig. 9.
+
+| Fig. 9. The One variable graph sub-dialogue| The next graph |
+| ------------- |-----------|
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Last%20dialogue.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Last%2010%20dialogues.png)|
+
+&#8594; Choose the **Describe > View Graph** dialogue to examine this last graph further, Fig. 10.
+
+| Fig. 10. The Describe menu again|With the View Graph dialogue |
+| ------------- |-----------|
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Last%20dialogue.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Last%2010%20dialogues.png)|
+
+ 
 
 Often analyses involve numerical as well as graphical summaries.  We show this in R-Instat with a second dialogue, which is also shown on the menu in Fig. 5
 
