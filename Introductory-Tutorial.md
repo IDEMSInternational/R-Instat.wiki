@@ -288,7 +288,7 @@ over. Then choose the ***Options button*** and .
 
 | Fig. 14. The Correlations dialogue|And sub-dialogue |
 | ------------- |-----------|
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20one%20variable%20summary.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20one%20variable%20summary%20results.png){width="2.5in" height="2.5in"}|       
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20correlations%20dialogue%20diamonds.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20correlations%20sub%20dialogue%20diamonds.png){width="2.5in" height="2.5in"}|       
 
 &#8594; Select the ***Pairwise Plot***. Then press ***Return*** 
 
@@ -296,15 +296,27 @@ over. Then choose the ***Options button*** and .
 
  | Fig. 15 Correlations |
 | ------------- |
-| ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20Violin%20plot%20Diamonds.png)| 
+| ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20correlations%20diamonds.png)| 
   
+###7 Reflections
 
+It is easy to follow instructions without being clear on the main points being covered.  We list here some of the points that have been covered:
 
-We would, at this point, like you to reflect on whether Fig. 10 is a
-graph or a table. The fact that these ideas have merged is one reason
+* **File > Open from Library** was used to choose a data set for analysis.  Similarly the **File > Open** dialogue can be used to import your own data.
+* The data were well organised and ready for analysis, so we used the **Describe** menu.
+* Initial exploration of data often starts by examining variables one at a time.  So we started with the Describe > One Variable > Graph dialogue.
+* In almost every dialogue the first step is to select the variables for analysis.  
+* We often had to return to a dialogue to refine the analysis.
+* The dialogues "remembered" their last settings, so small changes were quick to do.
+* Some dialogues have sub-dialogues that give more options.
+* On the statistical side it was very easy to produce "multiple graphs".  They are useful.
+* Finally we wonder whether you consider Fig. 15 to be a
+graph or a table?. The merging of these ideas is one reason
 we have chosen to distinguish between **Describe** and **Model** in
 our menus in R-Instat, rather than the more traditional **Graphics**
 and **Statistics**.
+
+
 
 ### 5. Saving your data
 
