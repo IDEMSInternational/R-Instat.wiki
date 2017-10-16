@@ -201,7 +201,7 @@ The dialogue didn't work.  Instead it gives a message that "The name cannot cont
 
 | Fig. 8. The One Variable Graph dialogue again|With a faceted graph |
 | ------------- |-----------|
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Last%20dialogue.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Last%2010%20dialogues.png)|
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20one%20variable%20graph%20dialogue%20completed%20again.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20one%20variabel%20graph%20diamonds%202.png)|
 
 This shows a **faceted** graph, Fig. 8.  This is a multiple graph where the y-axis, by default is the same for all the graphs.  This is often what is wanted for a multiple graph, because you don't then need the axis to be labelled for each variable.  However it isn't what we need here.  The different variables have very different scales and we need to reflect this in the graph.
 
@@ -217,14 +217,23 @@ You now see a sub-dialogue with just 2 tabs, Fig. 9. One tab allows you to chang
 
 | Fig. 9. The One variable graph sub-dialogue| The next graph |
 | ------------- |-----------|
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Last%20dialogue.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Last%2010%20dialogues.png)|
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20one%20variable%20graph%20sub-dialogue.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20one%20variabel%20graph%20diamonds%203.png)|
 
 &#8594; Choose the **Describe > View Graph** dialogue to examine this last graph further, Fig. 10.
 
 | Fig. 10. The Describe menu again|With the View Graph dialogue |
 | ------------- |-----------|
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Last%20dialogue.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Last%2010%20dialogues.png)|
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20one%20variable%20graph%20sub-dialogue.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20one%20variable%20graph%20dialogue%20completed%20again.png)|
 
+
+&#8594;  Press OK to show the graphs in a separate (interactive) window, Fig. 11.  
+
+&#8594; Hover over a particular graph to add numerical summaries automatically, Fig. 11.
+
+| Fig. 11. The View Graph results|Including a numerical summary |
+| ------------- |-----------|
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20one%20variable%20graph%20sub-dialogue.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20one%20variable%20graph%20dialogue%20completed%20again.png)|
+ 
  
 
 Often analyses involve numerical as well as graphical summaries.  We show this in R-Instat with a second dialogue, which is also shown on the menu in Fig. 5
