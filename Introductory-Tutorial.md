@@ -87,12 +87,7 @@ R-Instat!
 This section provides an initial set of examples to help you become
 familiar with R-Instat and its general features.
 
-### 1. The Installation.
-
-We hope it went smoothly. Please tell us. Currently R-Instat is a
-Windows only software. Mac and Linux users could use a virtual Windows
-machine to install it. We plan to make a cross platform version of
-R-Instat in the future.
+### 1. Open R-Instat
 
 Once installed and opened you should see the screen that looks like
 this:
