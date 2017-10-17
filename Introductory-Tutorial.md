@@ -87,7 +87,12 @@ R-Instat!
 This section provides an initial set of examples to help you become
 familiar with R-Instat and its general features.
 
-### 1. Open R-Instat
+### 1. The Installation.
+
+We hope it went smoothly. Please tell us. Currently R-Instat is a
+Windows only software. Mac and Linux users could use a virtual Windows
+machine to install it. We plan to make a cross platform version of
+R-Instat in the future.
 
 Once installed and opened you should see the screen that looks like
 this:
@@ -326,25 +331,59 @@ This is daily climatic data from Dodoma in Tanzania, from 1935 to 2013.  (Footno
 
 &#8594; Choose **Climatic** and select the Excel file **Climatic_guide_datasets**.
 
-&#8594; This file has multiple sheets.  Choose the one called **Dodoma**, see Fig. 17 
+&#8594; This Excel file has multiple sheets.  Choose the one called **Dodoma**, see Fig. 17 
 
  | Fig. 17 Opening the Dodoma sheet  |
 | ------------- |
 | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Import%20Excel%20Dodoma%20file.png)| 
 
-An initial objective is to provide time series graphs for the annual mean temperatures and also for the total annual rainfall.  The data are daily, and hence have first to be organised for this analysis.
+An initial objective is to provide time series graphs for the annual mean temperatures, both maximum and minimum .  The data are daily, and hence have first to be organised for this analysis.  Hence dialogues in the Prepare menu will be used, to put the data in the "right shape" for the analysis.  
 
-The data are shown in Fig. 18.  There are 28
+The data are shown in Fig. 18.  There are 28,855 observations.
+
+One difference from the diamonds example above is that missing values are immediately visible in the data. 
 
 | Fig. 18 The Dodoma daily data and a summary  |
 | ------------- |
 | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Data%20plus%20summary%20Dodoma.png)| 
 
- 
+&#8594; Use the Describe > One Variable > Summarise dialogue again, as in Fig. 12, to produce the summaries also shown in Fig. 18.
 
-| Fig. 17. Closing the previous data file| To start again |
+The results include the number of missing values, when they exist and over 8 thousand values are missing for the temperature columns.  (Hence, as this output was not evident in Fig. 12 it also follows that the diamonds data did not have any missing values.)
+
+The rainfall data in Fig. 18 are from 1935.  Sometimes the stations added temperature records later.      
+ 
+&#8594; Use the right-click option on the bottom tab to view the whole data, as shown earlier in Fig. 4.
+
+&#8594; Scroll down these data to confirm that the temperatures started to be measured from 1958.
+
+Often the preparation of the data includes calculating further columns.  
+
+&#8594; Open the **Prepare > Calculations > Calculate** dialogue as shown in Fig. 19.  
+
+| Fig. 19. The prepare menu| With the calculate dialogue|
 | ------------- |-----------|
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20correlations%20dialogue%20diamonds.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20correlations%20sub%20dialogue%20diamonds.png){width="2.5in" height="2.5in"}|
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/menu%20prepare%20calculations.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Prepare%20Calc%20Dodoma%20red.png){width="2.5in" height="2.5in"}|
+
+This is designed to be a column calculator.  It has multiple keyboards.
+
+&#8594; Click on the control that currently says Basic and choose Logical and Symbols.  An additional keyboard opens as shown in Fig. 19.
+
+&#8594; **Double-click on the Year** column, (or click and press Add) to put it into the formula field at the top of the dialogue.
+
+&#8594; Complete the formula by adding **> 1957**, so it reads **Year > 1957**, see Fig. 19.
+
+&#8594; Click on the **Try** button and it should give the result FALSE, FALSE, FALSE... as in Fig. 19, because the first rows of data are from 1935 - hence not more than 1957!
+
+&#8594; Give a name for the new column to save the results, like **YrTemp**.  Then press **OK**.
+
+This should produce a new column of data.
+
+The next step is to change the Year column, which is numeric, into a category, or  factor type of column.  We will need this change to be able to summarise the data, below.
+
+&#8594; Go to the Year column and to the top row, with the name.  Then Right-Click, see Fig. 20.
+
+ 
 
 ### 5. Saving your data
 
