@@ -418,9 +418,25 @@ The final preparatory step is to change the Year column, which is numeric, into 
 
 The daily data are now ready to be summarised to produce the yearly means.
 
-  
+&#8594; Open the **Prepare > Column: Reshape > Column Summaries** dialogue, Fig 23.
 
-### 5. Saving your data
+| Fig. 23. Menu for Column Summaries| With the resulting dialogue|
+| ------------- |-----------|
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Prepare%20menu%20Reshape.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Prepare%20Column%20Summaries%20Dodoma%20Red.png){width="2.5in" height="2.5in"}|
+
+&#8594; Complete the dialogue as shown in Fig. 23, i.e. Tmin and Tmax into the main receiver, Year into the other receiver, and the option ticked to Omit Missing Values.
+
+&#8594; Then press the Summaries button to move to the sub-dialogue, Fig. 24.
+
+&#8594; Complete the sub-dialogue as shown in Fig 24, i.e. with only two summaries for the **N Not Missing** and the **Mean**. Then press **Return**.
+
+&#8594; Press OK to produce the summaries, Fig. 24.
+
+| Fig. 24. Summaries sub-dialogue| With the resulting data|
+| ------------- |-----------|
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Prepare%20Column%20Summaries%20Sub-Dialogue%20Dodoma%20red.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Dodoam%20data%20frames%20with%20annual%20summaries.png){width="2.5in" height="2.5in"}|    
+
+### 5. Saving the data
 
 Before using a different data set we choose to save these data, so you
 could resume later. This uses the ***File ⇒ Save As*** dialog, Fig. 7.
