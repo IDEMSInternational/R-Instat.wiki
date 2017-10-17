@@ -389,26 +389,36 @@ The next step is to apply a filter, so the data for analysis only start in 1958,
 | ------------- |-----------|
 |![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/right%20click%20menu.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Prepare%20filter%20dialogue.png){width="2.5in" height="2.5in"}|
 
-&#8594; Click on the button to **Define New Filter**.
+&#8594; Click on the button in Fig. 20 to **Define New Filter**.
 
-&#8594; In the sub-dialogue, choose the YrTemp column and complete the condition so it reads YrTemp == TRUE (Note the double = and the TRUE MUST be in capital letters, Fig. 21
+&#8594; In the sub-dialogue, choose the YrTemp column. Cand complete the condition so it reads **YrTemp == TRUE** 
 
-| Fig. 21 Specifying a filter | |
+(Note the double = and the TRUE MUST be in capital letters, Fig. 21)
+
+| Fig. 21 Specifying the filter | And then applying it|
 | ------------- |-----------|
 |![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Prepare%20Filter%20sub-dialogue.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Prepare%20Filter%20dialogue%20completed.png){width="2.5in" height="2.5in"}|
 
+&#8594; Press the button to **Add Condition**, Fig. 21 and then press **Return**.
+
+&#8594; On the main filter dialogue, Fig. 21, press OK to apply the filter.
+
+Note in the data the first column, with the row numbers, is now in red and the first one is row 8402, 1 January 1958.
 
 
+The final preparatory step is to change the Year column, which is numeric, into a category, or  factor type of column.  
 
- 
-The next step is to change the Year column, which is numeric, into a category, or  factor type of column.  We will need this change to be able to summarise the data, below.
+&#8594; Go to the **Year** column and to the top (name) row.  **Right-Click**, Fig. 22.
 
-&#8594; Go to the Year column and to the top row, with the name.  Then Right-Click, see Fig. 20.
+&#8594; Click on **Convert to Ordered Factor**.  
 
-| Fig. 20. The prepare menu| With the calculate dialogue|
+| Fig. 22. Converting the Year column to an ordered factor| The resulting data|
 | ------------- |-----------|
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/menu%20prepare%20calculations.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Prepare%20Calc%20Dodoma%20red.png){width="2.5in" height="2.5in"}|
- 
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/right%20click%20for%20factor%20Dodoma.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Dodoma%20data%20ready%20for%20the%20summaries.png){width="2.5in" height="2.5in"}|
+
+The daily data are now ready to be summarised to produce the yearly means.
+
+  
 
 ### 5. Saving your data
 
