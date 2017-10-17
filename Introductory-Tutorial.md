@@ -434,7 +434,25 @@ The daily data are now ready to be summarised to produce the yearly means.
 
 | Fig. 24. Summaries sub-dialogue| With the resulting data|
 | ------------- |-----------|
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Prepare%20Column%20Summaries%20Sub-Dialogue%20Dodoma%20red.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Dodoam%20data%20frames%20with%20annual%20summaries.png){width="2.5in" height="2.5in"}|    
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Prepare%20Column%20Summaries%20Sub-Dialogue%20Dodoma%20red.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Dodoam%20data%20frames%20with%20annual%20summaries.png){width="2.5in" height="2.5in"}|
+
+Fig. 24 also shows we now have 2 data frames, one at the daily level and the other with the annual summaries.  This second data frame is what is needed for the graphs.  
+
+### 9 Producing the graphs    
+
+We have one more small preparatory step to do first.  This is because the Year column in the Summary data is a factor column.  For the graphs we need it to be numeric.  It is often convenient to have both!
+
+&#8594; Use **Prepare > Calculate > Duplicate Column** (or right click and choose the appropriate item.)
+
+&#8594; Complete the dialogue as shown in Fig. 25.  Press **OK** to produce another column called **Year1**.
+
+&#8594; **Right click** on the **Year1** name and make the column **numeric** Fig. 25.
+
+| Fig. 25. Duplicating a column| Making the resulting column numeric|
+| ------------- |-----------|
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Prepare%20Duplicate%20column.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/right%20click%20for%20numeric%20Dodoma.png){width="2.5in" height="2.5in"}|
+
+
 
 ### 5. Saving the data
 
