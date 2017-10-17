@@ -355,7 +355,9 @@ The rainfall data in Fig. 18 are from 1935.  Sometimes the stations added temper
  
 &#8594; Use the right-click option on the bottom tab to view the whole data, as shown earlier in Fig. 4.
 
-&#8594; Scroll down these data to confirm that the temperatures started to be measured from 1958.
+&#8594; Scroll down these data to confirm that the temperatures started from 1958.
+
+We hope you enjoy, or at least tolerate, the steps below.  Often preparing the data for analysis takes most of the time.  We have tried to make the Prepare menu in R-Instat as simple to use as possible.  There are 5 steps to go through even for the simple tasks here.  But there is a "silver lining" at the end, as we explain in Section 10!
 
 Often the preparation of the data includes calculating further columns.  
 
@@ -393,7 +395,7 @@ The next step is to apply a filter, so the data for analysis only start in 1958,
 
 &#8594; In the sub-dialogue, choose the YrTemp column. Cand complete the condition so it reads **YrTemp == TRUE** 
 
-(Note the double = and the TRUE MUST be in capital letters, Fig. 21)
+(Note the **==** is not a mistake, and the word **TRUE** must be in capital letters, Fig. 21)
 
 | Fig. 21 Specifying the filter | And then applying it|
 | ------------- |-----------|
@@ -405,8 +407,7 @@ The next step is to apply a filter, so the data for analysis only start in 1958,
 
 Note in the data the first column, with the row numbers, is now in red and the first one is row 8402, 1 January 1958.
 
-
-The final preparatory step is to change the Year column, which is numeric, into a category, or  factor type of column.  
+The third preparatory step is to change the Year column, which is numeric, into a category, or  factor type of column.  
 
 &#8594; Go to the **Year** column and to the top (name) row.  **Right-Click**, Fig. 22.
 
@@ -440,7 +441,7 @@ Fig. 24 also shows we now have 2 data frames, one at the daily level and the oth
 
 ### 9 Producing the graphs    
 
-We have one more small preparatory step to do first.  This is because the Year column in the Summary data is a factor column.  For the graphs we need it to be numeric.  It is often convenient to have both!
+We have one final small preparatory step to do first.  This is because the Year column in the Summary data is a factor column.  For the graphs we need it to be numeric.  It is often convenient to have both!
 
 &#8594; Use **Prepare > Calculate > Duplicate Column** (or right click and choose the appropriate item.)
 
@@ -471,30 +472,25 @@ The resulting graph is shown in Fig. 27.
 |![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Graph%20for%20mean%20Tmax%20Dodoma.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Graph%20for%20mean%20Tmin%20Dodoma.png){width="2.5in" height="2.5in"}|
 
 
-### 5. Saving the data
+### 10. Saving the data
 
-Before using a different data set we choose to save these data, so you
-could resume later. This uses the ***File ⇒ Save As*** dialog, Fig. 7.
+Before using a different data set save these data, so you
+could resume later. 
 
-  Fig. 7 Saving a data file
-  ![](media/image19.jpg){width="2.8871358267716536in" height="2.1238713910761153in"}
+&#8594; Use the ***File ⇒ Save As*** dialog, Fig. 28. Choose the option **Save Data As**. 
 
-Fig. 7 shows you could choose to save the data file, or the log file,
-or the contents of the output window. Here choose just to ***Save Data
-As*** in Fig. 7 (this include the meta-data).
+&#8594; Press on **Browse** in the dialogue, Fig. 28. Choose a suitable directory and name.  Press **OK** when you return to the Save Data dialogue.
 
-In the resulting dialog, also shown in Fig. 7, click on the Browse
-button and choose where you want to save your data files. Give it the
-name data1. It will add the RDS extension, to signify it is saved as
-an R data file.
+| Fig. 28. Saving the data set| |
+| ------------- |-----------|
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/file%20Menu%20Save%20As.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/File%20Save%20As%20Dodoma%20Tutorial.png){width="2.5in" height="2.5in"}|
 
-Then click on OK, Fig. 7 to confirm the saving.
+The RDS extension is added, to signify it is saved as
+an R data file. This is the "silver lining" we mentioned in Section 8.  Once the data have been organised the resulting file, with the two data frames, can be opened in the future, and the analysis can then be continued.  
 
-### 6. A second data set
 
-### 7. Preparing data for analysis
 
-### 8. A third data set
+### 11. A third data set
 
 ### Looking at the R commands
 
