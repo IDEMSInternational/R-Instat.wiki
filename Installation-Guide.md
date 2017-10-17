@@ -123,14 +123,13 @@ automatically.
 16.  On the Select Installation Folder dialog, we recommend leaving the
     default path and clicking **Next**.
 
-![](https://github.com/africanmathsinitiative/R-Instat-Help/commit/f94bf463da296277c403924ed11ec5e72e2bd48c)
 
 17.  Finally, click **Install** when you reach the Ready to Install
     dialog shown below. Click **Yes** if a pop up appears to allow the
     installation to proceed. Click on **Finish** after completion of the
     installation.
 
-> ![](media/image16.png){width="5.15625in" height="4.03125in"}
+![ZIRANA11](https://github.com/africanmathsinitiative/R-Instat-Help/commit/f94bf463da296277c403924ed11ec5e72e2bd48c)
 
 After a successful installation, you should be able to see a new icon
 on your desktop with the name R-Instat 0.4.5 as well as a folder named
