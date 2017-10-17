@@ -325,17 +325,17 @@ This is daily climatic data from Dodoma in Tanzania, from 1935 to 2013.  (Footno
 
 | Fig. 16. Closing the previous data file| To start again |
 | ------------- |-----------|
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20correlations%20dialogue%20diamonds.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20correlations%20sub%20dialogue%20diamonds.png){width="2.5in" height="2.5in"}|       
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/File%20Menu%20Close%20Data%20File.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Data%20window%20No%20Data.png){width="2.5in" height="2.5in"}|       
 
-&#8594; Use **File > Open from Library**. This time take the option to **Load from Instat Collection** and then press **Browse**, Fig. 17.
+&#8594; Use **File > Open from Library**. This time take the option to **Load from Instat Collection** and then press **Browse**.
 
 &#8594; Choose **Climatic** and select the Excel file **Climatic_guide_datasets**.
 
-This file has multiple sheets.  You are to choose the sheet called Dodoma, see Fig. 
+This file has multiple sheets.  Choose the one called Dodoma, see Fig. 17 
 
-| Fig. 16. Closing the previous data file| To start again |
-| ------------- |-----------|
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20correlations%20dialogue%20diamonds.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20correlations%20sub%20dialogue%20diamonds.png){width="2.5in" height="2.5in"}|
+ | Fig. 17 Opening the Dodoma sheet  |
+| ------------- |
+| ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Import%20Excel%20Dodoma%20file.png)| 
 
 | Fig. 17. Closing the previous data file| To start again |
 | ------------- |-----------|
