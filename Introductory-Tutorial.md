@@ -415,7 +415,7 @@ The third preparatory step is to change the Year column, which is numeric, into 
 
 | Fig. 22. Converting the Year column to an ordered factor| The resulting data|
 | ------------- |-----------|
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/right%20click%20for%20factor%20Dodoma.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Dodoma%20data%20ready%20for%20the%20summaries.png){width="2.5in" height="2.5in"}|
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/right%20click%20for%20factor%20Dodoma.png) width="100" height="100" | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Dodoma%20data%20ready%20for%20the%20summaries.png) width="100" height="100"|
 
 The daily data are now ready to be summarised to produce the yearly means.
 
