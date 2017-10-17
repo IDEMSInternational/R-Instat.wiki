@@ -379,10 +379,35 @@ This is designed to be a column calculator.  It has multiple keyboards.
 
 This should produce a new column of data.
 
+The next step is to apply a filter, so the data for analysis only start in 1958, i.e. when the new column just produced is TRUE.  Many common tasks from the Prepare menu are quickly accessible through a special right-click menu which is also shown now. 
+
+&#8594; Put the cursor in the row with the names and right-click, Fig. 20.
+
+&#8594; Choose the Filter dialogue from this menu, Fig 20.
+  
+| Fig. 20. The right-click menu| To choose a filter|
+| ------------- |-----------|
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/right%20click%20menu.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Prepare%20filter%20dialogue.png){width="2.5in" height="2.5in"}|
+
+&#8594; Click on the button to **Define New Filter**.
+
+&#8594; In the sub-dialogue, choose the YrTemp column and complete the condition so it reads YrTemp == TRUE (Note the double = and the TRUE MUST be in capital letters, Fig. 21
+
+| Fig. 21 Specifying a filter | |
+| ------------- |-----------|
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Prepare%20Filter%20sub-dialogue.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Prepare%20Filter%20dialogue%20completed.png){width="2.5in" height="2.5in"}|
+
+
+
+
+ 
 The next step is to change the Year column, which is numeric, into a category, or  factor type of column.  We will need this change to be able to summarise the data, below.
 
 &#8594; Go to the Year column and to the top row, with the name.  Then Right-Click, see Fig. 20.
 
+| Fig. 20. The prepare menu| With the calculate dialogue|
+| ------------- |-----------|
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/menu%20prepare%20calculations.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Prepare%20Calc%20Dodoma%20red.png){width="2.5in" height="2.5in"}|
  
 
 ### 5. Saving your data
