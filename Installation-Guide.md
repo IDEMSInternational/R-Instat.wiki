@@ -135,19 +135,25 @@ dialog shown below. The installation of Rtools can take several
 minutes. Once this is done, the R-Instat main installation will start
 automatically.
 
-![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/installRtools.png.png)
+| Fig. 13: Install R tools |
+| ------------------------ |
+| ![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/installRtools.png.png)|
 
 ### Installing R-Instat 
 
 <a name="step15"></a>15.  The first dialog to be displayed will be a welcome dialog. Click
     > **Next** to proceed.
 
-![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/welcometoR-instat.png.png)
+| Fig. 14: Welcome to R-Instat |
+| ---------------------------- |
+| ![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/welcometoR-instat.png.png) |
 
 16.  On the Select Installation Folder dialog, we recommend leaving the
     default path and clicking **Next**.
 
-![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Installation-Guide/selectinstallation.PNG)
+| Fig.15: Select Installation |
+| --------------------------- |
+| ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Installation-Guide/selectinstallation.PNG) |
 
 
 17.  Finally, click **Install** when you reach the Ready to Install
@@ -155,7 +161,9 @@ automatically.
     installation to proceed. Click on **Finish** after completion of the
     installation.
 
-![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Installation-Guide/installR-Instat.png.png)
+| Fig. 16: Install R-Instat |
+| ------------------------- |
+| ![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Installation-Guide/installR-Instat.png.png) |
 
 After a successful installation, you should be able to see a new icon
 on your desktop with the name R-Instat 0.4.5 as well as a folder named
@@ -176,19 +184,25 @@ If you do not see this message box (and no errors appear) then you can
 assume the R packages installed correctly as it is likely you already
 had the necessary folder structures.
 
-![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Installation-Guide/openR-Instat.png.png)
+| Fig. 17: Open R-Instat |
+| ---------------------- |
+| ![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Installation-Guide/openR-Instat.png.png) |
 
 When any command is taking a bit longer to run (in this case installing
 packages), you will see the “Sorry for the wait” dialog box (below),
 just to let you know R-Instat is still running and hasn’t frozen.
 
-![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Installation-Guide/sorrywait.png.png)
+| Fig. 18: Sorry Wait |
+| ------------------- |
+| ![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Installation-Guide/sorrywait.png.png) |
 
 After clicking **Yes**, another message box may appear saying: “*Would you
 like to create a personal library”*. Please click **Yes** again to allow
 R to install packages to the specified folder.
 
-![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Installation-Guide/personallib.png.png)
+| Fig. 19: Personal Lib |
+| --------------------- |
+| ![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Installation-Guide/personallib.png.png) |
 
 The very first time you use R-Instat this may take several minutes, as
 many R packages will be installed. Please be patient! After your first
