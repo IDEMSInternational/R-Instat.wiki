@@ -452,6 +452,12 @@ We have one more small preparatory step to do first.  This is because the Year c
 | ------------- |-----------|
 |![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Prepare%20Duplicate%20column.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/right%20click%20for%20numeric%20Dodoma.png){width="2.5in" height="2.5in"}|
 
+At last we are ready to produce the graphs.
+
+
+| Fig. 25. Duplicating a column| Making the resulting column numeric|
+| ------------- |-----------|
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Menu%20Describe%20Specific%20red.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20Specific%20Line%20Plot%20Dodoma%20red.png){width="2.5in" height="2.5in"}|
 
 
 ### 5. Saving the data
