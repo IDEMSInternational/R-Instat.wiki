@@ -23,7 +23,7 @@ If you already have these software installed, the installer should detect them, 
 
 3.  If the software determines that you are lacking any of the prerequisites mentioned above, it will prompt you to install them. Otherwise it will go straight to installing R-Instat (go to [step 15](#step15)). If prerequisites are missing, the following dialog box will appear. Click **Next** to continue.
 
-| Fig. 1 Welcome_Prerequisites |
+| Fig. 1 Welcome Prerequisites |
 | ------------------- |
 | ![Welcome to the Prerequisites Steup Wizard](https://github.com/africanmathsinitiative/R-Instat/blob/master/docs/img/wiki/Installation-Guide/welcome-prerequisites.png) |
 
@@ -33,7 +33,7 @@ If you already have these software installed, the installer should detect them, 
     recommended to change the default check boxes. Click **Next** to
     start installing the checked prerequisites.
 
-| Fig. 2: Prerequisites_Install |
+| Fig. 2: Prerequisites Install |
 | ------------------ |
 | ![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/prerequisites%20install.png.png) |
 
@@ -61,21 +61,21 @@ If you already have these software installed, the installer should detect them, 
 
 7.  Click **Next** on the following dialog
 
-| Fig.5: WelcometoR |
+| Fig.5: Welcome to R |
 | -------------- |
 | ![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/welcometoR.png.png) |
 
 8.  The following dialog then displays the license, which you accept by
     clicking **Next.**
 
-| Fig. 6: Rlicence |
+| Fig. 6: R licence |
 | ------------- |
 | ![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/Rlicence.png.png) |
 
 9.  Then click **Next** again on the following dialog to accept the
     default path for R installation
 
-| Fig. 7: Rlocation |
+| Fig. 7: R location |
 | ------------ |
 | ![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/Rlocation.png.png) |
 
@@ -85,7 +85,7 @@ If you already have these software installed, the installer should detect them, 
 **Warning** : If you do not
     select all at this stage, R-Instat will not run.
 
-| Fig. 8: Installationoptions |
+| Fig. 8: Installation options |
 | ------------- |
 | ![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/installationoptions.png.png) |
 
@@ -100,7 +100,9 @@ If you already have these software installed, the installer should detect them, 
 12.  Again, we recommend leaving all the default settings on the Select
     Start Menu Folder dialog and clicking **Next**
 
-![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/smartmenu.png.png)
+| Fig. 10: Smart Menu |
+| ---------------- |
+| ![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/smartmenu.png.png) |
 
 13.  On the Select Additional Tasks dialog shown below, you can choose
     which shortcuts to create. **Save version number in registry** must
@@ -109,7 +111,9 @@ If you already have these software installed, the installer should detect them, 
     click on **Finish**. The installer will then proceed to installing
     the next prerequisite, if any: in our case, Rtools.
 
-![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/additionaltasksforR.png.png)
+| Fig. 11: Additional tasks for R |
+| ------------------------------- |
+| ![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/additionaltasksforR.png.png) |
 
 ### Installing Rtools
 
@@ -120,7 +124,9 @@ If you already have these software installed, the installer should detect them, 
     If **Edit the System PATH.** is not checked during installation,
     you will not be able to export data from R-Instat as an Excel file without reinstalling Rtools.
 
-![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/additionaltasksforRtools.png)
+| Fig. 12: Additional tasks for R tools |
+| ------------------------------------- |
+| ![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/additionaltasksforRtools.png) |
 
 All other dialogs displayed during the Rtools installation can remain
 unchanged. We recommend leaving all defaults settings except the one
