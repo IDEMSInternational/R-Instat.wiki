@@ -23,7 +23,7 @@ If you already have these software installed, the installer should detect them, 
 
 3.  If the software determines that you are lacking any of the prerequisites mentioned above, it will prompt you to install them. Otherwise it will go straight to installing R-Instat (go to [step 15](#step15)). If prerequisites are missing, the following dialog box will appear. Click **Next** to continue.
 
-| **Fig. 1 Welcome_Prerequisites** |
+| Fig. 1 Welcome_Prerequisites |
 | ------------------- |
 | ![Welcome to the Prerequisites Steup Wizard](https://github.com/africanmathsinitiative/R-Instat/blob/master/docs/img/wiki/Installation-Guide/welcome-prerequisites.png) |
 
@@ -33,7 +33,9 @@ If you already have these software installed, the installer should detect them, 
     recommended to change the default check boxes. Click **Next** to
     start installing the checked prerequisites.
 
-![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/prerequisites%20install.png.png)
+| Fig. 2: Prerequisites_Install |
+| ------------------ |
+| ![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/prerequisites%20install.png.png) |
 
 ### Installing Microsoft .NET Framework. 
 
@@ -44,14 +46,18 @@ If you already have these software installed, the installer should detect them, 
     click on **Finish**. The installer will then start installing the
     next prerequisites if any, in our case: R for Windows 3.4.1
 
-![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/netframework.png.png)
+| Fig. 3: Net framework |
+| --------------- |
+| ![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/netframework.png.png) |
 ### Installing R for Windows 3.4.1
 
 6.  You will be first asked to choose the language you wish to use
     during the installation. Select your preferred language and then
     click **OK**
 
-![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/language.png.png)
+| Fig. 4: Language |
+| -------------- |
+| ![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/language.png.png) |
 
 7.  Click **Next** on the following dialog
 
