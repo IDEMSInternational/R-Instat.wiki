@@ -454,10 +454,21 @@ We have one more small preparatory step to do first.  This is because the Year c
 
 At last we are ready to produce the graphs.
 
+&#8594; Use **Describe > Specific > Line Plot**, Fig. 26. 
 
-| Fig. 25. Duplicating a column| Making the resulting column numeric|
+&#8594; Complete the dialogue as shown in Fig. 26 for the **mean_Tmax**. Press **OK**.
+
+| Fig. 26. The line plot menu| And the dialogue|
 | ------------- |-----------|
 |![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Menu%20Describe%20Specific%20red.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20Specific%20Line%20Plot%20Dodoma%20red.png){width="2.5in" height="2.5in"}|
+
+The resulting graph is shown in Fig. 27.
+
+&#8594; Return to the Line Plot dialogue and swap mean_Tmin for mean_Tmax.  Press OK to give the second graph also shown in Fig. 27 
+
+| Fig. 27. The graph for Tmax| And for Tmin|
+| ------------- |-----------|
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Graph%20for%20mean%20Tmax%20Dodoma.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Graph%20for%20mean%20Tmin%20Dodoma.png){width="2.5in" height="2.5in"}|
 
 
 ### 5. Saving the data
