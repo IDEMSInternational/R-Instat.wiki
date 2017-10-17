@@ -331,11 +331,21 @@ This is daily climatic data from Dodoma in Tanzania, from 1935 to 2013.  (Footno
 
 &#8594; Choose **Climatic** and select the Excel file **Climatic_guide_datasets**.
 
-This file has multiple sheets.  Choose the one called Dodoma, see Fig. 17 
+&#8594; This file has multiple sheets.  Choose the one called **Dodoma**, see Fig. 17 
 
  | Fig. 17 Opening the Dodoma sheet  |
 | ------------- |
 | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Import%20Excel%20Dodoma%20file.png)| 
+
+An initial objective is to provide time series graphs for the annual mean temperatures and also for the total annual rainfall.  The data are daily, and hence have first to be organised for this analysis.
+
+The data are shown in Fig. 18.  There are 28
+
+| Fig. 18 The Dodoma daily data and a summary  |
+| ------------- |
+| ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Data%20plus%20summary%20Dodoma.png)| 
+
+ 
 
 | Fig. 17. Closing the previous data file| To start again |
 | ------------- |-----------|
