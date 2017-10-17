@@ -122,6 +122,7 @@ automatically.
 
 16.  On the Select Installation Folder dialog, we recommend leaving the
     default path and clicking **Next**.
+
 ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Installation-Guide/selectinstallation.PNG)
 
 
@@ -130,7 +131,7 @@ automatically.
     installation to proceed. Click on **Finish** after completion of the
     installation.
 
-
+![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Installation-Guide/installR-Instat.png.png)
 
 After a successful installation, you should be able to see a new icon
 on your desktop with the name R-Instat 0.4.5 as well as a folder named
@@ -151,22 +152,19 @@ If you do not see this message box (and no errors appear) then you can
 assume the R packages installed correctly as it is likely you already
 had the necessary folder structures.
 
-> ![](media/image17.png){width="6.268055555555556in"
-height="3.4173917322834644in"}
+![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Installation-Guide/openR-Instat.png.png)
 
 When any command is taking a bit longer to run (in this case installing
 packages), you will see the “Sorry for the wait” dialog box (below),
 just to let you know R-Instat is still running and hasn’t frozen.
 
-> ![](media/image17.png){width="3.2152777777777777in"
-height="2.446068460192476in"}
+![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Installation-Guide/sorrywait.png.png)
 
 After clicking **Yes**, another message box may appear saying: “*Would you
 like to create a personal library”*. Please click **Yes** again to allow
 R to install packages to the specified folder.
 
-> ![](media/image18.png){width="3.9583333333333335in"
-> height="1.96875in"}
+![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Installation-Guide/personallib.png.png)
 
 The very first time you use R-Instat this may take several minutes, as
 many R packages will be installed. Please be patient! After your first
