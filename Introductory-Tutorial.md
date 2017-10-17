@@ -311,12 +311,35 @@ It is easy to follow instructions without being clear on the main points being c
 * Some dialogues have sub-dialogues that give more options.
 * On the statistical side it was very easy to produce "multiple graphs".  They are useful.
 * Finally we wonder whether you consider Fig. 15 to be a
-graph or a table?. The merging of these ideas is one reason
+graph or a table?. It has some characteristics of both and the merging of these ideas is one reason
 we have chosen to distinguish between **Describe** and **Model** in
-our menus in R-Instat, rather than the more traditional **Graphics**
-and **Statistics**.
+the menus in R-Instat, rather than the more traditional **Graphics** and **Statistics**.
 
+### 8. A second data set
 
+This is daily climatic data from Dodoma in Tanzania, from 1935 to 2013.  (Footnote:  We are very grateful to the Tanzania Met Authority who have given permission for these data to be used for training purposes.)
+
+&#8594; If the diamonds data are still in R-Instat then use **File > Close Data File**, Fig. 16.
+
+&#8594; You will be asked if you are sure.  Respond **Yes**.
+
+| Fig. 16. Closing the previous data file| To start again |
+| ------------- |-----------|
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20correlations%20dialogue%20diamonds.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20correlations%20sub%20dialogue%20diamonds.png){width="2.5in" height="2.5in"}|       
+
+&#8594; Use **File > Open from Library**. This time take the option to **Load from Instat Collection** and then press **Browse**, Fig. 17.
+
+&#8594; Choose **Climatic** and select the Excel file **Climatic_guide_datasets**.
+
+This file has multiple sheets.  You are to choose the sheet called Dodoma, see Fig. 
+
+| Fig. 16. Closing the previous data file| To start again |
+| ------------- |-----------|
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20correlations%20dialogue%20diamonds.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20correlations%20sub%20dialogue%20diamonds.png){width="2.5in" height="2.5in"}|
+
+| Fig. 17. Closing the previous data file| To start again |
+| ------------- |-----------|
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20correlations%20dialogue%20diamonds.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20correlations%20sub%20dialogue%20diamonds.png){width="2.5in" height="2.5in"}|
 
 ### 5. Saving your data
 
