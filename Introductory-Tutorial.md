@@ -558,31 +558,20 @@ Of course many analyses are possible.  For example:
 | ------------- |
 | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/efc%20data%20with%20factors%20and%20boxplots.png)| 
 
-
+&#8594; Before finishing, save the data so the changes made above are kept, and the analyses could continue.
   
-  
- 
-
-
-
-
-
-
-
-### Looking at the R commands
+### 12. Looking at the R commands
 
 We are aiming for R-Instat to be accessible for beginners to statistics
 packages - but we assume that some of you may have some familiarity with
 R already. If not, then read, but omit this next task.
 
-Go to ***View ⇒ Log Window***. Copy the contents from the top to at
-least the first line that says ***mosaic*** (as shown in the Fig 3).
+Go to ***View ⇒ Log Window***, or press the log window icon on the toolbar. Copy the contents from the top to at
+least the first line that produces a graph.
 Then open R (or an R environment like RStudio) and paste the contents.
 You should get the same graph.
 
-  Fig. 3 Copying contents in log window
-  ![https://lh3.googleusercontent.com/tnYICMQy2n3zGPczAsWU5Uocq3gKHel-Y9WnD1YYwuPcKcNfSyqhZMR2PUe9AvS67Whw3xWfBegVI1qnfYTRzEClDwU9zfJWt9zGKVPHryJCECwZtm5IDCKUz6br1Afk8QHztPq1](media/image6.png){width="4.10494094488189in" height="3.096953193350831in"}
-
+ 
 We are keen to encourage more experienced users to consider starting an
 analysis in R-Instat and finishing in R if they need to.
 
@@ -590,38 +579,7 @@ And, in addition, if things go wrong, you could try running the last
 commands in R, or send us the R code that was generated and didn't do
 what you wanted.
 
-### 12. Saving your data again
-
-If you have followed this exploration then you now have 3 unconnected
-data frames in R-Instat. An analysis will often have multiple data
-frames, but usually they will be connected, e.g. from a multilevel
-survey, or in situations with primary data together with another data
-frame containing summary values. Unconnected data would usually be in
-separate analyses.
-
-The most common situation is to save the current data so the analysis
-can be resumed on a later occasion.
-
-  Fig. 12 Saving or exporting data and other aspects of an analysis
-  ![](media/image35.jpg){width="3.0196741032370955in" height="2.690255905511811in"}
-
-Within R-Instat the data frames plus the associated metadata are
-stored in an “Instat object”. If you save graphs or models, then these
-are added, as further metadata, to their corresponding data frame and
-will also be saved.
-
-You may also wish to save the contents of the output window, or the
-log file of R commands, using the menu options shown in Fig. 12.
-
-An alternative is to export data, etc. This option is also shown in
-Fig. 12. The data from a single data frame can be saved, Fig. 12a, as
-an RDS file to use in R, or in a wide range of other formats such as
-Excel, csv, SPSS or Stata.
-
-  Fig. 12a Exporting data
-  ![](media/image37.jpg){width="3.046580271216098in" height="1.2569805336832895in"}
-
-## An R-Instat Snapshot
+## 13. An R-Instat Snapshot
 
 We provide a short description of where we are, menu by menu, and
 where we are heading in future versions.
@@ -693,7 +651,7 @@ j)  **Help menu.** There is a lot to do here to have good help
 Now you are "on your own"! We hope you will enjoy playing with
 R-Instat and look forward to your reflections and feedback.
 
-## Feedback and reporting bugs
+### 14. Feedback and reporting bugs
 
 R-Instat is still under active development with many improvements and
 new features planned for future versions. We appreciate feedback you can
