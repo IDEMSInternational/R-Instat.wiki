@@ -269,7 +269,7 @@ In Fig. 13 the correspondence of the median in the 2 summaries is marked.  Are a
 
 | Fig. 13 Curious results from a violin plot |
 | ------------- |
-| ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20Violin%20plot%20Diamonds.png)|
+| ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20Violin%20plot%20Diamonds.png)|
 
 &#8594; Examine this further?  (Hint consider the dialogue **Describe > One Variable > Frequencies**.)      
 
@@ -287,7 +287,7 @@ over. Then choose the ***Options button*** and .
 
 | Fig. 14. The Correlations dialogue|And sub-dialogue |
 | ------------- |-----------|
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20correlations%20dialogue%20diamonds.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20correlations%20sub%20dialogue%20diamonds.png){width="2.5in" height="2.5in"}|       
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20correlations%20dialogue%20diamonds.png) | ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20correlations%20sub%20dialogue%20diamonds.png){width="2.5in" height="2.5in"}|       
 
 &#8594; Select the ***Pairwise Plot***. Then press ***Return*** 
 
@@ -295,7 +295,7 @@ over. Then choose the ***Options button*** and .
 
  | Fig. 15 Correlations |
 | ------------- |
-| ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20correlations%20diamonds.png)| 
+| ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20correlations%20diamonds.png)| 
   
 ### 7. Reflections
 
@@ -324,7 +324,7 @@ This is daily climatic data from Dodoma in Tanzania, from 1935 to 2013.  (Footno
 
 | Fig. 16. Closing the previous data file| To start again |
 | ------------- |-----------|
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/File%20Menu%20Close%20Data%20File.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Data%20window%20No%20Data.png){width="2.5in" height="2.5in"}|       
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/File%20Menu%20Close%20Data%20File.png) | ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Data%20window%20No%20Data.png){width="2.5in" height="2.5in"}|       
 
 &#8594; Use **File > Open from Library**. This time take the option to **Load from Instat Collection** and then press **Browse**.
 
@@ -334,7 +334,7 @@ This is daily climatic data from Dodoma in Tanzania, from 1935 to 2013.  (Footno
 
  | Fig. 17 Opening the Dodoma sheet  |
 | ------------- |
-| ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Import%20Excel%20Dodoma%20file.png)| 
+| ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Import%20Excel%20Dodoma%20file.png)| 
 
 An initial objective is to provide time series graphs for the annual mean temperatures, both maximum and minimum .  The data are daily, and hence have first to be organised for this analysis.  Hence dialogues in the Prepare menu will be used, to put the data in the "right shape" for the analysis.  
 
@@ -344,7 +344,7 @@ One difference from the diamonds example above is that missing values are immedi
 
 | Fig. 18 The Dodoma daily data and a summary  |
 | ------------- |
-| ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Data%20plus%20summary%20Dodoma.png)| 
+| ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Data%20plus%20summary%20Dodoma.png)| 
 
 &#8594; Use the Describe > One Variable > Summarise dialogue again, as in Fig. 12, to produce the summaries also shown in Fig. 18.
 
@@ -364,7 +364,7 @@ Often the preparation of the data includes calculating further columns.
 
 | Fig. 19. The prepare menu| With the calculate dialogue|
 | ------------- |-----------|
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/menu%20prepare%20calculations.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Prepare%20Calc%20Dodoma%20red.png){width="2.5in" height="2.5in"}|
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/menu%20prepare%20calculations.png) | ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Prepare%20Calc%20Dodoma%20red.png){width="2.5in" height="2.5in"}|
 
 This is designed to be a column calculator.  It has multiple keyboards.
 
@@ -388,7 +388,7 @@ The next step is to apply a filter, so the data for analysis only start in 1958,
   
 | Fig. 20. The right-click menu| To choose a filter|
 | ------------- |-----------|
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/right%20click%20menu.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Prepare%20filter%20dialogue.png){width="2.5in" height="2.5in"}|
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/right%20click%20menu.png) | ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Prepare%20filter%20dialogue.png){width="2.5in" height="2.5in"}|
 
 &#8594; Click on the button in Fig. 20 to **Define New Filter**.
 
@@ -398,7 +398,7 @@ The next step is to apply a filter, so the data for analysis only start in 1958,
 
 | Fig. 21 Specifying the filter | And then applying it|
 | ------------- |-----------|
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Prepare%20Filter%20sub-dialogue.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Prepare%20Filter%20dialogue%20completed.png){width="2.5in" height="2.5in"}|
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Prepare%20Filter%20sub-dialogue.png) | ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Prepare%20Filter%20dialogue%20completed.png){width="2.5in" height="2.5in"}|
 
 &#8594; Press the button to **Add Condition**, Fig. 21 and then press **Return**.
 
@@ -414,7 +414,7 @@ The third preparatory step is to change the Year column, which is numeric, into 
 
 | Fig. 22. Converting the Year column to an ordered factor| The resulting data|
 | ------------- |-----------|
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/right%20click%20for%20factor%20Dodoma.png) {width="100" height="100"} | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Dodoma%20data%20ready%20for%20the%20summaries.png) {width="100" height="100"}|
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/right%20click%20for%20factor%20Dodoma.png) {width="100" height="100"} | ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Dodoma%20data%20ready%20for%20the%20summaries.png) {width="100" height="100"}|
 
 The daily data are now ready to be summarised to produce the yearly means.
 
@@ -422,7 +422,7 @@ The daily data are now ready to be summarised to produce the yearly means.
 
 | Fig. 23. Menu for Column Summaries| With the resulting dialogue|
 | ------------- |-----------|
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Prepare%20menu%20Reshape.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Prepare%20Column%20Summaries%20Dodoma%20Red.png){width="2.5in" height="2.5in"}|
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Prepare%20menu%20Reshape.png) | ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Prepare%20Column%20Summaries%20Dodoma%20Red.png){width="2.5in" height="2.5in"}|
 
 &#8594; Complete the dialogue as shown in Fig. 23, i.e. Tmin and Tmax into the main receiver, Year into the other receiver, and the option ticked to Omit Missing Values.
 
@@ -434,7 +434,7 @@ The daily data are now ready to be summarised to produce the yearly means.
 
 | Fig. 24. Summaries sub-dialogue| With the resulting data|
 | ------------- |-----------|
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Prepare%20Column%20Summaries%20Sub-Dialogue%20Dodoma%20red.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Dodoam%20data%20frames%20with%20annual%20summaries.png){width="2.5in" height="2.5in"}|
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Prepare%20Column%20Summaries%20Sub-Dialogue%20Dodoma%20red.png) | ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Dodoam%20data%20frames%20with%20annual%20summaries.png){width="2.5in" height="2.5in"}|
 
 Fig. 24 also shows we now have 2 data frames, one at the daily level and the other with the annual summaries.  This second data frame is what is needed for the graphs.  
 
@@ -450,7 +450,7 @@ We have one final small preparatory step to do first.  This is because the Year 
 
 | Fig. 25. Duplicating a column| Making the resulting column numeric|
 | ------------- |-----------|
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Prepare%20Duplicate%20column.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/right%20click%20for%20numeric%20Dodoma.png){width="2.5in" height="2.5in"}|
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Prepare%20Duplicate%20column.png) | ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/right%20click%20for%20numeric%20Dodoma.png){width="2.5in" height="2.5in"}|
 
 At last we are ready to produce the graphs.
 
@@ -460,7 +460,7 @@ At last we are ready to produce the graphs.
 
 | Fig. 26. The line plot menu| And the dialogue|
 | ------------- |-----------|
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Menu%20Describe%20Specific%20red.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20Specific%20Line%20Plot%20Dodoma%20red.png){width="2.5in" height="2.5in"}|
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Menu%20Describe%20Specific%20red.png) | ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20Specific%20Line%20Plot%20Dodoma%20red.png){width="2.5in" height="2.5in"}|
 
 The resulting graph is shown in Fig. 27.
 
@@ -468,7 +468,7 @@ The resulting graph is shown in Fig. 27.
 
 | Fig. 27. The graph for Tmax| And for Tmin|
 | ------------- |-----------|
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Graph%20for%20mean%20Tmax%20Dodoma.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Graph%20for%20mean%20Tmin%20Dodoma.png){width="2.5in" height="2.5in"}|
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Graph%20for%20mean%20Tmax%20Dodoma.png) | ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Graph%20for%20mean%20Tmin%20Dodoma.png){width="2.5in" height="2.5in"}|
 
 ### 10. Saving the data
 
@@ -481,7 +481,7 @@ could resume later.
 
 | Fig. 28. Saving the data set| |
 | ------------- |-----------|
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/file%20Menu%20Save%20As.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/File%20Save%20As%20Dodoma%20Tutorial.png){width="2.5in" height="2.5in"}|
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/file%20Menu%20Save%20As.png) | ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/File%20Save%20As%20Dodoma%20Tutorial.png){width="2.5in" height="2.5in"}|
 
 The RDS extension is added, to signify it is saved as
 an R data file. This is the "silver lining" we mentioned in Section 8.  Once the data have been organised the resulting file, with the two data frames, can be opened in the future, and the analysis can then be continued.  
@@ -501,13 +501,13 @@ and Fig. 29 shows part of one page.
 
 | Fig. 29 The survey on caring for the elderly by family members  |
 | ------------- |
-| ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/EUROFAMCARE%20questions.png)| 
+| ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/EUROFAMCARE%20questions.png)| 
 
 Fig. 30 shows a sample of the efc data in R-Instat.  The names of the variables can be explained by comparison with Fig. 29.  For example with the variable called **c82cop1** the **c** signifies it is a question about the carer.  The **82** is because it was question 82 in the questionnaire (Fig. 29) and **cop1** is because it was the first question concerning coping.  Hence, in Fig. 30, the name e17age is the age of the elderly person being cared for.
 
 | Fig. 30 The efc data  |
 | ------------- |
-| ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/efc%20data%20in%20R-instat.png)| 
+| ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/efc%20data%20in%20R-instat.png)| 
 
 More information is needed to be able to analyse this sort of data.
   
@@ -517,7 +517,7 @@ More information is needed to be able to analyse this sort of data.
 
 | Fig. 31 The column metadata  |
 | ------------- |
-| ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/column%20metadata%20efc%20data.png)| 
+| ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/column%20metadata%20efc%20data.png)| 
 
 Three items from Fig. 31 are as follows:
 * The column names also have a label.  This is often the question in the questionnaire. 
@@ -538,7 +538,7 @@ Notice that in Fig. 32 the numbers **0 and 1** are now called **Levels**, while 
 
 | Fig. 32. Converting columns into factors| The Levels/Labels dialogue|
 | ------------- |-----------|
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/changing%20efc%20columns%20to%20factors.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Levels%20Labels%20dialogue.png){width="2.5in" height="2.5in"}|
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/changing%20efc%20columns%20to%20factors.png) | ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Levels%20Labels%20dialogue.png){width="2.5in" height="2.5in"}|
 
 These data are now ready to produce tables and graphs.  
 
@@ -556,7 +556,7 @@ Of course many analyses are possible.  For example:
 
 | Fig. 33 The efc data with factors and boxplots  |
 | ------------- |
-| ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/efc%20data%20with%20factors%20and%20boxplots.png)| 
+| ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/efc%20data%20with%20factors%20and%20boxplots.png)| 
 
 &#8594; Before finishing, save the data so the changes made above are kept, and the analyses could continue.
   
