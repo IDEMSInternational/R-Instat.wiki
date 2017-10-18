@@ -532,19 +532,31 @@ These category columns are now to be changed into factors.
 
 &#8594; **Repeat** for all the category columns in the data set.  You can mark multiple columns and convert them together, Fig. 32.
 
-&#8594; To understand factors in R-Instat a little more go to c175empl.  Right-click on the number 18 and choose Levels/Labels.  (If that option isn't enabled, then you haven't yet made that column into a factor, so do that first.)  The result is shown in Fig. 32.
+&#8594; To understand factors in R-Instat a little more **go to c175empl**.  **Right-click on the number 18** and choose **Levels/Labels**.  (If that option isn't enabled, then you haven't yet made that column into a factor, so do that first.)  The result is shown in Fig. 32.
 
-Notice that the numbers **0 and 1** are now called **Levels**, while **no and yes** are the **Labels**.
+Notice that in Fig. 32 the numbers **0 and 1** are now called **Levels**, while **no and yes** are the **Labels**.
 
 | Fig. 32. Converting columns into factors| The Levels/Labels dialogue|
 | ------------- |-----------|
 |![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/changing%20efc%20columns%20to%20factors.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Levels%20Labels%20dialogue.png){width="2.5in" height="2.5in"}|
 
+These data are now ready to produce tables and graphs.  
 
+&#8594; Close the Column metadata window, either by clicking on the icon in the toolbar, or from the View menu.
+
+Start with 2 familiar dialogues from earlier, as examples try: 
+
+&#8594; Use **Describe > One Variable > Summarise**.  Add **all the columns** and press **OK**.
+
+&#8594; Use **Describe > One Variable > Graph**. Choose the 9 columns from **c82cop1 to c90cop9** and press **OK**.
   
-    
+Of course many analyses are possible.  For example:
 
+&#8594; Use the Describe > Specific > Boxplot dialogue to produce the grph in Fig. 33 of the number of hours of care against the level of dependency.    
 
+| Fig. 33 The efc data with factors and boxplots  |
+| ------------- |
+| ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/efc%20data%20with%20factors%20and%20boxplots.png)| 
 
 
   
