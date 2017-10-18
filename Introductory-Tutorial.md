@@ -53,8 +53,7 @@ When R-Instat runs for the very first time after installation, then if you have 
 before, or an updated version or R has been installed, you may see the message box asking, *“Would you like to use
 a personal library instead?”*.
 
-| ------------------------ |
-> | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/personal%20library.png) |
+> ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/personal%20library.png) 
 
 &#8594; Click **Yes** for the software to proceed
 to install the required R packages onto your computer into a folder in
