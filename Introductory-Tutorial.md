@@ -519,6 +519,31 @@ More information is needed to be able to analyse this sort of data.
 | ------------- |
 | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/column%20metadata%20efc%20data.png)| 
 
+Three items from Fig. 31 are as follows:
+* The column names also have a label.  This is often the question in the questionnaire. 
+* All the columns are currently **numeric**.
+* The categorical columns have a set of **value labels**, e.g. male = 1, female = 2.
+
+In R and hence R-Instat the categorical columns are called **factors**.  
+
+These category columns are now to be changed into factors.  
+
+&#8594; Go to the **number 2**, i.e. the left hand side of the second row (2 e15relat). **Right-click** and choose the option to **Convert to Factor**.
+
+&#8594; **Repeat** for all the category columns in the data set.  You can mark multiple columns and convert them together, Fig. 32.
+
+&#8594; To understand factors in R-Instat a little more go to c175empl.  Right-click on the number 18 and choose Levels/Labels.  (If that option isn't enabled, then you haven't yet made that column into a factor, so do that first.)  The result is shown in Fig. 32.
+
+Notice that the numbers **0 and 1** are now called **Levels**, while **no and yes** are the **Labels**.
+
+| Fig. 32. Converting columns into factors| The Levels/Labels dialogue|
+| ------------- |-----------|
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/changing%20efc%20columns%20to%20factors.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Levels%20Labels%20dialogue.png){width="2.5in" height="2.5in"}|
+
+
+  
+    
+
 
 
 
