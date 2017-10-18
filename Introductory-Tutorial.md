@@ -470,7 +470,6 @@ The resulting graph is shown in Fig. 27.
 | ------------- |-----------|
 |![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Graph%20for%20mean%20Tmax%20Dodoma.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Graph%20for%20mean%20Tmin%20Dodoma.png){width="2.5in" height="2.5in"}|
 
-
 ### 10. Saving the data
 
 Before using a different data set save these data, so you
@@ -487,9 +486,51 @@ could resume later.
 The RDS extension is added, to signify it is saved as
 an R data file. This is the "silver lining" we mentioned in Section 8.  Once the data have been organised the resulting file, with the two data frames, can be opened in the future, and the analysis can then be continued.  
 
+### 11. More data and more Windows
+
+&#8594; If you are continuing from the previous example then use **File > Close Data File** as before, Fig. 16.
+
+&#8594; Go to ***File ⇒ Open From Library***. 
+
+&#8594; Press on **Load from R** and select the package **sjmisc**.  
+
+&#8594; Select the dataset called **efc** and press **OK**.
+
+This loads a dataset that was originally in the statistics package SPSS.  The data are a subset from a large European project on caring for the elderly.  The full questionnaire is available here https://www.uke.de/extern/eurofamcare/documents/deliverables/cat_uk.pdf
+and Fig. 29 shows part of one page.
+
+| Fig. 29 The survey on caring for the elderly by family members  |
+| ------------- |
+| ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/EUROFAMCARE%20questions.png)| 
+
+Fig. 30 shows a sample of the efc data in R-Instat.  The names of the variables can be explained by comparison with Fig. 29.  For example with the variable called **c82cop1** the **c** signifies it is a question about the carer.  The **82** is because it was question 82 in the questionnaire (Fig. 29) and **cop1** is because it was the first question concerning coping.  Hence, in Fig. 30, the name e17age is the age of the elderly person being cared for.
+
+| Fig. 30 The efc data  |
+| ------------- |
+| ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/efc%20data%20in%20R-instat.png)| 
+
+More information is needed to be able to analyse this sort of data.
+  
+&#8594; Choose View > Column Metadata or click on the icon with an i in the toolbar.
+
+&#8594; Edit the size of this window so it looks similar to Fig. 31.
+
+| Fig. 31 The column metadata  |
+| ------------- |
+| ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/column%20metadata%20efc%20data.png)| 
 
 
-### 11. A third data set
+
+
+  
+  
+ 
+
+
+
+
+
+
 
 ### Looking at the R commands
 
