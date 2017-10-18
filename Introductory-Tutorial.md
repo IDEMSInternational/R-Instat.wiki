@@ -53,7 +53,7 @@ When R-Instat runs for the very first time after installation, then if you have 
 before, or an updated version or R has been installed, you may see the message box asking, *“Would you like to use
 a personal library instead?”*.
 
-> ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/personal%20library.png) 
+> ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/personal%20library.png) 
 
 &#8594; Click **Yes** for the software to proceed
 to install the required R packages onto your computer into a folder in
@@ -72,7 +72,7 @@ like to create a personal library”*.
 
 &#8594; Please click **Yes** again to allow R to install packages to the specified folder.
 
-> ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/personal%20library%20again.png  )
+> ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/personal%20library%20again.png  )
 
 This very first time you use R-Instat may take several minutes, as
 many R packages will be installed. Please be patient! After your first
@@ -98,7 +98,7 @@ this:
 
 | Fig. 1: R-Instat main Interface |
 | ------------- |
-| ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Introductory%20screen.png)|
+| ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Introductory%20screen.png)|
 
 ### 2. A first task - Importing data from the library
 
@@ -118,7 +118,7 @@ examples in his own documentation.)
 
 | Fig. 2. Using a library dataset| |
 | ------------- |-----------|
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/menu%20File%20open%20from%20library.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/dialogue%20Open%20from%20library.png)|
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/menu%20File%20open%20from%20library.png) | ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/dialogue%20Open%20from%20library.png)|
 
  
 
