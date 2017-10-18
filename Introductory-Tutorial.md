@@ -32,12 +32,7 @@ We have thought carefully about the R packages we use, but we have had
 sometimes to deviate from ‘standard’ R code to achieve the
 functionality of R-Instat. The R code, with the package names, can be
 seen in R-Instat’s log window. R users might also find this feature
-useful, for example, to learn the syntax of the
-
-|----------------|
-|[ggplot2](http://ggplot2.org/)| 
-
-package, which R-Instat’s graphics
+useful, for example, to learn the syntax of the[ggplot2](http://ggplot2.org/)package, which R-Instat’s graphics
 dialogs use. We have made it easy to open the log file in an RStudio
 script window for users who would like to transition into managing and
 writing R scripts.
@@ -58,7 +53,8 @@ When R-Instat runs for the very first time after installation, then if you have 
 before, or an updated version or R has been installed, you may see the message box asking, *“Would you like to use
 a personal library instead?”*.
 
-> ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/personal%20library.png)
+| ------------------------ |
+> | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/personal%20library.png) |
 
 &#8594; Click **Yes** for the software to proceed
 to install the required R packages onto your computer into a folder in
