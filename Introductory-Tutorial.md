@@ -131,7 +131,7 @@ press ***OK***.
 
 | Fig. 3 The diamonds data |
 | ------------- |
-| ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/data%20diamonds.png)|
+| ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/data%20diamonds.png)|
 
 &#8594; Scroll to the bottom of the data to see it appears to have
 just 1000 rows. It is just a window onto part of the data frame which is stored in full in R.
@@ -141,7 +141,7 @@ just 1000 rows. It is just a window onto part of the data frame which is stored 
 
 | Fig. 4. Viewing a data set| |
 | ------------- |-----------|
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/right-click%20bottom.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/R%20Viewer%20with%20dialonds.png)|
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/right-click%20bottom.png) | ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/R%20Viewer%20with%20dialonds.png)|
 
 There are 10 columns (variables) of data in this file, of which 7 are **numeric** and 3  are **categorical**.  R calls categorical columns **factors** and they are denoted by an "f" after the column name.  These categorical columns are actually ordered, for example the second column, namely the **cut** of the diamonds ranges from **Fair** to **Ideal**.  Ordered categorical columns are denoted by "**(o.f)**" after the column name in R-Instat.
 
@@ -156,7 +156,7 @@ just select all the columns and then click on ***Add***, Fig. 5.
 
 | Fig. 5. One Variable graphs dialogue| |
 | ------------- |-----------|
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/describe%20one%20variable%20graph%20menu.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20one%20variable%20graph%20dialogue.png)|
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/describe%20one%20variable%20graph%20menu.png) | ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20one%20variable%20graph%20dialogue.png)|
 
 In the dialog in Fig. 5 the radio button changed from ***Facets*** to
 ***Combine Graph***, see Fig. 6. That is because the selected variables are of
@@ -166,7 +166,7 @@ different data types. Some columns are categorical while others are numeric.
 
 | Fig. 6. One Variable graphs| |
 | ------------- |-----------|
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20one%20variable%20graph%20dialogue%20completed.png) width=200px height=200px | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20one%20variabel%20graph%20diamonds%201.png) width=50px height=50px|
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20one%20variable%20graph%20dialogue%20completed.png) width=200px height=200px | ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20one%20variabel%20graph%20diamonds%201.png) width=50px height=50px|
 
 You may already be familiar with boxplots?  We explain a little about them later, though this tutorial is primarily to show how to use R-Instat, rather than to teach statistics.
 
@@ -176,7 +176,7 @@ Often, the results from using a dialogue can be improved, so you wish to use it 
 
 | Fig. 7. Use the toolbar to return to a dialogue|Or to any of the recent dialogues |
 | ------------- |-----------|
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Last%20dialogue.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Last%2010%20dialogues.png)|
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Last%20dialogue.png) | ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Last%2010%20dialogues.png)|
   
 You see the dialogue has "remembered" the settings just as you left it, when you pressed OK.  This is often what you want.
 
@@ -200,7 +200,7 @@ The dialogue didn't work.  Instead it gives a message that "The name cannot cont
 
 | Fig. 8. The One Variable Graph dialogue again|With a faceted graph |
 | ------------- |-----------|
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20one%20variable%20graph%20dialogue%20completed%20again.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20one%20variabel%20graph%20diamonds%202.png)|
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20one%20variable%20graph%20dialogue%20completed%20again.png) | ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20one%20variabel%20graph%20diamonds%202.png)|
 
 This shows a **faceted** graph, Fig. 8.  This is a multiple graph where the y-axis, by default is the same for all the graphs.  This is often what is wanted for a multiple graph, because you don't then need the axis to be labelled for each variable.  However it isn't what we need here.  The different variables have very different scales and we need to reflect this in the graph.
 
@@ -216,13 +216,13 @@ You now see a sub-dialogue with just 2 tabs, Fig. 9. One tab allows you to chang
 
 | Fig. 9. The One variable graph sub-dialogue| The next graph |
 | ------------- |-----------|
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20one%20variable%20graph%20sub-dialogue.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20one%20variabel%20graph%20diamonds%203.png)|
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20one%20variable%20graph%20sub-dialogue.png) | ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20one%20variabel%20graph%20diamonds%203.png)|
 
 &#8594; Choose the **Describe > View Graph** dialogue to examine this last graph further, Fig. 10.
 
 | Fig. 10. The Describe menu again|With the View Graph dialogue |
 | ------------- |-----------|
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20menu%20view%20graph.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20view%20graph%20dialogue.png)|
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20menu%20view%20graph.png) | ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20view%20graph%20dialogue.png)|
 
 
 &#8594;  Press OK to show the graphs in a separate (interactive) window, Fig. 11.  
@@ -231,7 +231,7 @@ You now see a sub-dialogue with just 2 tabs, Fig. 9. One tab allows you to chang
 
 | Fig. 11. The View Graph results|Including a numerical summary |
 | ------------- |-----------|
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20view%20graph%20diamonds%20all.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20view%20graph%20diamonds%201.png)|
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20view%20graph%20diamonds%20all.png) | ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20view%20graph%20diamonds%201.png)|
  
 ### 4. Some summaries 
 
@@ -245,7 +245,7 @@ Often analyses involve numerical as well as graphical summaries.  We show this i
 
 | Fig. 12. The One Variable Summarise dialogue|With some results |
 | ------------- |-----------|
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20one%20variable%20summary.png) | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Introductory-Tutorial/Describe%20one%20variable%20summary%20results.png){width="2.5in" height="2.5in"}|       
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20one%20variable%20summary.png) | ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20one%20variable%20summary%20results.png){width="2.5in" height="2.5in"}|       
 
 This is almost right, but the variable marked in a red box in Fig. 12 is not quite clear.  It has more than 7 levels (categories), so the remaining ones have been put together.
 
