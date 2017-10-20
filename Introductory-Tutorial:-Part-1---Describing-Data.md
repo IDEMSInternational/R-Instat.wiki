@@ -282,7 +282,7 @@ over. Then choose the ***Options button*** and .
 
 | Fig. 14. The Correlations dialogue|And sub-dialogue |
 | ------------- |-----------|
-|<img src="https://github.com/africanmathsinitiative/R-Instat-Help/blob/https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20correlations%20dialogue%20diamonds.png" width="300" height = "300"> | <img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20correlations%20sub%20dialogue%20diamonds.png" width="250" height = "250">|       
+|<img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20correlations%20dialogue%20diamonds.png" width="300" height = "300"> | <img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20correlations%20sub%20dialogue%20diamonds.png" width="250" height = "250">|       
 
 &#8594; Select the ***Pairwise Plot***. Then press ***Return*** 
 
@@ -290,7 +290,7 @@ over. Then choose the ***Options button*** and .
 
  | Fig. 15 Correlations |
 | ------------- |
-| ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20correlations%20diamonds.png)| 
+| <img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20correlations%20diamonds.png" width="500" height = "500">| 
   
 ### 7. Reflections
 
