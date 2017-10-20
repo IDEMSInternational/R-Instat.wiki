@@ -171,7 +171,7 @@ could resume later.
 
 | Fig. 28. Saving the data set| |
 | ------------- |-----------|
-|<img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/file%20Menu%20Save%20As.png" width="400" height="400">  | <img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/File%20Save%20As%20Dodoma%20Tutorial.png" width="400" height="400"> |
+|<img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/file%20Menu%20Save%20As.png" width="300" height="300">  | <img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/File%20Save%20As%20Dodoma%20Tutorial.png" width="450" height="300"> |
 
 The RDS extension is added, to signify it is saved as
 an R data file. This is the "silver lining" we mentioned in Section 8.  Once the data have been organised the resulting file, with the two data frames, can be opened in the future, and the analysis can then be continued.
