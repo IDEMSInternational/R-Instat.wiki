@@ -5,7 +5,7 @@ This tutorial guide follows on from Part 1 and Part 2 of the introductory tutori
 
 ### 1. The efc data set
 
-&#8594; If you are continuing from the previous example then use **File > Close Data File** as before, Fig. 16.
+&#8594; If you are continuing from the previous example then use **File > Close Data File** as before.
 
 &#8594; Go to ***File ⇒ Open From Library***. 
 
