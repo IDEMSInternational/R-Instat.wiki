@@ -298,8 +298,8 @@ It is easy to follow instructions without being clear on the main points being c
 
 * **File > Open from Library** was used to choose a data set for analysis.  Similarly the **File > Open** dialogue can be used to import your own data.
 * The data were well organised and ready for analysis, so we used the **Describe** menu.
-* Initial exploration of data often starts by examining variables one at a time.  So we started with the Describe > One Variable > Graph dialogue.
-* In almost every dialog the first step is to select the variables for analysis.  
+* Initial exploration of data often starts by examining variables one at a time.  So we started with the **Describe > One Variable > Graph** dialogue.
+* In almost every dialog the first step is to **select the variables** for analysis.  
 * We often had to return to a dialogue to refine the analysis.
 * The dialogues "remembered" their last settings, so small changes were quick to do.
 * Some dialogues have sub-dialogues that give more options.
@@ -310,9 +310,9 @@ we have chosen to distinguish between **Describe** and **Model** in
 the menus in R-Instat, rather than the more traditional **Graphics** and **Statistics**.
 
 ### 8. Next steps
-You can continue exploring the describe menu with this data set and produce more tables and graphs that explore the data. The next part of the tutorial introduces dialogs in the Prepare menu using a second data set from the R-Instat library. 
+You can continue exploring the describe menu with this data set and produce more tables and graphs that explore the data. The next part of the tutorial introduces dialogues in the **Prepare** menu using a second data set from the R-Instat library. 
 
-### 14. Feedback and reporting bugs
+### 9. Feedback and reporting bugs
 
 R-Instat is still under active development with many improvements and
 new features planned for future versions. We appreciate feedback you can
