@@ -137,6 +137,11 @@ just 1000 rows. It is just a window onto part of the data frame which is stored 
 | ------------- |-----------|
 |![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/right-click%20bottom.png) | ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/R%20Viewer%20with%20dialonds.png)|
 
+| Fig. 4. Viewing a data set| |
+| ------------- |-----------|
+|<img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/right-click%20bottom.png" width="400" height = "400"> | <img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/R%20Viewer%20with%20dialonds.png" width="400" height = "400">|
+
+
 There are 10 columns (variables) of data in this file, of which 7 are **numeric** and 3  are **categorical**.  R calls categorical columns **factors** and they are denoted by an "f" after the column name.  These categorical columns are actually ordered, for example the second column, namely the **cut** of the diamonds ranges from **Fair** to **Ideal**.  Ordered categorical columns are denoted by "**(o.f)**" after the column name in R-Instat.
 
 These data are already well prepared for analysis, so we go straight to R-Instat's Describe menu and show some graphs.
