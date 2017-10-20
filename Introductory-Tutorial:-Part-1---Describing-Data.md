@@ -118,13 +118,7 @@ examples in his own documentation.)
 
 | Fig. 2. Using a library dataset| |
 | ------------- |-----------|
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/menu%20File%20open%20from%20library.png) | ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/dialogue%20Open%20from%20library.png)|
-
- 
-
-  ![](media/image21.png){width="3.5625in" height="3.25in"}
-
-  
+| <img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/menu%20File%20open%20from%20library.png" width="400" height = "400"> | <img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/dialogue%20Open%20from%20library.png" width="400" height = "400">|
 
 &#8594; Now return to the dialog, *select the **diamonds** dataset again* and
 press ***OK***.  
