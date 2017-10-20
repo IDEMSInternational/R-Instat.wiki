@@ -3,7 +3,7 @@
 ## Introduction
 This tutorial guide follows on from Part 1 and Part 2 of the introductory tutorial. We recommend starting doing those first, although this part is independent of the data and steps from Part 1 and 2.
 
-## 1. The efc data set
+### 1. The efc data set
 
 &#8594; If you are continuing from the previous example then use **File > Close Data File** as before, Fig. 16.
 
@@ -55,7 +55,7 @@ Notice that in Fig. 32 the numbers **0 and 1** are now called **Levels**, while 
 
 | Fig. 32. Converting columns into factors| The Levels/Labels dialogue|
 | ------------- |-----------|
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/changing%20efc%20columns%20to%20factors.png) | ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Levels%20Labels%20dialogue.png){width="2.5in" height="2.5in"}|
+|<img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/changing%20efc%20columns%20to%20factors.png" width="400" height="400"> | <img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Levels%20Labels%20dialogue.png" width="400" height="400">|
 
 These data are now ready to produce tables and graphs.  
 
@@ -77,7 +77,7 @@ Of course many analyses are possible.  For example:
 
 &#8594; Before finishing, save the data so the changes made above are kept, and the analyses could continue.
   
-### 12. Looking at the R commands
+### 2. Looking at the R commands
 
 We are aiming for R-Instat to be accessible for beginners to statistics
 packages - but we assume that some of you may have some familiarity with
@@ -87,7 +87,6 @@ Go to ***View ⇒ Log Window***, or press the log window icon on the toolbar. Co
 least the first line that produces a graph.
 Then open R (or an R environment like RStudio) and paste the contents.
 You should get the same graph.
-
  
 We are keen to encourage more experienced users to consider starting an
 analysis in R-Instat and finishing in R if they need to.
@@ -96,7 +95,7 @@ And, in addition, if things go wrong, you could try running the last
 commands in R, or send us the R code that was generated and didn't do
 what you wanted.
 
-## 13. An R-Instat Snapshot
+### 3. An R-Instat Snapshot
 
 We provide a short description of where we are, menu by menu, and
 where we are heading in future versions.
