@@ -54,7 +54,7 @@ Often the preparation of the data includes calculating further columns.
 
 | Fig. 19. The prepare menu| With the calculate dialogue|
 | ------------- |-----------|
-|<img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/menu%20prepare%20calculations.png" width="400" height="300"> | <img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Prepare%20Calc%20Dodoma%20red.png" width="400" height="400">|
+|<img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/menu%20prepare%20calculations.png" width="250" height="250"> | <img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Prepare%20Calc%20Dodoma%20red.png" width="550" height="350">|
 
 This is designed to be a column calculator.  It has multiple keyboards.
 
