@@ -83,7 +83,7 @@ We are aiming for R-Instat to be accessible for beginners to statistics
 packages - but we assume that some of you may have some familiarity with
 R already. If not, then read, but omit this next task.
 
-Go to ***View ⇒ Log Window***, or press the log window icon on the toolbar. Copy the contents from the top to at
+Go to ***View ⇒ Log Window***, or press the **log window icon** on the toolbar. Copy the contents from the top to at
 least the first line that produces a graph.
 Then open R (or an R environment like RStudio) and paste the contents.
 You should get the same graph.
@@ -123,7 +123,7 @@ c)  **Spreadsheet Operations.** We are fairly happy with the way the
 
 d)  **Prepare menu** This is reasonably complete. There are good
     facilities for calculating new columns, for dealing with numeric
-    and factors and also some for manipulating text and date columns.
+    and factor columns and also some for manipulating text and date columns.
     Merging and stacking facilities have been enhanced for this
     version. The dialogs for filtering, appending and unstacking data
     are also there, and will be enhanced further. We can now cope with
@@ -139,7 +139,7 @@ f)  **Describe menu.** You can summarise data quite well, and we now
     long time on graphics and have recently managed to implement
     facilities for the powerful ***themes*** component of ggplot2.
     This is still to be improved further as will other ggplot
-    features, particularly adding to our list of available geoms..
+    features, particularly for mapping and also adding to our list of available geoms.
 
 g)  **Model menu.** There is still a lot to be added here. We are happy
     with the structure of the menu, but improvements are needed for
@@ -160,7 +160,7 @@ i)  **Procurement menu.** This is for the analysis of procurement data
     of these facilities will be in future versions.
 
 j)  **Help menu.** There is a lot to do here to have good help
-    facilities. We will also add tooltips in dialogs. We have started
+    facilities. We will also add tooltips in dialogues. We have started
     to produce a series of short videos to explain a range of aspects
     concerning the use of R-Instat which will be available to users.
 
