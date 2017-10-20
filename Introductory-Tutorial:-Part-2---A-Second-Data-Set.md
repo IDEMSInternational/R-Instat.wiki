@@ -177,7 +177,7 @@ The RDS extension is added, to signify it is saved as
 an R data file. This is the "silver lining" we mentioned in Section 8.  Once the data have been organised the resulting file, with the two data frames, can be opened in the future, and the analysis can then be continued.
 
 ### 5. Next steps
-There is much more interesting analyses that can be explored with this data in R-Instat and we encourage you to now try this. The next part of the tutorial focuses on working with labelled data.
+There are more analyses that can be explored with this data in R-Instat and we encourage you now to try. The next part of the tutorial focuses on working with labelled data.
 
 ### 6. Feedback and reporting bugs
 
