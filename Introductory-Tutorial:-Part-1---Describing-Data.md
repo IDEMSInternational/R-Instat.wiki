@@ -254,7 +254,7 @@ The levels are now all given for that factor column.
 
 In Fig. 13 the correspondence of the median in the 2 summaries is marked.  Are any other values the same?  Is the correspondence useful to understand (or to teach) what a boxplot provides.
 
-###5.  A small challenge 
+### 5.  A small challenge 
 
 &#8594; Return to the Describe > One Variable > Graph dialogue.  
 
@@ -264,7 +264,7 @@ In Fig. 13 the correspondence of the median in the 2 summaries is marked.  Are a
 
 | Fig. 13 Curious results from a violin plot |
 | ------------- |
-| ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20Violin%20plot%20Diamonds.png)|
+| <img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20Violin%20plot%20Diamonds.png" width="550" height = "350">|
 
 &#8594; Examine this further?  (Hint consider the dialogue **Describe > One Variable > Frequencies**.)      
 
@@ -282,7 +282,7 @@ over. Then choose the ***Options button*** and .
 
 | Fig. 14. The Correlations dialogue|And sub-dialogue |
 | ------------- |-----------|
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20correlations%20dialogue%20diamonds.png) | ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20correlations%20sub%20dialogue%20diamonds.png){width="2.5in" height="2.5in"}|       
+|<img src="https://github.com/africanmathsinitiative/R-Instat-Help/blob/https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20correlations%20dialogue%20diamonds.png" width="300" height = "300"> | <img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20correlations%20sub%20dialogue%20diamonds.png" width="250" height = "250">|       
 
 &#8594; Select the ***Pairwise Plot***. Then press ***Return*** 
 
