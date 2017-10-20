@@ -12,7 +12,7 @@ This is daily climatic data from Dodoma in Tanzania, from 1935 to 2013.  (Footno
 
 | Fig. 16. Closing the previous data file| To start again |
 | ------------- |-----------|
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/File%20Menu%20Close%20Data%20File.png) | ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Data%20window%20No%20Data.png){width="2.5in" height="2.5in"}|       
+|<img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/File%20Menu%20Close%20Data%20File.png"> | <img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Data%20window%20No%20Data.png" width="250" height="250">|       
 
 &#8594; Use **File > Open from Library**. This time take the option to **Load from Instat Collection** and then press **Browse**.
 
