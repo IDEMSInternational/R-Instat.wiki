@@ -37,7 +37,7 @@ More information is needed to be able to analyse this sort of data.
 | ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/column%20metadata%20efc%20data.png)| 
 
 Three items from Fig. 31 are as follows:
-* The column names also have a label.  This is often the question in the questionnaire. 
+* The column variables also have a **label** as well as their **name**.  Here the **variable label** is often the question in the questionnaire. 
 * All the columns are currently **numeric**.
 * The categorical columns have a set of **value labels**, e.g. male = 1, female = 2.
 
