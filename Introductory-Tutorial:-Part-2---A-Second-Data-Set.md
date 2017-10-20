@@ -150,7 +150,7 @@ At last we are ready to produce the graphs.
 
 | Fig. 26. The line plot menu| And the dialogue|
 | ------------- |-----------|
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Menu%20Describe%20Specific%20red.png) | ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20Specific%20Line%20Plot%20Dodoma%20red.png){width="2.5in" height="2.5in"}|
+|<img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Menu%20Describe%20Specific%20red.png" width="400" height="400">  | <img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20Specific%20Line%20Plot%20Dodoma%20red.png" width="400" height="400"> |
 
 The resulting graph is shown in Fig. 27.
 
@@ -158,7 +158,7 @@ The resulting graph is shown in Fig. 27.
 
 | Fig. 27. The graph for Tmax| And for Tmin|
 | ------------- |-----------|
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Graph%20for%20mean%20Tmax%20Dodoma.png) | ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Graph%20for%20mean%20Tmin%20Dodoma.png){width="2.5in" height="2.5in"}|
+|<img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Graph%20for%20mean%20Tmax%20Dodoma.png" width="400" height="400"> | <img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Graph%20for%20mean%20Tmin%20Dodoma.png" width="400" height="400">|
 
 ### 4. Saving the data
 
@@ -171,7 +171,7 @@ could resume later.
 
 | Fig. 28. Saving the data set| |
 | ------------- |-----------|
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/file%20Menu%20Save%20As.png) | ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/File%20Save%20As%20Dodoma%20Tutorial.png){width="2.5in" height="2.5in"}|
+|<img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/file%20Menu%20Save%20As.png" width="400" height="400">  | <img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/File%20Save%20As%20Dodoma%20Tutorial.png" width="400" height="400"> |
 
 The RDS extension is added, to signify it is saved as
 an R data file. This is the "silver lining" we mentioned in Section 8.  Once the data have been organised the resulting file, with the two data frames, can be opened in the future, and the analysis can then be continued.
