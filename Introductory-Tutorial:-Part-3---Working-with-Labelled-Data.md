@@ -59,23 +59,23 @@ Notice that in Fig. 32 the numbers **0 and 1** are now called **Levels**, while 
 
 These data are now ready to produce tables and graphs.  
 
-&#8594; Close the Column metadata window, either by clicking on the icon in the toolbar, or from the View menu.
+&#8594; Close the Column metadata window, either by clicking on the **icon in the toolbar**, or from the **View menu**.
 
-Start with 2 familiar dialogues from earlier, as examples try: 
+Start with 2 familiar dialogues from earlier, (Part 1 of the tutorial) as examples.  So try: 
 
-&#8594; Use **Describe > One Variable > Summarise**.  Add **all the columns** and press **OK**.
+&#8594;  **Describe > One Variable > Summarise**.  Add **all the columns** and press **OK**.
 
-&#8594; Use **Describe > One Variable > Graph**. Choose the 9 columns from **c82cop1 to c90cop9** and press **OK**.
+&#8594;  **Describe > One Variable > Graph**. Choose the 9 columns from **c82cop1 to c90cop9** and press **OK**.
   
 Of course many analyses are possible.  For example:
 
-&#8594; Use the Describe > Specific > Boxplot dialogue to produce the grph in Fig. 33 of the number of hours of care against the level of dependency.    
+&#8594; Use the **Describe > Specific > Boxplot** dialogue to produce the graph in Fig. 33 of the number of hours of care against the level of dependency.    
 
 | Fig. 33 The efc data with factors and boxplots  |
 | ------------- |
 | ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/efc%20data%20with%20factors%20and%20boxplots.png)| 
 
-&#8594; Before finishing, save the data so the changes made above are kept, and the analyses could continue.
+&#8594; Before finishing, save the data (as shown in Part 2 of the tutorial) so the changes made above are kept, and the analyses could continue.
   
 ### 2. Looking at the R commands
 
