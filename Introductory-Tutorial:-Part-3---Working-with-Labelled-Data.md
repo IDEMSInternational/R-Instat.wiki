@@ -28,7 +28,7 @@ Fig. 30 shows a sample of the efc data in R-Instat.  The names of the variables 
 
 More information is needed to be able to analyse this sort of data.
   
-&#8594; Choose View > Column Metadata or click on the icon with an i in the toolbar.
+&#8594; Choose **View > Column Metadata** or click on the **icon with an i** in the toolbar.
 
 &#8594; Edit the size of this window so it looks similar to Fig. 31.
 
