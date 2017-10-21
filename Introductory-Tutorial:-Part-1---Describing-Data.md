@@ -208,7 +208,7 @@ You now see a sub-dialogue with just 2 tabs, Fig. 9. One tab allows you to chang
 |<img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20menu%20view%20graph.png" width="250" height = "250"> | <img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20view%20graph%20dialogue.png" width="550" height = "350">|
 
 
-&#8594;  Press OK to show the graphs in a separate (interactive) window, Fig. 11.    
+&#8594;  Press **OK** to show the graphs in a separate (interactive) window, Fig. 11.    
 &#8594; Hover over a particular graph to add numerical summaries automatically, Fig. 11.
 
 | Fig. 11. The View Graph results|Including a numerical summary |
