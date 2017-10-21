@@ -89,7 +89,7 @@ this:
 
 ### 2. A first task - Importing data from the library
 
-&#8594; Go to ***File &#8658; Open From Library***.   
+&#8594; Go to ***File > Open From Library***.   
 &#8594; Click on the ***From Package*** dropdown and choose ***ggplot2***.   
 &#8594; Choose the first example,
 ***diamonds*** as shown in Fig. 8. You should see that a second
@@ -126,7 +126,7 @@ These data are already well prepared for analysis, so we go straight to R-Instat
    
 ### 3. Some Graphs
 
-&#8594; Go to ***Describe &#8658; One Variable &#8658; Graph**, Fig. 5.  
+&#8594; Go to ***Describe > One Variable > Graph**, Fig. 5.  
 &#8594; * ***Right-click*** in the variables selector and choose the option to **Add All**. (Or you can
 just select all the columns and then click on ***Add***, Fig. 5.
 
@@ -206,7 +206,7 @@ You now see a sub-dialogue with just 2 tabs, Fig. 9. One tab allows you to chang
 
 Often analyses involve numerical as well as graphical summaries.  We show this in R-Instat with a further dialogue, which is also shown on the menu in Fig. 5
 
-&#8594; Go to ***Describe &#8658; One Variable &#8658; Summarise***.  
+&#8594; Go to ***Describe > One Variable > Summarise***.  
 &#8594; Select all the variables again (as you did with for the first use of the Graph dialogue), Fig. 12.  
 &#8594; Press **OK** to give the results also shown in Fig. 12.
 
@@ -240,7 +240,7 @@ In Fig. 13 the correspondence of the median in the 2 summaries is marked.  Are a
 
 ### 6. A more ambitious analysis
 
-&#8594; Go to the ***Describe &#8658; Multivariate &#8658; Correlations*** dialog.  (Note that only the numeric columns are
+&#8594; Go to the ***Describe > Multivariate > Correlations*** dialog.  (Note that only the numeric columns are
 visible for this dialog.)  
 &#8594; Select the **Multiple Columns** button at the top of the dialogue, Fig. 14.   
 &#8594;  Select the first 2 variables (Carat and Depth) and the last two (y and z), Fig. 14.  
