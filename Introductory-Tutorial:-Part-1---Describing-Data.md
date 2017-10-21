@@ -130,7 +130,7 @@ press ***OK***.
 &#8594; Scroll to the bottom of the data to see it appears to have
 just 1000 rows. It is just a window onto part of the data frame which is stored in full in R.
 
-&#8594; Use <right click> on the bottom tab, Fig. 4.
+&#8594; Use <right click> on the bottom tab, Fig. 4.  
 &#8594; Choose the last option, namely **View Data**.  This is one way to see all the rows, also shown in Fig. 4.
 
 | Fig. 4. Viewing a data set| |
