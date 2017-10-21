@@ -1,5 +1,3 @@
-**This document is still in draft form and not yet complete**
-
 ## Introduction
 
 Welcome to this R-Instat introductory tutorial. R-Instat is a free, menu
