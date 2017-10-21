@@ -125,7 +125,7 @@ press ***OK***.
 
 &#8594; Scroll to the bottom of the data to see it appears to have
 just 1000 rows. It is just a window onto part of the data frame which is stored in full in R.  
-&#8594; Use <right click> on the bottom tab, Fig. 4.  
+&#8594; Use **right click** on the bottom tab, Fig. 4.  
 &#8594; Choose the last option, **View Data**.  This is one way to see all the rows, also shown in Fig. 4.
 
 | Fig. 4. Viewing a data set| |
@@ -161,7 +161,7 @@ You may already be familiar with boxplots?  We explain a little about them later
 
 Often, the results from using a dialogue can be improved, so you wish to use it again. You could use the same menu options as in Fig. 5, but there is a quicker way.
 
-&#8594; Click on the little dialogue picture on the toolbar, see Fig. 7, which takes you straight back to the previous dialogue.  (Or the next icon lets you return to any of the recently used dialogues.
+&#8594; Click on the little dialogue picture on the toolbar, see Fig. 7, which takes you  back to the previous dialogue.  (Or the next icon lets you return to any of the recently used dialogues.)
 
 | Fig. 7. Use the toolbar to return to a dialogue|Or to any of the recent dialogues |
 | ------------- |-----------|
@@ -190,7 +190,7 @@ The dialogue didn't work.  Instead it gives a message that "The name cannot cont
 This shows a **faceted** graph, Fig. 8.  This is a multiple graph where the y-axis, by default is the same for all the graphs.  This is often what is wanted for a multiple graph, because you don't then need the axis to be labelled for each variable.  However it isn't what we need here.  The different variables have very different scales and we need to reflect this in the graph.
 
 &#8594; Return to the same dialogue again.   
-&#8594; Click on the Graph Options button.
+&#8594; Click on the **Graph Option**s button.
 
 You now see a sub-dialogue with just 2 tabs, Fig. 9. One tab allows you to change the type of graph that is shown.
 
