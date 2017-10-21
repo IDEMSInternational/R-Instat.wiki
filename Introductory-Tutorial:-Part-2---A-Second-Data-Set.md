@@ -1,5 +1,3 @@
-**This document is still in draft form and not yet complete**
-
 ## Introduction
 This tutorial guide follows on from Part 1 of the introductory tutorial. We recommend starting with Part 1, although this part is independent of the data and steps from Part 1.
  
