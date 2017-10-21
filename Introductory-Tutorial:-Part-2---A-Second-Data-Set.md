@@ -164,7 +164,7 @@ The resulting graph is shown in Fig. 27.
 
 Before using a different data set save these data, so you could resume later. 
 
-&#8594; Use the **File ⇒ Save As** dialog, Fig. 28. Choose the option **Save Data As**. 
+&#8594; Use the **File ? Save As** dialog, Fig. 28. Choose the option **Save Data As**. 
 
 &#8594; Press on **Browse** in the dialogue, Fig. 28. Choose a suitable directory and name.  Press **OK** when you return to the Save Data dialogue.
 
@@ -185,19 +185,18 @@ new features planned for future versions. We appreciate feedback you can
 have to help us improve R-Instat. There are several ways you can provide
 your feedback:
 
-1. For general feedback you can contact us via email at
-[R-Instat@AfricanMathsInitiative.net](mailto:rinstat@africanmathsinitiative.net).
+1. For general feedback you can contact us via email at R-Instat (at) AfricanMathsInitiative.net
 
 2. Our [issues
 page](https://github.com/africanmathsinitiative/R-Instat/issues) on our
 [GitHub](https://github.com/africanmathsinitiative/R-Instat/) account
 can be used to report specific bugs or suggestions and this is the most
 direct way to contact the development team. Note that our issues page is
-publicly visible to anyone. It can be accessed here:
-<https://github.com/africanmathsinitiative/R-Instat/issues>. Click the
+publicly visible to anyone. It can be accessed here: 
+[https://github.com/africanmathsinitiative/R-Instat/issues](https://github.com/africanmathsinitiative/R-Instat/issues). Click the
 green **New Issue** button on the right side to send your message.
 
-When reporting a bug or problem, it’s most helpful to us if you can be
+When reporting a bug or problem, it's most helpful to us if you can be
 as specific as possible and detail how to reproduce the bug, pasting the
 R code from the log file and attaching data if possible.
 
