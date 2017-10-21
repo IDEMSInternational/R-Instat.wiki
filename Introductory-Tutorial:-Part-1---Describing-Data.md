@@ -26,22 +26,11 @@ special menu for the analysis of climatic data and R-Instat follows
 this tradition, as well as including another special menu for the
 analysis of public procurement data.
 
-We have thought carefully about the R packages we use, but we have had
-sometimes to deviate from ‘standard’ R code to achieve the
-functionality of R-Instat. The R code, with the package names, can be
-seen in R-Instat’s log window. R users might also find this feature
-useful, for example, to learn the syntax of the[ggplot2](http://ggplot2.org/)package, which R-Instat’s graphics
-dialogs use. We have made it easy to open the log file in an RStudio
-script window for users who would like to transition into managing and
-writing R scripts.
-
 We **strongly recommend** following the [installation instructions](https://github.com/africanmathsinitiative/R-Instat/wiki/Installation-Guide) when installing R-Instat.
 In this document, we focus on introducing you to using R-Instat once it is installed.
 
 The ADI (R-Instat) Team
 [R-Instat@AfricanMathsInitiative.net](mailto:R-Instat@AfricanMathsInitiative.net)
-
-## Table of Contents
 
 ## Running R-Instat for the first time
 
