@@ -102,15 +102,11 @@ this:
 
 ### 2. A first task - Importing data from the library
 
-&#8594; Go to ***File ⇒ Open From Library***. 
-
-&#8594; Click on the ***From Package***
-dropdown and choose ***ggplot2***. 
-
+&#8594; Go to ***File ⇒ Open From Library***.   
+&#8594; Click on the ***From Package*** dropdown and choose ***ggplot2***.   
 &#8594; Choose the first example,
 ***diamonds*** as shown in Fig. 8. You should see that a second
-***Help*** button is now enabled, just below the list of datasets.
-
+***Help*** button is now enabled, just below the list of datasets.  
 &#8594; Click on that button to get further information about the dataset.
 This help is shown in a window in a browser. (It is the dataset used by 
 Hadley Wickham, the author of ggplot2, for many of the
@@ -128,8 +124,7 @@ press ***OK***.
 | ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/data%20diamonds.png)|
 
 &#8594; Scroll to the bottom of the data to see it appears to have
-just 1000 rows. It is just a window onto part of the data frame which is stored in full in R.
-
+just 1000 rows. It is just a window onto part of the data frame which is stored in full in R.  
 &#8594; Use <right click> on the bottom tab, Fig. 4.  
 &#8594; Choose the last option, namely **View Data**.  This is one way to see all the rows, also shown in Fig. 4.
 
