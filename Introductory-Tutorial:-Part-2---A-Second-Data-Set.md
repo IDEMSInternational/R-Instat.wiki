@@ -74,7 +74,7 @@ This should produce a new column of data.
 
 The next step is to apply a **filter**, so the data for analysis only start in 1958, i.e. when the new column just produced is TRUE.  Many common tasks from the Prepare menu are quickly accessible through a special **right-click menu** which is  shown in Fig. 20. 
 
-&#8594; Put the cursor in the top row (with the names) and right-click, Fig. 20.
+&#8594; Put the cursor in the top row (with the names) and **right-click**, Fig. 20.
 
 &#8594; Choose the **Filter dialogue** from this menu, Fig 20.
   
@@ -138,7 +138,7 @@ We have one final small preparatory step to do first.  This is because the Year 
 
 &#8594; Complete the dialogue as shown in Fig. 25.  Press **OK** to produce another column called **Year1**.
 
-&#8594; **Right click** on the **Year1** name and make the column **numeric** Fig. 25.
+&#8594; **Right-click** on the **Year1** name and make the column **numeric** Fig. 25.
 
 | Fig. 25. Duplicating a column| Making the resulting column numeric|
 | ------------- |-----------|
