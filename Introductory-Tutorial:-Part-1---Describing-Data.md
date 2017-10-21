@@ -46,6 +46,13 @@ a personal library instead?”*.
 to install the required R packages onto your computer into a folder in
 your documents.
 
+After clicking **Yes**, another message box may appear saying: “*Would you
+like to create a personal library”*. 
+
+&#8594; Please click **Yes** again to allow R to install packages to the specified folder.
+
+> ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/personal%20library%20again.png  )
+
 If you do not see this message box (and no errors appear) then you can
 assume the R packages were installed correctly as it is likely you already
 had the necessary folder structures.
@@ -54,14 +61,7 @@ When any command is taking a bit longer to run (in this case installing
 packages), you will see the *“Sorry for the wait”* dialog box (above),
 just to let you know R-Instat is still running and hasn’t frozen.
 
-After clicking **Yes**, another message box may appear saying: “*Would you
-like to create a personal library”*. 
-
-&#8594; Please click **Yes** again to allow R to install packages to the specified folder.
-
-> ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/personal%20library%20again.png  )
-
-This very first time you use R-Instat may take several minutes, as
+The very first time you run R-Instat, this may take several minutes, as
 many R packages will be installed. Please be patient! After your first
 use, this will be much faster as packages will already be installed.
 
