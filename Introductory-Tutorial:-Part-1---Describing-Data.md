@@ -46,8 +46,8 @@ a personal library instead?”*.
 to install the required R packages onto your computer into a folder in
 your documents.
 
-After clicking **Yes**, another message box may appear saying: “*Would you
-like to create a personal library”*. 
+After clicking **Yes**, another message box may appear saying: "*Would you
+like to create a personal library*". 
 
 &#8594; Please click **Yes** again to allow R to install packages to the specified folder.
 
