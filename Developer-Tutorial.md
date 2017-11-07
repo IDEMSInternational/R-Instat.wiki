@@ -16,27 +16,47 @@ To setup for R-Instat development, you need the following on your laptop:
 1. R (must be the latest version) which you could download from https://cran.r-project.org/
 2. RStudio which you could download from https://www.rstudio.com/products/rstudio/download/
 3. Visual Studio Community 2015 (https://www.visualstudio.com/vs-2015-product-editions) The download file is small but the installation process requires continuous internet access. If this is an issue, you may want to find an image file for Visual Studio Community 2015 which could be installed offline. 4. Create a GitHub account if you don’t have one already at https://github.com/
-5. Log in your GitHub account and create your own fork of the R-Instat project at: https://github.com/africanmathsinitiative/R-Instat by clicking the fork button on your top right and selecting your account.
-6. Install the GitHub Extension for Visual Studio by downloading it at https://visualstudio.github.com/
-7. Create a local copy of the R-Instat project on your machine (Cloning). To Clone follow this procedure: - 
+4. Log in your GitHub account and create your own **fork** of the R-Instat project at: https://github.com/africanmathsinitiative/R-Instat by clicking the fork button on your top right and selecting your account.
+5. Install the GitHub Extension for Visual Studio by downloading it at https://visualstudio.github.com/
+6. Create a local copy of the R-Instat project on your machine (**Cloning**). To Clone follow this procedure: - 
 >a)Open your remote repository from https://github.com/yourusername/R-Instat. You will see an interface similar to the one below.  
->b)Click on the green Clone or download button on the right. A small box appears below it.   
->c)Copy the URL to your repository.  
+>b)Click on the green **Clone or download** button on the right. A small box appears below it.   
+>c)Copy the URL to your repository.
+  
+|Fig.1 Cloning|
+|--------------------|
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/setup.PNG)|
  
 
  
  
-8. From your start menu, open Visual Studio. You will find an interface like the one below. On the bottom left side of the screen, click on Team Explorer to view GitHub connections manager. 
+7. From your start menu, open Visual Studio. You will find an interface like the one below. On the bottom left side of the screen, click on **Team Explorer** to view GitHub connections manager. 
+
+| Fig2. Start Menu |
+|---------------------|
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/startmenu.PNG)|
  
 
  
-9. The Team Explorer should be similar to the screen shot below. Click on the Manage Connections button, the green plug-like button on the top of the team explorer window. Then Click on the Clone link and paste the URL you copied from GitHub on the yellow textbox, then click Clone button below it. (This might take some minutes)
+8. The **Team Explorer** should be similar to the screen shot below. Click on the **Manage Connections** button, the green plug-like button on the top of the team explorer window. Then Click on the **Clone** link and paste the URL you copied from GitHub on the yellow textbox, then click Clone button below it. (This might take some minutes)
+
+|Fig3. Team Explorer|
+|----------------------|
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/teamexplorer.PNG)|
  
 
 
-Using VB.Net – your first dialog.
+## Using VB.Net – your first dialog.  
 In R-Instat, we use modal dialog boxes (Windows Forms) as a way of interacting with the user to retrieve information. Below are examples of dialog boxes in R-Instat. The main controls of our dialogs include a Selector, Receiver (Single or Multiple) and the Base Buttons. Other controls are added as needed.
 The selector contains available variables (or other objects e.g. graphs) from a data frame. Receivers indicate the selected variable for use in analysis.
+
+|Fig4. Polynomial|
+|-----------------|
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/firstdialog.PNG)|
+
+|Fig.5 One variable|
+|------------------|
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/onevariable.PNG)|
 
 
 
@@ -44,16 +64,32 @@ The selector contains available variables (or other objects e.g. graphs) from a 
 
 
 Now, let’s look at how to create your first dialog. 
-Open Visual Studio and load up the Instat project. From the Project menu, click Add Windows Form and give it an appropriate name from the dialog that appears. All our dialogs start with the prefix dlg. For our case, let’s call our dialog dlgSummaryTest and click Add.
+1. Open Visual Studio and load up the Instat project. From the **Project Menu**, click **Add Windows Form** and give it an appropriate name from the dialog that appears. All our dialogs start with the prefix *dlg*. For our case, let’s call our dialog **dlgSummaryTest** and click **Add**.
+
+|Fig.6 dlg summary test|
+|----------------------|
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/dlgsummarytest.PNG)|
+
+|Fig.7 Add new item|
+|------------------|
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/addnewitem.PNG)|
 
 
 
-From the design view of the form which appears, as shown below, go to the Properties window which is on your bottom right and change the following properties:
-FormBorderStyle to FixedToolWindow
-Maximizebox to False
-Minimizebox to False
-Text to an appropriate dialog name, in this case I will call it “Summary Test”
-Start Position to CenterScreen
+2. From the design view of the form which appears, as shown below, go to the **Properties** window which is on your bottom right and change the following properties:
+>a) FormBorderStyle to FixedToolWindow  
+>b) Maximizebox to False  
+>c) Minimizebox to False  
+>d) Text to an appropriate dialog name, in this case I will call it “Summary Test”  
+>e) Start Position to CenterScreen  
+
+|Fig.8 Design view|
+|-------------------|
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/dessignview.PNG)|
+
+**Toolbox** - Contains controls that are used in the dialogs. ucr indicates custom controls created by R-Instat developers.  
+**Solution Explorer** - Shows available items on current project.  
+**Properties Window** - Shows the properties of a selected form or control.  
 
 
 
@@ -66,28 +102,47 @@ Currently we have an empty dialog with no controls on it. Let’s look at how to
 
 
 
-Adding Controls to a dialog. 
-In our dlgSummaryTest, we will need the dialog to have simply a selector, a receiver and the base buttons. The dialog will run a simple command: calculating the summary of an individual column, hence we need a single receiver.
-To add controls on the dialog;-
-Scroll through the toolbox, find the required control (in our case we need ucrSelectorByDataFrameAddRemove). Drag and drop the control on the desired position on the dialog.  Select the control, and on the properties window change the name property to ucrSummaryTestSelector. Do the same for the single receiver and call it ucrSummaryTestReceiver and base buttons. Our base buttons always have the name ucrBase. 
-On top of the ucrSummaryTestReceiver, add a control from the tool bar called Label by dragging it in the same way. Change its Name property to lblSelectedColumn and the text property to “Selected Column” (the value of text property is what the user will see on the control). Naming conventions for VB.NET controls may be found here which we mostly follow :-  https://msdn.microsoft.com/en-us/library/aa263493(v=vs.60).aspx
-You should now have a dialog looking like this 
+## Adding Controls to a dialog. 
+
+In our **dlgSummaryTest**, we will need the dialog to have simply a selector, a receiver and the base buttons. The dialog will run a simple command: *calculating the summary of an individual column*, hence we need a single receiver.  
+
+To add controls on the dialog;-  
+
+1. Scroll through the toolbox, find the required control (in our case we need *ucrSelectorByDataFrameAddRemove*). Drag and drop the control on the desired position on the dialog.  Select the control, and on the properties window change the name property to **ucrSummaryTestSelector**. Do the same for the single receiver and call it **ucrSummaryTestReceiver** and base buttons. Our base buttons always have the name **ucrBase**. 
+2. On top of the *ucrSummaryTestReceiver*, add a control from the tool bar called Label by dragging it in the same way. Change its Name property to **lblSelectedColumn** and the text property to “Selected Column” (the value of text property is what the user will see on the control). Naming conventions for VB.NET controls may be found here which we mostly follow :-  https://msdn.microsoft.com/en-us/library/aa263493(v=vs.60).aspx
+3. You should now have a dialog looking like this 
+
+|Fig.9 Add Controls|
+|------------------|
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/summarytest.PNG)|
 
 
 
 
-Adding Code to the dialog. 
+## Adding Code to the dialog.   
 Once we have the design of our dialog created, we need to add functionality to it and the controls we’ve added. We can do this by adding code to the dialog to do what we want. 
-For our example we need our dialog to be able to give us a summary of a single column by using the summary() function in R. So how do we do this?
-To add code to a dialog, double click on the dialog or press F7 to view its code.  This opens the code editor with these lines. In VB.NET we use subroutines to do “things” when events happen. The below code is a subroutine called dlgSummaryTest_Load which handles the event Load. This means that any code inside this sub routine will be executed when the dialog Summary Test loads i.e. when the Load event happens. 
-Public Class dlgSummaryTest
-    Private Sub dlgSummaryTest_Load(sender As Object, e As EventArgs) Handles MyBase.Load
-'Any code inside here will be run when the dialog loads
-    End Sub
-End Class
+
+For our example we need our dialog to be able to give us a summary of a single column by using the **summary()** function in R. So how do we do this?
+
+To add code to a dialog, double click on the dialog or press F7 to view its code.  This opens the code editor with these lines. In VB.NET we use subroutines to do “things” when events happen. The below code is a subroutine called **dlgSummaryTest_Load** which handles the event **Load**. This means that any code inside this sub routine will be executed when the dialog Summary Test loads i.e. when the Load event happens. 
+
+
+'Public Class dlgSummaryTest  
+     'Private Sub dlgSummaryTest_Load(sender As Object, e As EventArgs) Handles MyBase.Load  
+'Any code inside here will be run when the dialog loads  
+   'End Sub  
+ 'End Class 
+
+ 
 Below is the code for our dialog which makes the dialog functional. 
 
+|Fig.10 Adding Code to Dialog|
+|----------------------------|
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/summarytest2.PNG)|  
+
+
 First, you need to add this green part which is the licence for our open source project. Make sure to add the rest of the code as well to make the dialog functional. See explanations in the green comments above the code.
+
 ' R- Instat
 ' Copyright (C) 2015-2017
 '
@@ -201,17 +256,24 @@ Public Class dlgSummaryTest
     End Sub
 End Class
 
-Key Principles – Code Repetition and Consistency
-Where possible we do not repeat code but instead re-use code. When the same code is needed more than once, it is usually sensible for it to be in its own sub routine - e.g. setting the defaults is done when loading the first time and when clicking reset, hence it goes in its own sub called SetDefaults().
-The dialog you just created contains relatively little code, considering it is doing a number of tasks, from running an R command, allowing the controls to update/be updated from the R code and passing an R command to run in R and display some output. This is because most of these tasks are in the code of the user controls. Firstly, this reduces code repetition since less code is repeated on each dialog, and secondly, it ensures the software is consistent since the user controls look and behave the same way on every dialog. Although the dialog code is short, you should understand the general system behind the controls to be able to use them properly, once you understand this, even complex dialogs become simple to create.
-Most of the sub routines defined here you will find in almost every dialog. Almost all dialogs have:
-InitialiseDialog- this sub sets initial values for the dialog and controls. This should include values that will not change on the dialog as this sub is only run the first time the dialog loads.
-SetDefaults - This sets the defaults for the (R) functions used in the dialog. This is run when the dialog first loads and when it is reset.
-SetRCodeForControls – This links the controls on the dialog to the RFunctions. During the linking, the controls will read its RFunction and update its value to be in sync with the R code. Once the controls are linked to the code, when the value of the control changes, it will update the RFunction it is linked to.
-TestOkEnabled – This sub checks whether the user has set the required information for the dialog to run and if so the Ok button is enabled, otherwise it is disabled. This runs when the value of any required control changes.
-autoTranslate(Me) – Me refers to the dialog itself and the autotranslate sub takes all the controls in Me (the dialog) and translates any display text to the chosen language.
+## Key Principles – Code Repetition and Consistency
+Where possible we do not repeat code but instead re-use code. When the same code is needed more than once, it is usually sensible for it to be in its own sub routine - e.g. setting the defaults is done when loading the first time and when clicking reset, hence it goes in its own sub called **SetDefaults()**.
 
-Testing your dialog
+The dialog you just created contains relatively little code, considering it is doing a number of tasks, from running an R command, allowing the controls to update/be updated from the R code and passing an R command to run in R and display some output. This is because most of these tasks are in the code of the user controls. Firstly, this reduces code repetition since less code is repeated on each dialog, and secondly, it ensures the software is consistent since the user controls look and behave the same way on every dialog. Although the dialog code is short, you should understand the general system behind the controls to be able to use them properly, once you understand this, even complex dialogs become simple to create.
+
+Most of the sub routines defined here you will find in almost every dialog. Almost all dialogs have:
+
+a) **InitialiseDialog**- this sub sets initial values for the dialog and controls. This should include values that will not change on the dialog as this sub is only run the first time the dialog loads.
+
+b) **SetDefaults** - This sets the defaults for the (R) functions used in the dialog. This is run when the dialog first loads and when it is reset.
+
+c) **SetRCodeForControls** – This links the controls on the dialog to the RFunctions. During the linking, the controls will read its RFunction and update its value to be in sync with the R code. Once the controls are linked to the code, when the value of the control changes, it will update the RFunction it is linked to.
+
+d) **TestOkEnabled** – This sub checks whether the user has set the required information for the dialog to run and if so the Ok button is enabled, otherwise it is disabled. This runs when the value of any required control changes.
+
+e) **autoTranslate(Me)** – Me refers to the dialog itself and the autotranslate sub takes all the controls in Me (the dialog) and translates any display text to the chosen language.
+
+## Testing your dialog
 To be able to test if your new dialog works, it needs to be accessible from R-Instat’s menu. We will add a temporary menu item to access the dialog.
 1. Open frmMain which is the main form that loads when R-Instat opens. You should see the R-Instat menu at the top of the form.
 2. Click on Describe to see the menu items and then click at the bottom of the menu to add a new item. Write “Summary test” for the new item and click enter.
