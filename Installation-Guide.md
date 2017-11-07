@@ -7,7 +7,7 @@ R-Instat is currently a Windows only software for Windows 7 or later. Mac and Li
 
 R-Instat requires the following software to be installed:
 
-1.  *.NET Framework* minimum version 4.5
+1.  *.NET Framework* minimum version 4.6
 
 2.  *R* minimum version 3.4.1
 
@@ -166,7 +166,7 @@ automatically.
 | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/installR-Instat.0.46.PNG)|
 
 After a successful installation, you should be able to see a new icon
-on your desktop with the name R-Instat 0.4.5 as well as a folder named
+on your desktop with the name R-Instat 0.4.6 as well as a folder named
 R-Instat 0.4.6 from the main menu. There is another document which
 shows how to get started running R-Instat for the first time!
 
