@@ -146,14 +146,14 @@ automatically.
 
 | Fig. 14: Welcome to R-Instat |
 | ---------------------------- |
-| ![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/welcometoR-instat.png.png) |
+| ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/0.46.PNG) |
 
 16.  On the Select Installation Folder dialog, we recommend leaving the
     default path and clicking **Next**.
 
 | Fig.15: Select Installation |
 | --------------------------- |
-| ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Installation-Guide/selectinstallation.PNG) |
+| ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/selectinstallation.0.46.PNG) |
 
 
 17.  Finally, click **Install** when you reach the Ready to Install
@@ -163,11 +163,11 @@ automatically.
 
 | Fig. 16: Install R-Instat |
 | ------------------------- |
-| ![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Installation-Guide/installR-Instat.png.png) |
+| ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/installR-Instat.0.46.PNG)|
 
 After a successful installation, you should be able to see a new icon
 on your desktop with the name R-Instat 0.4.5 as well as a folder named
-R-Instat 0.4.5 from the main menu. There is another document which
+R-Instat 0.4.6 from the main menu. There is another document which
 shows how to get started running R-Instat for the first time!
 
 ## Running R-Instat for the first time
