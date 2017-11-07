@@ -276,12 +276,21 @@ e) **autoTranslate(Me)** – Me refers to the dialog itself and the autotranslat
 ## Testing your dialog
 To be able to test if your new dialog works, it needs to be accessible from R-Instat’s menu. We will add a temporary menu item to access the dialog.
 1. Open frmMain which is the main form that loads when R-Instat opens. You should see the R-Instat menu at the top of the form.
+
 2. Click on Describe to see the menu items and then click at the bottom of the menu to add a new item. Write “Summary test” for the new item and click enter.
+
 3. Double click on the new item and this should open the code for the form with a sub for the Click event of the new item already created.
+
 4. In this sub write dlgSummaryTest.ShowDialog(). This will show our new dialog when the menu item is clicked.
+
 Now you can run the project by clicking Start in the Visual Studio toolbar.
+
 Load some data and test out your new dialog to see if it works!
+
 If it doesn’t work, go back to the example code above and compare it to your dialog code to check for differences.
+
 If it works, then now look at the R code in the output window. 
-If you are familiar with R, then you will see that some of it looks like standard R code, like the summary(...) line. And some is not standard R, like the first line which includes the InstatDataObject part.  This is because R-Instat stores all the data, metadata and objects used in a session in an InstatDataObject, a class we created in R to store the data in a way R-Instat can easily access. Hence, before running any standard R commands, we often have to extract the data we want from the InstatDataObject.
-Notice also that the parameters maxsum and na.rm are fixed at 7 and FALSE. But what if the user wants to change these? We could have added a numeric input control for specifying maxsum and a checkbox for na.rm. This is what we did in the real dialog for summary, dlgDescribeOneVariable. If you find this in the project and you will see the extra controls on the design, and looking at the code you will see some similar code to our example above, but with more code for other options that are available on the dialog. A good exercise would now be to look at this code and try to understand everything that it does.
+
+If you are familiar with R, then you will see that some of it looks like standard R code, like the summary(...) line. And some is not standard R, like the first line which includes the *InstatDataObject* part.  This is because R-Instat stores all the data, metadata and objects used in a session in an *InstatDataObject*, a class we created in R to store the data in a way R-Instat can easily access. Hence, before running any standard R commands, we often have to extract the data we want from the *InstatDataObject*.
+
+Notice also that the parameters *maxsum* and *na.rm* are fixed at 7 and FALSE. But what if the user wants to change these? We could have added a numeric input control for specifying *maxsum* and a checkbox for *na.rm*. This is what we did in the real dialog for summary, *dlgDescribeOneVariable*. If you find this in the project and you will see the extra controls on the design, and looking at the code you will see some similar code to our example above, but with more code for other options that are available on the dialog. A good exercise would now be to look at this code and try to understand everything that it does.
