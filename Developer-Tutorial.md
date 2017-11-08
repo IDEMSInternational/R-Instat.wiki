@@ -142,7 +142,7 @@ Below is the code for our dialog which makes the dialog functional.
 |![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/summarytest2.PNG)|  
 
 
-First, you need to add the code below which is the license for our open source project. Make sure to add the rest of the code as well to make the dialog functional. See explanations in the green comments above the code.
+First, you need to add the code below which is the license for our open source project. Make sure to add the rest of the code as well to make the dialog functional. See explanations in the comments above the code.
 
 ```r
 `R- Instat
