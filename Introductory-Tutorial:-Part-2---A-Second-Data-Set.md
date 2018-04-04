@@ -12,7 +12,7 @@ This is daily climatic data from Dodoma in Tanzania, from 1935 to 2013.  (Footno
 | ------------- |-----------|
 |<img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/File%20Menu%20Close%20Data%20File.png" width="300" height="300"> | <img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Data%20window%20No%20Data.png" width="300" height="300">|       
 
-&#8594; Use **File > Open from Library**. This time take the option to **Load from Instat Collection** and then press **Browse**.
+&#8594; Use **File > Open from Library**. Take the option to **Load from Instat Collection** and then press **Browse**.
 
 &#8594; Choose **Climatic** and select the Excel file **Climatic_guide_datasets**.
 
@@ -22,7 +22,7 @@ This is daily climatic data from Dodoma in Tanzania, from 1935 to 2013.  (Footno
 | ------------- |
 | <img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Import%20Excel%20Dodoma%20file.png" width="400" height="400">| 
 
-An initial objective is to provide time series graphs for the **annual mean temperatures**, both maximum and minimum .  The data are daily, and hence have first to be organised for this analysis.  Hence dialogues in the **Prepare menu** will be used, to put the data in the "right shape" for the analysis.  
+An initial objective is to provide time series graphs for the **annual mean temperatures**, both maximum and minimum .  The data are daily, and have first to be averaged to an annual level.  Hence dialogues in the **Prepare menu** will be used, to put the data in the "right shape" for the analysis.  
 
 The data are shown in Fig. 18.  There are 28,855 observations.
 
@@ -32,17 +32,17 @@ One difference from the diamonds example in Part 1 is that missing values are im
 | ------------- |
 | <img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Data%20plus%20summary%20Dodoma.png" width="600" height="400">| 
 
-&#8594; Use the **Describe > One Variable > Summarise** dialogue again, as in Fig. 12, to produce the summaries also shown in Fig. 18.
+&#8594; Use the **Describe > One Variable > Summarise** dialogue, as in Fig. 12, to produce the summaries also shown in Fig. 18.
 
-The results include the number of missing values, when they exist and over 8 thousand values are missing for the temperature columns.  (Hence, as this output was not evident in the similar output in Part 1 (Fig. 12) it follows that the diamonds data did not have any missing values.)
+The results include the number of missing values, when they exist and over 8 thousand values are missing for the temperature columns.  (As this feature was not evident in the similar output in Part 1 (Fig. 12) it follows that the diamonds data did not have any missing values.)
 
-The rainfall data in Fig. 18 are from 1935.  Sometimes the stations added temperature records later.      
+The rainfall data in Fig. 18 are from 1935.  The station added temperature records later.      
  
-&#8594; Use the right-click option on the bottom tab to view the whole data, as shown earlier in Fig. 4.
+&#8594; Use the right-click option on the bottom tab and choose the last option **View Data ** to view the whole data.
 
 &#8594; Scroll down these data to confirm that the temperatures started from 1958.
 
-This indicates that most of the missing temperature data are because of the later start of measuring these elements.
+This indicates that most of the missing temperature data in Fig. 18 are because of the later start of measuring these elements.
 
 We hope you enjoy, or at least tolerate, the steps below.  Often preparing the data for analysis takes most of the time.  We have tried to make the Prepare menu in R-Instat as simple to use as possible.  There are 5 steps to go through even for the simple tasks here.  But there is a "silver lining" at the end, as we explain in Section 4!
 
