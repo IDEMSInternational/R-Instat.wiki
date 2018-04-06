@@ -52,7 +52,7 @@ Often preparing the data for analysis takes most of the time.  We have tried to 
 
 Often the preparation stage includes calculating further columns.  
 
-&#8594; Open the **Prepare > Calculations > Calculate** dialogue as shown in Fig. 19.  
+&#8594; Open the **Prepare > Column: Calculate > Calculations** dialogue as shown in Fig. 19.  
 
 | Fig. 19. The prepare menu| With the calculate dialogue|
 | ------------- |-----------|
