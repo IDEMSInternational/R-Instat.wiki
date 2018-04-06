@@ -111,7 +111,7 @@ If you already have these software installed, the installer should detect them, 
 ### Installing R-Instat 
 
 <a name="step14"></a>14.  The first dialog to be displayed will be a welcome dialog. Click
-    > **Next** to proceed.
+    **Next** to proceed.
 
 | Fig. 14: Welcome to R-Instat |
 | ---------------------------- |
