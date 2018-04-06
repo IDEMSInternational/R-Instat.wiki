@@ -5,13 +5,11 @@ R-Instat is currently a Windows only software for Windows 7 or later. Mac and Li
 
 ## R-Instat Prerequisites
 
-R-Instat requires the following software to be installed:
+The full installer of R-Instat also includes the following required software:
 
 1.  *.NET Framework* minimum version 4.6
 
-2.  *R* minimum version 3.4.1
-
-3.  *Rtools* minimum version 3.3.0
+2.  *R* minimum version 3.4.4
 
 If you already have these software installed, the installer should detect them, otherwise it will install them automatically for you. No internet connection is required during the entire installation because they are all bundled in the installer.
 
