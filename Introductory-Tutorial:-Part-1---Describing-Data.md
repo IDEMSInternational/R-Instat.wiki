@@ -206,7 +206,7 @@ You now see a sub-dialogue with just 2 tabs, Fig. 9. One tab allows you to chang
  
 ### 4. Some summaries 
 
-Often analyses involve numerical as well as graphical summaries.  We show this in R-Instat with a further dialogue, which is also shown on the menu in Fig. 5
+Often analyses involve numerical as well as graphical summaries.  
 
 &#8594; Go to ***Describe > One Variable > Summarise***.  
 &#8594; Select all the variables again (as you did with for the first use of the Graph dialogue), Fig. 12.  
