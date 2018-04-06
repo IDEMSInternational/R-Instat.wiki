@@ -96,7 +96,7 @@ The next step is to apply a **filter**, so the data for analysis only start in 1
 
 &#8594; On the main filter dialogue, Fig. 21, press **OK** to apply the filter.
 
-Note  the first column, with the row numbers, is now in red and the first one is row 8402, i.e. 1 January 1958.
+Note  the first column, with the row numbers, is now in red and the first one is row 8402, i.e. 1st January 1958.
 
 The third preparatory step is to **change the Year column**, which is numeric, into a category, or **factor** type of column.  
 
