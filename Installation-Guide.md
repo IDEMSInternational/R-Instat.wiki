@@ -19,7 +19,7 @@ If you already have these software installed, the installer should detect them, 
 
 2.  **Right click** and then click **Open** to run it
 
-3.  If the software determines that you are lacking any of the prerequisites mentioned above, it will prompt you to install them. Otherwise it will go straight to installing R-Instat (go to [step 15](#step15)). If prerequisites are missing, the following dialog box will appear. Click **Next** to continue.
+3.  If the software determines that you are lacking any of the prerequisites mentioned above, it will prompt you to install them. Otherwise it will go straight to installing R-Instat (go to [step 14](#step14)). If prerequisites are missing, the following dialog box will appear. Click **Next** to continue.
 
 | Fig. 1 Welcome Prerequisites |
 | ------------------- |
@@ -106,47 +106,18 @@ If you already have these software installed, the installer should detect them, 
     which shortcuts to create. **Save version number in registry** must
     be checked for R-Instat to run. Click **Next**. This will then run
     an installation of R for Windows 3.4.1, at the end of which you
-    click on **Finish**. The installer will then proceed to installing
-    the next prerequisite, if any: in our case, Rtools.
-
-| Fig. 11: Additional tasks for R |
-| ------------------------------- |
-| ![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/additionaltasksforR.png.png) |
-
-### Installing Rtools
-
-14.  Just like in installing R, select the language you want to use.
-    Click **Next** on all dialogs until you get to the Select Additional
-    Tasks dialog where you need to check the **Edit the System PATH.**
-    This is necessary to enable R-Instat to export data to Excel files.
-    If **Edit the System PATH.** is not checked during installation,
-    you will not be able to export data from R-Instat as an Excel file without reinstalling Rtools.
-
-| Fig. 12: Additional tasks for R tools |
-| ------------------------------------- |
-| ![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/additionaltasksforRtools.png) |
-
-All other dialogs displayed during the Rtools installation can remain
-unchanged. We recommend leaving all defaults settings except the one
-explained above. Then click on **Install** on the Ready to Install
-dialog shown below. The installation of Rtools can take several
-minutes. Once this is done, the R-Instat main installation will start
-automatically.
-
-| Fig. 13: Install R tools |
-| ------------------------ |
-| ![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/installRtools.png.png)|
+    click on **Finish**. 
 
 ### Installing R-Instat 
 
-<a name="step15"></a>15.  The first dialog to be displayed will be a welcome dialog. Click
+<a name="step14"></a>14.  The first dialog to be displayed will be a welcome dialog. Click
     > **Next** to proceed.
 
 | Fig. 14: Welcome to R-Instat |
 | ---------------------------- |
 | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/0.46.PNG) |
 
-16.  On the Select Installation Folder dialog, we recommend leaving the
+15.  On the Select Installation Folder dialog, we recommend leaving the
     default path and clicking **Next**.
 
 | Fig.15: Select Installation |
@@ -154,7 +125,7 @@ automatically.
 | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/selectinstallation.0.46.PNG) |
 
 
-17.  Finally, click **Install** when you reach the Ready to Install
+16.  Finally, click **Install** when you reach the Ready to Install
     dialog shown below. Click **Yes** if a pop up appears to allow the
     installation to proceed. Click on **Finish** after completion of the
     installation.
