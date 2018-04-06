@@ -25,10 +25,10 @@ If you already have these software installed, the installer should detect them, 
 | ------------------- |
 | ![Welcome to the Prerequisites Steup Wizard](https://github.com/africanmathsinitiative/R-Instat/blob/master/docs/img/wiki/Installation-Guide/welcome-prerequisites.png) |
 
-4.  The following dialog shows all the prerequisites that need to be
-    installed. In the case displayed below, none of the prerequisites
-    were detected so they have been checked to be installed. It is not
-    recommended to change the default check boxes. Click **Next** to
+4.  The following dialog, Fig. 2, shows the prerequisites that need to be
+    installed. (In Fig. 2 we no longer install Rtools automatically) In the case displayed below, none of the prerequisites
+    were detected so they have been checked to be installed. We do not
+    recommended changing the default check boxes. Click **Next** to
     start installing the checked prerequisites.
 
 | Fig. 2: Prerequisites Install |
@@ -42,12 +42,12 @@ If you already have these software installed, the installer should detect them, 
     (see below). Check the **I have read and accept the licence terms**
     option, and then click **Install.** At the end of the installation,
     click on **Finish**. The installer will then start installing the
-    next prerequisites if any, in our case: R for Windows 3.4.1
+    next prerequisites if any, in our case: R for Windows 3.4.4.
 
 | Fig. 3: Net framework |
 | --------------- |
 | ![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/netframework.png.png) |
-### Installing R for Windows 3.4.1
+### Installing R for Windows 3.4.4
 
 6.  You will be first asked to choose the language you wish to use
     during the installation. Select your preferred language and then
@@ -64,7 +64,7 @@ If you already have these software installed, the installer should detect them, 
 | ![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/welcometoR.png.png) |
 
 8.  The following dialog then displays the license, which you accept by
-    clicking **Next.**
+    clicking **Next**
 
 | Fig. 6: R licence |
 | ------------- |
