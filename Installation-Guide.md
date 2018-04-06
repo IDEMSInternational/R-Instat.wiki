@@ -98,7 +98,7 @@ If you already have these software installed, the installer should detect them, 
 12.  Again, we recommend leaving all the default settings on the Select
     Start Menu Folder dialog and clicking **Next**
 
-| Fig. 10: Smart Menu |
+| Fig. 10: Start Menu |
 | ---------------- |
 | ![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/smartmenu.png.png) |
 
