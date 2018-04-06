@@ -40,17 +40,17 @@ The results include the number of missing values, and over 8 thousand values are
 
 The rainfall data in Fig. 18 are from 1935.  The station added temperature records later.      
  
-&#8594; Use the right-click option on the bottom tab and choose the last option **View Data ** to view the whole data.
+&#8594; Use the **right-click** on the **bottom tab** and choose the last option **View Data ** to view the whole data.
 
 &#8594; Scroll down these data to confirm that the temperatures started from 1958.
 
-This indicates that most of the missing temperature data in Fig. 18 are because of the later start of measuring these elements.
+This indicates that most of the 8 thousand missing temperature data in Fig. 18 are because of the later start of measuring these elements.
 
-We hope you enjoy, or at least tolerate, the steps below.  Often preparing the data for analysis takes most of the time.  We have tried to make the Prepare menu in R-Instat as simple to use as possible.  There are 5 steps to go through even for the simple tasks here.  But there is a "silver lining" at the end, as we explain in Section 4!
+Often preparing the data for analysis takes most of the time.  We have tried to make the Prepare menu in R-Instat as simple to use as possible.  There are 5 steps to go through even for the simple tasks here.  We hope you enjoy, or at least tolerate, the steps below. And there is a "silver lining" at the end, as we explain in Section 4!
 
 ### 2. Preparing the data
 
-Often the preparation of the data includes calculating further columns.  
+Often the preparation stage includes calculating further columns.  
 
 &#8594; Open the **Prepare > Calculations > Calculate** dialogue as shown in Fig. 19.  
 
