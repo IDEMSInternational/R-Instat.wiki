@@ -32,7 +32,8 @@ One difference from the diamonds example in Part 1 is that missing values are im
 | ------------- |
 | <img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Data%20plus%20summary%20Dodoma.png" width="600" height="400">| 
 
-&#8594; Use the **Describe > One Variable > Summarise** dialogue, as in Fig. 12, to produce the summaries also shown in Fig. 18.
+&#8594; Use the **Describe > One Variable > Summarise** dialogue.
+&#8594; Choose all the columns, then press OK, to produce the summaries shown in Fig. 18.
 
 The results include the number of missing values, when they exist and over 8 thousand values are missing for the temperature columns.  (As this feature was not evident in the similar output in Part 1 (Fig. 12) it follows that the diamonds data did not have any missing values.)
 
