@@ -40,7 +40,7 @@ The results include the number of missing values, and over 8 thousand values are
 
 The rainfall data in Fig. 18 are from 1935.  The station added temperature records later.      
  
-&#8594; Use the **right-click** on the **bottom tab** and choose the last option **View Data ** to view the whole data.
+&#8594; Use the **right-click** on the **bottom tab** and choose the last option **View Data** to view the whole data.
 
 &#8594; Scroll down these data to confirm that the temperatures started from 1958.
 
