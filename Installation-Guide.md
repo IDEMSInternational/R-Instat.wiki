@@ -144,8 +144,9 @@ shows how to get started running R-Instat for the first time!
 Once you have installed R-Instat, it is time to open it!
 
 When R-Instat runs for the very first time, if you have not used R
-before, or an updated version has been installed, you may see the message box asking, **“Would you like to use
-a personal library instead?”.** Click **Yes** for the software to proceed
+before, or an updated version has been installed, you may see the message box asking: 
+
+**“Would you like to use a personal library instead?”.** Click **Yes** for the software to proceed
 to install the required R packages onto your computer into a folder in
 your documents.
 
@@ -157,7 +158,7 @@ had the necessary folder structures.
 | ---------------------- |
 | ![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Installation-Guide/openR-Instat.png.png) |
 
-When any command is taking a bit longer to run (in this case installing
+When a command takes longer to run (in this case installing
 packages), you will see the “Sorry for the wait” dialog box (below),
 just to let you know R-Instat is still running and hasn’t frozen.
 
@@ -165,8 +166,9 @@ just to let you know R-Instat is still running and hasn’t frozen.
 | ------------------- |
 | ![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Installation-Guide/sorrywait.png.png) |
 
-After clicking **Yes**, another message box may appear saying: “*Would you
-like to create a personal library”*. Please click **Yes** again to allow
+After clicking **Yes**, another message box may appear saying: 
+
+“*Would you like to create a personal library”*. Click **Yes** again to allow
 R to install packages to the specified folder.
 
 | Fig. 19: Personal Lib |
