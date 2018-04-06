@@ -166,7 +166,7 @@ The resulting graph is shown in Fig. 27.
 
 Before using a different data set save these data, so you could resume later. 
 
-&#8594; Use the **File ? Save As** dialog, Fig. 28. Choose the option **Save Data As**. 
+&#8594; Use the **File > Save As** dialog, Fig. 28. Choose the option **Save Data As**. 
 
 &#8594; Press on **Browse** in the dialogue, Fig. 28. Choose a suitable directory and name.  Press **OK** when you return to the Save Data dialogue.
 
