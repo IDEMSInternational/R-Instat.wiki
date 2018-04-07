@@ -23,7 +23,7 @@ If you already have these software installed, the installer should detect them, 
 
 | Fig. 1 Welcome Prerequisites |
 | ------------------- |
-| ![Welcome to the Prerequisites Steup Wizard](https://github.com/africanmathsinitiative/R-Instat/blob/master/docs/img/wiki/Installation-Guide/welcome-prerequisites.png) |
+| ![Welcome to the Prerequisites Steup Wizard](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat/master/docs/img/wiki/Installation-Guide/welcome-prerequisites.png) |
 
 4.  The following dialog, Fig. 2, shows the prerequisites that need to be
     installed. (In Fig. 2 we no longer install Rtools automatically) In the case displayed below, none of the prerequisites
@@ -33,7 +33,7 @@ If you already have these software installed, the installer should detect them, 
 
 | Fig. 2: Prerequisites Install |
 | ------------------ |
-| ![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/prerequisites%20install.png.png) |
+| ![install](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/prerequisites%20install.png.png) |
 
 ### Installing Microsoft .NET Framework. 
 
@@ -46,7 +46,7 @@ If you already have these software installed, the installer should detect them, 
 
 | Fig. 3: Net framework |
 | --------------- |
-| ![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/netframework.png.png) |
+| ![install](https://raw.githubusercontent..com/africanmathsinitiative/R-Instat-Help/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/netframework.png.png) |
 ### Installing R for Windows 3.4.4
 
 6.  You will be first asked to choose the language you wish to use
@@ -55,27 +55,27 @@ If you already have these software installed, the installer should detect them, 
 
 | Fig. 4: Language |
 | -------------- |
-| ![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/language.png.png) |
+| ![install](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/language.png.png) |
 
 7.  Click **Next** on the following dialog
 
 | Fig.5: Welcome to R |
 | -------------- |
-| ![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/welcometoR.png.png) |
+| ![install](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/welcometoR.png.png) |
 
 8.  The following dialog then displays the license, which you accept by
     clicking **Next**
 
 | Fig. 6: R licence |
 | ------------- |
-| ![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/Rlicence.png.png) |
+| ![install](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/Rlicence.png.png) |
 
 9.  Then click **Next** again on the following dialog to accept the
     default path for R installation
 
 | Fig. 7: R location |
 | ------------ |
-| ![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/Rlocation.png.png) |
+| ![install](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/Rlocation.png.png) |
 
 10.  The subsequent dialog shows user installation options. Click
     **Next** without changing any settings as all the displayed
@@ -85,7 +85,7 @@ If you already have these software installed, the installer should detect them, 
 
 | Fig. 8: Installation options |
 | ------------- |
-| ![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/installationoptions.png.png) |
+| ![install](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/installationoptions.png.png) |
 
 11.  On the Startup Options dialog, either accept defaults or choose to
     customise. We recommend accepting the defaults in most cases. Then
@@ -93,14 +93,14 @@ If you already have these software installed, the installer should detect them, 
 
 | Fig. 9: Startup |
 | ------------- |
-| ![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/startup.png.png) |
+| ![install](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/startup.png.png) |
 
 12.  Again, we recommend leaving all the default settings on the Select
     Start Menu Folder dialog and clicking **Next**
 
 | Fig. 10: Start Menu |
 | ---------------- |
-| ![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/smartmenu.png.png) |
+| ![install](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/smartmenu.png.png) |
 
 13.  On the Select Additional Tasks dialog shown below, you can choose
     which shortcuts to create. **Save version number in registry** must
@@ -115,14 +115,14 @@ If you already have these software installed, the installer should detect them, 
 
 | Fig. 14: Welcome to R-Instat |
 | ---------------------------- |
-| ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/0.46.PNG) |
+| ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/0.46.PNG) |
 
 15.  On the Select Installation Folder dialog, we recommend leaving the
     default path and clicking **Next**.
 
 | Fig.15: Select Installation |
 | --------------------------- |
-| ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/selectinstallation.0.46.PNG) |
+| ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/selectinstallation.0.46.PNG) |
 
 
 16.  Finally, click **Install** when you reach the Ready to Install
@@ -132,7 +132,7 @@ If you already have these software installed, the installer should detect them, 
 
 | Fig. 16: Install R-Instat |
 | ------------------------- |
-| ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/installR-Instat.0.46.PNG)|
+| ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/installR-Instat.0.46.PNG)|
 
 After a successful installation, you should be able to see a new icon
 on your desktop with the name R-Instat 0.4.6 as well as a folder named
@@ -146,7 +146,7 @@ Once you have installed R-Instat, it is time to open it!
 When R-Instat runs for the very first time, if you have not used R
 before, or an updated version has been installed, you may see the message box asking: 
 
-**“Would you like to use a personal library instead?”.** Click **Yes** for the software to proceed
+**"Would you like to use a personal library instead?".** Click **Yes** for the software to proceed
 to install the required R packages onto your computer into a folder in
 your documents.
 
@@ -156,24 +156,24 @@ had the necessary folder structures.
 
 | Fig. 17: Open R-Instat |
 | ---------------------- |
-| ![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Installation-Guide/openR-Instat.png.png) |
+| ![install](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Installation-Guide/openR-Instat.png.png) |
 
 When a command takes longer to run (in this case installing
-packages), you will see the “Sorry for the wait” dialog box (below),
+packages), you will see the "Sorry for the wait" dialog box (below),
 just to let you know R-Instat is still running and hasn’t frozen.
 
 | Fig. 18: Sorry Wait |
 | ------------------- |
-| ![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Installation-Guide/sorrywait.png.png) |
+| ![install](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Installation-Guide/sorrywait.png.png) |
 
 After clicking **Yes**, another message box may appear saying: 
 
-“*Would you like to create a personal library”*. Click **Yes** again to allow
+"*Would you like to create a personal library"*. Click **Yes** again to allow
 R to install packages to the specified folder.
 
 | Fig. 19: Personal Lib |
 | --------------------- |
-| ![install](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Installation-Guide/personallib.png.png) |
+| ![install](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Installation-Guide/personallib.png.png) |
 
 The very first time you use R-Instat this may take several minutes, as
 many R packages will be installed. Please be patient! After your first
