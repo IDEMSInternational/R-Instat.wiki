@@ -19,7 +19,7 @@ launched the development. We claimed there was a need for statistics
 software that is easy to use, free and open source and that encourages good
 statistical practices.
 
-The “Instat” in “R-Instat” refers to a simple statistics package first developed in the
+The "Instat" in "R-Instat" refers to a simple statistics package first developed in the
 1980s with similar aims and target audiences as R-Instat, and much of
 the philosophy of R-Instat is inspired by Instat. Instat included a
 special menu for the analysis of climatic data and R-Instat follows
@@ -39,7 +39,7 @@ Once you have installed R-Instat, it is time to open it!
 When R-Instat runs for the very first time after installation, then if you have not used R
 before, or an updated version or R has been installed, you may see the message box asking: 
 
-*“Would you like to use a personal library instead?”*.
+*"Would you like to use a personal library instead?"*.
 
 > ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/personal%20library.png) 
 
@@ -60,7 +60,7 @@ assume the R packages were installed correctly as it is likely you already
 had the necessary folder structures.
 
 When any command takes longer to run (in this case installing
-packages), you will see the *“Sorry for the wait”* dialog box (above),
+packages), you will see the *"Sorry for the wait"* dialog box (above),
 just to let you know R-Instat is still running and hasn’t frozen.
 
 The very first time you run R-Instat, this may take several minutes, as
