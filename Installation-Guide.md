@@ -113,14 +113,14 @@ If you already have these software installed, the installer should detect them, 
 <a name="step14"></a>14.  The first dialog to be displayed will be a welcome dialog. Click
     **Next** to proceed.
 
-| Fig. 14: Welcome to R-Instat |
+| Fig. 11: Welcome to R-Instat |
 | ---------------------------- |
 | ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/0.46.PNG) |
 
 15.  On the Select Installation Folder dialog, we recommend leaving the
     default path and clicking **Next**.
 
-| Fig.15: Select Installation |
+| Fig.12: Select Installation |
 | --------------------------- |
 | ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/selectinstallation.0.46.PNG) |
 
@@ -130,7 +130,7 @@ If you already have these software installed, the installer should detect them, 
     installation to proceed. Click on **Finish** after completion of the
     installation.
 
-| Fig. 16: Install R-Instat |
+| Fig. 13: Install R-Instat |
 | ------------------------- |
 | ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/installR-Instat.0.46.PNG)|
 
@@ -154,7 +154,7 @@ If you do not see this message box (and no errors appear) then you can
 assume the R packages installed correctly as it is likely you already
 had the necessary folder structures.
 
-| Fig. 17: Open R-Instat |
+| Fig. 14: Open R-Instat |
 | ---------------------- |
 | ![install](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Installation-Guide/openR-Instat.png.png) |
 
@@ -162,7 +162,7 @@ When a command takes longer to run (in this case installing
 packages), you will see the "Sorry for the wait" dialog box (below),
 just to let you know R-Instat is still running and hasn’t frozen.
 
-| Fig. 18: Sorry Wait |
+| Fig. 15: Sorry Wait |
 | ------------------- |
 | ![install](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Installation-Guide/sorrywait.png.png) |
 
@@ -171,7 +171,7 @@ After clicking **Yes**, another message box may appear saying:
 "*Would you like to create a personal library"*. Click **Yes** again to allow
 R to install packages to the specified folder.
 
-| Fig. 19: Personal Lib |
+| Fig. 16: Personal Lib |
 | --------------------- |
 | ![install](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Installation-Guide/personallib.png.png) |
 
