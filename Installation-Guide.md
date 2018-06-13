@@ -46,7 +46,7 @@ If you already have these software installed, the installer should detect them, 
 
 | Fig. 3: Net framework |
 | --------------- |
-| ![install](https://raw.githubusercontent..com/africanmathsinitiative/R-Instat-Help/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/netframework.png.png) |
+| ![install](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/netframework.png.png) |
 ### Installing R for Windows 3.4.4
 
 6.  You will be first asked to choose the language you wish to use
