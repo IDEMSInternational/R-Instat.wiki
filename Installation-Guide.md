@@ -132,7 +132,7 @@ If you already have these software installed, the installer should detect them, 
 
 | Fig. 13: Install R-Instat |
 | ------------------------- |
-| ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/installR-Instat.0.46.PNG)|
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Installation-Guide/installrinstat.PNG) |
 
 After a successful installation, you should be able to see a new icon
 on your desktop with the name R-Instat 0.4.16 as well as a folder named
