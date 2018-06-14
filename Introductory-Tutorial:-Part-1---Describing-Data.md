@@ -3,7 +3,7 @@
 Welcome to this R-Instat introductory tutorial. R-Instat is a free, menu
 driven statistics software powered by R. It is designed to exploit the
 power of the R statistical system, while being as easy
-to use as other traditional point and click statistics packages,, 
+to use as other traditional point and click statistics packages, 
 through a menu and dialog-based design.
 
 R-Instat is the first product developed under the **African Data
