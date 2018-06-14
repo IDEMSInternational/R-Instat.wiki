@@ -135,8 +135,8 @@ If you already have these software installed, the installer should detect them, 
 | ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/installR-Instat.0.46.PNG)|
 
 After a successful installation, you should be able to see a new icon
-on your desktop with the name R-Instat 0.4.6 as well as a folder named
-R-Instat 0.4.6 from the main menu. There is another document which
+on your desktop with the name R-Instat 0.4.16 as well as a folder named
+R-Instat 0.4.16 from the main menu. There is another document which
 shows how to get started running R-Instat for the first time!
 
 ## Running R-Instat for the first time
