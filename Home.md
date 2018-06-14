@@ -7,7 +7,7 @@ It encourages good statistical practices and learning, by opening the door for t
 This software is designed to support improved statistical literacy in Africa and beyond, through work
                              undertaken primarily within Africa.
 
-                    Click on the link https://www.r-instat.org/About. to find out more
+                    Click on the link https://www.r-instat.org.com/About. to find out more
                     Click on the link https://r-instat.org/Download. to download R-Instat
                     Click on the link https://r-instat.org/Contact. to contact us
 
