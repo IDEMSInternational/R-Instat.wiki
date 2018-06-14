@@ -1,5 +1,5 @@
 # Home
-# R-Instat
+##  R-Instat
 
 R-Instat is a free, open source statistical software that is easy to use, even with low computer literacy.
 It encourages good statistical practices and learning, by opening the door for training to emphasise
