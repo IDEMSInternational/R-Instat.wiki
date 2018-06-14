@@ -23,7 +23,7 @@ If you already have these software installed, the installer should detect them, 
 
 | Fig. 1 Welcome Prerequisites |
 | ------------------- |
-| ![Welcome to the Prerequisites Steup Wizard](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat/master/docs/img/wiki/Installation-Guide/welcome-prerequisites.png) |
+| ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Installation-Guide/welcomeprerequisites.PNG) |
 
 4.  The following dialog, Fig. 2, shows the prerequisites that need to be
     installed. (In Fig. 2 we no longer install Rtools automatically) In the case displayed below, none of the prerequisites
@@ -33,7 +33,7 @@ If you already have these software installed, the installer should detect them, 
 
 | Fig. 2: Prerequisites Install |
 | ------------------ |
-| ![install](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/prerequisites%20install.png.png) |
+| ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Installation-Guide/prerequisitesinstall.PNG) |
 
 ### Installing Microsoft .NET Framework. 
 
@@ -55,7 +55,7 @@ If you already have these software installed, the installer should detect them, 
 
 | Fig. 4: Language |
 | -------------- |
-| ![install](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/language.png.png) |
+| ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Installation-Guide/setuplanguage.PNG) |
 
 7.  Click **Next** on the following dialog
 
@@ -68,14 +68,14 @@ If you already have these software installed, the installer should detect them, 
 
 | Fig. 6: R licence |
 | ------------- |
-| ![install](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/Rlicence.png.png) |
+| ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Installation-Guide/rlicence.PNG) |
 
 9.  Then click **Next** again on the following dialog to accept the
     default path for R installation
 
 | Fig. 7: R location |
 | ------------ |
-| ![install](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/Rlocation.png.png) |
+| ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Installation-Guide/rlocation.PNG) |
 
 10.  The subsequent dialog shows user installation options. Click
     **Next** without changing any settings as all the displayed
@@ -85,7 +85,7 @@ If you already have these software installed, the installer should detect them, 
 
 | Fig. 8: Installation options |
 | ------------- |
-| ![install](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/installationoptions.png.png) |
+| ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Installation-Guide/selectcomponents.PNG) |
 
 11.  On the Startup Options dialog, either accept defaults or choose to
     customise. We recommend accepting the defaults in most cases. Then
@@ -93,14 +93,14 @@ If you already have these software installed, the installer should detect them, 
 
 | Fig. 9: Startup |
 | ------------- |
-| ![install](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/startup.png.png) |
+| ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Installation-Guide/startup.PNG) |
 
 12.  Again, we recommend leaving all the default settings on the Select
     Start Menu Folder dialog and clicking **Next**
 
 | Fig. 10: Start Menu |
 | ---------------- |
-| ![install](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/smartmenu.png.png) |
+| ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Installation-Guide/startmenu.PNG) |
 
 13.  On the Select Additional Tasks dialog shown below, you can choose
     which shortcuts to create. **Save version number in registry** must
@@ -115,14 +115,14 @@ If you already have these software installed, the installer should detect them, 
 
 | Fig. 11: Welcome to R-Instat |
 | ---------------------------- |
-| ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/0.46.PNG) |
+| ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Installation-Guide/welcometorinstat.PNG) |
 
 15.  On the Select Installation Folder dialog, we recommend leaving the
     default path and clicking **Next**.
 
 | Fig.12: Select Installation |
 | --------------------------- |
-| ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/selectinstallation.0.46.PNG) |
+| ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Installation-Guide/selectinstallation.PNG) |
 
 
 16.  Finally, click **Install** when you reach the Ready to Install
