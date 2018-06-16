@@ -238,7 +238,8 @@ In Fig. 13 the correspondence of the median in the 2 summaries is marked.  Are a
 | ------------- |
 | <img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20Violin%20plot%20Diamonds.png" width="550" height = "350">|
 
-&#8594; Examine this further?  (Hint consider the dialogue **Describe > One Variable > Frequencies**.)      
+&#8594; Examine this further by repeating the violin plot for just the variable called **table**.
+&#8594; Now use the dialogue **Describe > One Variable > Frequencies** for the variable **table**.  What do you notice?      
 
 ### 6. A more ambitious analysis
 
