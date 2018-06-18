@@ -1,6 +1,7 @@
-Background  
-[Before R](https://github.com/africanmathsinitiative/R-Instat/wiki/Instat-before-R)Background of project  
-
+Background   
+The links below describes the background to R. How did it start and grow, and how was it transformed from Instat into R-Instat.  We also try to answer some questions you may have on R-Instat
+ 
+([Instat before R](https://github.com/africanmathsinitiative/R-Instat/wiki/Instat-before-R)
 
 
 
