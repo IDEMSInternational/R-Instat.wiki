@@ -3,6 +3,7 @@ The links below describes the background to R. How did it start and grow, and ho
  
 [Instat before R](https://github.com/africanmathsinitiative/R-Instat/wiki/Instat-before-R)  
 [R-instat](github.com/africanmathsinitiative/R-Instat/wiki/R-instat)
+[Learning and teaching statistics](github.com/africanmathsinitiative/R-Instat/wiki/Learning-and-teaching-Statistics)
 
 
 
