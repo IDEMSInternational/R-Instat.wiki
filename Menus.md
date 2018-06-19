@@ -14,6 +14,9 @@ The data frame sub dialog allows users to view data, renaming, sorting and filte
 Users are also be to convert variables into different forms. Reshaping,merging and appending data-sets is enhanced under this dialog  
 
 # Describe
+You can use the describe menu to summarise data, and produce graphs.   
+Facilities for the powerful themes component of ggplot2 have also been implemented. This is still to be improved further as will other ggplot features, particularly for mapping and also adding to the list of available geoms.
+
 # Model
 # Climatic
 # Procurement
