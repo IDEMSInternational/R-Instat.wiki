@@ -14,7 +14,9 @@ The data frame sub dialog allows users to view data, renaming, sorting and filte
 Users are also be to convert variables into different forms. Reshaping,merging and appending data-sets is enhanced under this dialog  
 
 # Describe
-You can use the describe menu to summarise data, and produce graphs.   
+You can use the describe menu to summarise data,frequencies of different variables and produce graphs.  
+The specific sub dialog allows users to come up with scatter plots, line plots, histograms, boxplots, bar charts,rug plots and parallel coordinate plots.  
+The describe menu has the multivariate sub dialog that allows for multivariate analysis such as correlations, canonical relationships and principle component analysis.        
 Facilities for the powerful themes component of ggplot2 have also been implemented. This is still to be improved further as will other ggplot features, particularly for mapping and also adding to the list of available geoms.
 
 # Model
