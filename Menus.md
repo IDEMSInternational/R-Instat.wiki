@@ -23,6 +23,8 @@ Facilities for the powerful themes component of ggplot2 have also been implement
 # Climatic
 # Procurement
 # Tools
-# View
+# View  
+The view menu in its default form has the data view and output windows, the two tailor made menus of procurement and climatic are checked.  
+To view the other 4 windows, Log Window, Script Window, Column Metadata, Data Frame Metadata have to be checked by the users incase they are needed.  
 # Help
 The help menu assists users access to the Instat Guides and resources and ideas on the use of statistics to support statistics teaching and learning.
