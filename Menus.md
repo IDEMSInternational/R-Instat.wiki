@@ -25,3 +25,4 @@ Facilities for the powerful themes component of ggplot2 have also been implement
 # Tools
 # View
 # Help
+The help menu assists users access to the Instat Guides and resources and ideas on the use of statistics to support statistics teaching and learning.
