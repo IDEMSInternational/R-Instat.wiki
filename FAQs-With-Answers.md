@@ -200,8 +200,8 @@ This has been a research area at Reading for many years, and R-Instat has includ
 ## What are you, as producers, hoping to get from R-Instat?
 "Hope" is the key word, and we are hoping for a lot. We usually do, until realism sets in. Our hopes include:
 
-    * More imaginative use of the computer to support the teaching of statistics. 
-    * Improved teaching of statistics (and analysis of data) generally, and particularly in developing countries. 
-    * Publicity for the skills of the SSC in training, software evaluation and software development. 
-    * Funds from department and site licences to support further developments of R-Instat. 
-    * More constructive and effective analyses of climatic data. 
+   * More imaginative use of the computer to support the teaching of statistics. 
+   * Improved teaching of statistics (and analysis of data) generally, and particularly in developing countries. 
+   * Publicity for the skills of the SSC in training, software evaluation and software development. 
+   * Funds from department and site licences to support further developments of R-Instat. 
+   * More constructive and effective analyses of climatic data. 
