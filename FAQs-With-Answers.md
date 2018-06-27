@@ -25,11 +25,11 @@ Some points are as follows:
 
 
 
-       1. It is simple to use. 
-       2. All the documentation is available on-line. 
-       3. It encourages good statistical practice. For examples of what we mean by this, see the series of Case Studies or the Introductory Guide. 
-       4. It is quick and easy to install. Installation usually takes less than 5 minutes. 
-       5. It has a wide range of facilities. These include: 
+1. It is simple to use. 
+2. All the documentation is available on-line. 
+3. It encourages good statistical practice. For examples of what we mean by this, see the series of Case Studies or the Introductory Guide. 
+4. It is quick and easy to install. Installation usually takes less than 5 minutes. 
+5. It has a wide range of facilities. These include: 
  * good data manipulation 
  * descriptive statistics 
  * plotting 
