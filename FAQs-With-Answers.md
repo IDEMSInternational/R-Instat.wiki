@@ -30,12 +30,12 @@ Some points are as follows:
 3. It encourages good statistical practice. For examples of what we mean by this, see the series of Case Studies or the Introductory Guide. 
 4. It is quick and easy to install. Installation usually takes less than 5 minutes. 
 5. It has a wide range of facilities. These include: 
- * good data manipulation 
- * descriptive statistics 
- * plotting 
- * multi-way tables 
- * simple, multiple regression, gelenralised linear models, etc 
- * analysis of variance 
+   * good data manipulation 
+   * descriptive statistics 
+   * plotting 
+   * multi-way tables 
+   * simple, multiple regression, gelenralised linear models, etc 
+   * analysis of variance 
 
 * It can handle quite large data sets, for example 
    * 10 variables by 200 cases is no problem 
