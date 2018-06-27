@@ -38,9 +38,9 @@ Some points are as follows:
  * analysis of variance 
 
 * It can handle quite large data sets, for example 
- * 10 variables by 200 cases is no problem 
- * 100 variables by 10,000 cases is now easy 
- * We are keen to see the limits of R-Instat 
+   * 10 variables by 200 cases is no problem 
+   * 100 variables by 10,000 cases is now easy 
+   * We are keen to see the limits of R-Instat 
 * Instat was free for individual non-commercial use (now it is completely free). R-Instat is both free and open source.  It can be downloaded and includes both the program and the full documentation. It can easily be distributed to friends, colleagues, or students. 
 
 
