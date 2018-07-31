@@ -4,3 +4,12 @@ In the future we plan for the climatic menu to facilitate the analysis of climat
 
 # 2)    Acknowledgement
 We gratefully acknowledge the permission of the Guinee Met Service for their permission to use their data in preparing this guide, and to allow their data to be added to the R-Instat library.  
+
+# 3)	Getting the data into shape
+We first open the data in roughly the form it was originally presented.  This is in 2 Excel files and hence we start by showing the data in Excel, rather than in R-Instat, Fig. 1.  
+|Fig 1. The Data for one station in Excel | Fig 2. The shape used by R-Instat |  
+|-----------------------------------------|-----------------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig1.png)| ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig2.png)|
+----------------------------------------------------------------------------------------------------------
+
+  
