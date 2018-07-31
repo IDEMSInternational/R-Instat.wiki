@@ -23,7 +23,7 @@ If you already have these software installed, the installer should detect them, 
 
 | Fig. 1 Welcome Prerequisites |
 | ------------------- |
-| ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Installation-Guide/welcomeprerequisites.PNG) |
+| ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Installation-Guide/welcomeprerequisites.PNG) |
 
 4.  The following dialog, Fig. 2, shows the prerequisites that need to be
     installed. (In Fig. 2 we no longer install Rtools automatically) In the case displayed below, none of the prerequisites
