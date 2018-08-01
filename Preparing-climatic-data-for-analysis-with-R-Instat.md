@@ -62,6 +62,40 @@ One issue is clearer from another look at the data in Excel in Fig. 1.  The firs
 |------------------------|  
 |![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig8.png)|  
 
+* **Click OK** to import the data into R-Instat, Fig. 8.
+
+The bottom of Fig. 8 indicates there are 22,521 days, i.e. rows of data, of which only 1000 are shown.  The grid in R-Instat is just a window showing part of the data.  They are stored in R.
+* Click on the **Last Dialogue** button, see Fig. 8.  This returns to Fig. 7.
+* **Change the Select Sheet** to the second Excel sheet, i.e. **Tmax**.
+* **Change the name to Tmax**
+* **Press OK**.
+	
+You now have 2 data frames in R-Instat.  The Tmax data frame has 22215 rows of data.
+* **Repeat twice** more to import **Rain and RelHum** into R-Instat.  You should now have 4 sheets or data frames in R as shown in Fig. 9.
+There are 24080 rows of rainfall data and 11,045 rows for relative humidity.
+
+|Fig. 9 The 4 Data frames in R-Instat|  
+|------------------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig9.png)|  
+
+|Fig. 10 The Prepare Menu|  
+|-------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig10.png)|  
+
+The next task is to merge the data for the different elements into a single data frame.  This is done in 2 stages.
+As we are preparing the data, this uses the Prepare menu, Fig. 10
+* In the **Prepare menu**, choose **Column: Reshape** and then **Append Data Frames**, Fig. 10.
+
+|Fig. 11 The Append dialog|  
+|--------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig11.png)|
+
+|Fig. 12 Append Completed|  
+|-------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig12.png)|
+
+
+
 	
 
   
