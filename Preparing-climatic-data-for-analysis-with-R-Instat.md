@@ -94,6 +94,15 @@ As we are preparing the data, this uses the Prepare menu, Fig. 10
 |-------------------------|  
 |![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig12.png)|
 
+In the resulting dialogue you want to use all the data frames.
+* **Right-click** in the data selector, see Fig. 11.  Then choose * Add All.  
+* **Change the ID column name** to **Element** and the **Data Frame name** to **Kankan_long**. Fig. 12.  
+* **Press OK**,
+ 
+This has produced a new data frame with 79,861 rows of data.
+The first column, called Element is a text (character) type of column.  It must be converted into a category type, which is called a Factor column in R.  
+* **Right-click on the name Element**.  This gives the pull-down menu shown in Fig. 13.  
+* Choose **Convert to Factor**.  An (f) now appears after the column name  
 
 
 	
