@@ -22,8 +22,8 @@ If your data are already in the right “shape”, as shown in Fig. 2 (and also 
 There are also 4 sheets in the Excel file, Fig. 1, with a different element on each sheet.
 If the analysis is only for a single element, and for just this one station, then these data can be imported into R-Instat as shown below, and then continuing with Section 4.  However, many analyses benefit from the data in these 4 sheets being merged into a single file. They can also be combined with those from the second station.  That is what we show here.  
 Our aim is for the four elements, for both stations, to be in a single sheet or data frame.  
-****Go into R-Instat**.  
-**Use **File > Open from Library** to open the data file, see Fig. 3.    
+* **Go into R-Instat**.  
+* Use **File > Open from Library** to open the data file, see Fig. 3.    
 (That is because these data are in the Instat library.  For your own data use **File > Open** instead and look for the file.)    
 
 |Fig 3. File > Open from library| 
