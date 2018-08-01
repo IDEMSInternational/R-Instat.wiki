@@ -11,9 +11,28 @@ We first open the data in roughly the form it was originally presented.  This is
 |Fig 1. The Data for one station in Excel |
 |------------------------------------------|
 |![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig1.png)|
-|Fig 2. The shape used by R-Instat|
 
+|Fig 2. The shape used by R-Instat|
+|----------------------------------|
 |![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig2.png)|
+
+The data are in the right “shape” for R-Instat, i.e. one row of data for each day.  The data for this station start in 1950 and continue to 2016 or 2017.  
+This is not always the case and in Appendix 1 we consider how to transform data that start in different “shapes”.
+If your data are already in the right “shape”, as shown in Fig. 2 (and also Fig. 22) then you could jump to Section 4 of this guide.  This shape has the 4 elements and both stations in the same data frame.  The elements in Fig. 2 are in successive columns.  The stations are one below the other, with the first column in Fig. 2 giving the station name.
+There are also 4 sheets in the Excel file, Fig. 1, with a different element on each sheet.
+If the analysis is only for a single element, and for just this one station, then these data can be imported into R-Instat as shown below, and then continuing with Section 4.  However, many analyses benefit from the data in these 4 sheets being merged into a single file. They can also be combined with those from the second station.  That is what we show here.
+Our aim is for the four elements, for both stations, to be in a single sheet or data frame.
+**Go into R-Instat.
+**Use File > Open from Library to open the data file, see Fig. 3.  
+(That is because these data are in the Instat library.  For your own data use File > Open instead and look for the file.)  
+
+|Fig 3. File > Open from library| 
+|--------------------------------| 
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig3.png)| 
+
+|Fig 4. Load from the Instat Collection|  
+|---------------------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig4.png)|  
 
 
   
