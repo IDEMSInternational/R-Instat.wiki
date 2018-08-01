@@ -12,7 +12,7 @@ We first open the data in roughly the form it was originally presented.  This is
 |------------------------------------------|
 |![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig1.png)|
 |Fig 2. The shape used by R-Instat|
-|-----------------------------------|
+
 |![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig2.png)|
 
 
