@@ -35,5 +35,32 @@ Our aim is for the four elements, for both stations, to be in a single sheet or 
 |---------------------------------------|  
 |![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig4.png)|  
 
+ 	 
+* Click on **Load from Instat collection**, Fig. 5.
+* Click **Browse**, then choose **Climatic** and then **Guinee**.  
+
+|Fig. 5 Choose the Excel file|  
+|-----------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig5.png)|
+
+|Fig. 6 The resulting dialog|  
+|---------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig6.png)|
+
+* Choose the file called **Kankan.xlsx** and **click on Open**, Fig, 5.  
+* **Examine the dialogue**, Fig. 6.  Do NOT yet click OK.  The current Excel sheet is not ready to import.  
+One issue is clearer from another look at the data in Excel in Fig. 1.  The first row is a heading, and the variable names are in row 2 of the sheet.    
+* Change the **Rows to Skip to 1**, Fig. 6.  
+* **Change the name** of the resulting data frame to **Tmin**. The results now look as in Fig. 7.  
+
+|Fig. 7 The data ready to import|  
+|-------------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig7.png)|  
+
+|Fig. 8 Data in R-Instat|  
+|------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig8.png)|  
+
+	
 
   
