@@ -204,7 +204,12 @@ By default, it is a csv file, which can easily be read into Excel.
 # Review
 This first stage has organised the data, ready for climatic analyses with R-Instat.  The main task has been to reshape the data into the form used by R-Instat.  
 The details of this stage depend on the original “shape” of the data.  Other common starting points are considered in Appendix 1.  
-We used the File menu and then the Prepare menu in R-Instat.  Within the Prepare menu we particularly used the sub-menu **Prepare > Column: > Reshape** and then used the **Append **and **Unstack **dialogues.  Other data formats use additional options from this sub-menu, particularly **Stack **and **Merge**.  
+We used the File menu and then the Prepare menu in R-Instat.  Within the Prepare menu we particularly used the sub-menu **Prepare > Column: > Reshape** and then used the **Append** and **Unstack** dialogues.  Other data formats use additional options from this sub-menu, particularly **Stack** and **Merge**.  
+
+# 4) Adding a date column
+* If you are continuing from the section above, that is fine.  Continue with the data.  
+(* Otherwise start by loading the data you saved above.  Or go again to **File > Open from Library > Load from Instat Collection > Browse > Climatic > Guinee** and choose the file called **Guinee2.csv**.)  
+
 
 
 
