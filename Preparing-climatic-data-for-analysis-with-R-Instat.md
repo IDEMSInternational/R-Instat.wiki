@@ -201,6 +201,10 @@ By default, it is a csv file, which can easily be read into Excel.
 |----------------------|  
 |![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig26.png)|
 
+# Review
+This first stage has organised the data, ready for climatic analyses with R-Instat.  The main task has been to reshape the data into the form used by R-Instat.  
+The details of this stage depend on the original “shape” of the data.  Other common starting points are considered in Appendix 1.  
+We used the File menu and then the Prepare menu in R-Instat.  Within the Prepare menu we particularly used the sub-menu **Prepare > Column: > Reshape** and then used the **Append **and **Unstack **dialogues.  Other data formats use additional options from this sub-menu, particularly **Stack **and **Merge**.  
 
 
 
