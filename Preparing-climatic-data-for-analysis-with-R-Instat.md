@@ -247,14 +247,104 @@ Notice, **Ok **is not enabled in the dialogue.  It first needs some variables to
 The dialogue is now completed and hence the Ok button is enabled.
 * Press Ok.
 * Examine the results – some interesting points are marked in red in Fig. 6.  They include:
-	* The _Station _factor has just 2 levels.  This is as expected, because we have 2 stations. There are more data for Kankan than Koundara and there are no missing values in this variable.
-	* For the _Rain _column, the minimum is zero (dry day) and the maximum is 163mm.  These are plausible values.  There are less than 400 missing values.  They are denoted by NA in R.
+	* The _Station _ factor has just 2 levels.  This is as expected, because we have 2 stations. There are more data for Kankan than Koundara and there are no missing values in this variable.
+	* For the _Rain _ column, the minimum is zero (dry day) and the maximum is 163mm.  These are plausible values.  There are less than 400 missing values.  They are denoted by NA in R.
 	* The _Year, Month, Day_ columns are also as expected, for example Day is between 1 and 31 and there are no missing values.
 	* There are more missing values in the other 3 climatic elements.  For these elements the minimum and maximum values are reasonable.
 	* There are _no really odd values_, like -99 that should have been made into missing values.
-That’s all comforting.    
+That’s all comforting. 
+   
 The next step is to make a single date variable.
 * Choose **Climatic > Dates > Make Date**, Fig. 7.
+
+|Fig. 7 Add a date variable|  
+|--------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig33.png)|
+
+|Fig. 8 The Climatic > Date > Make Date dialogue|  
+|-----------------------------------------------|  
+|![](https://raw.githubusecontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig34.png)|
+
+* In the dialogue, Fig. 8 choose the **Year – Month -Day** button, because these 3 columns are in the current data frame.  
+* Complete the dialogue by **adding **the **three columns**, as shown in Fig. 8.  **Press Ok**.
+
+This has added a date column – of type (D) into the data frame.  
+The next step is to check whether any dates are missing from the file.  This is not quite the same as missing values, but is when dates themselves are missing, perhaps whole years have been omitted from the file?  
+* Check the length of the data frame – currently 40475 rows (days) of data.
+* Choose **Climatic > Dates > Infill Missing Dates** Fig. 9.
+
+|Fig. 9 Climatic >Dates > Infill|  
+|-------------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig35.png)|
+		
+|Fig. 10 Resetting one variable summarise|  
+|----------------------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig36.png)|
+
+In Fig. 9 you should find the Date field was filled automatically.
+* Click in the **By Factors** field and **add the Station column**, Fig. 9.
+* **Click Ok**.
+
+The length has now changed to 42063 rows.  So about 1600 rows (days) have been added.  
+* Now use the **Describe > One Variable > Summarise** dialogue again.  (Remember you also have a toolbar button to recall the last 10 dialogues.)  
+* Press the **Reset** button, Fig. 10.  
+* **Right-click in the data selector** (as you did before, Fig. 4) and Add All.  
+* Press **Ok**.  
+
+|Fig. 11 Results from Describe > One Variable > Summarise|  
+|--------------------------------------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig37.png)|
+
+The results are shown in Fig. 11.  Because the data have been infilled, there are now missing values in the Year, Month and Day columns.  Something must be done about this.  Fortunately, there are no missing values in the Date and the Station columns.  
+* Choose **Climatic > Dates > Use Date**, see Fig. 4 for the menu.
+* **Complete** it as shown in Fig. 12.
+* Press **Ok**.
+	
+This has generated 4 new columns, Fig. 13, for the year, the month (with labels), the day in the month, and the day of the year.  The first 3 can replace the original columns which now have missing values after the infilling.
+
+|Fig. 12 Climatic > Dates > Use Date|  
+|-----------------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig38.png)|
+
+|Fig. 13 Resulting columns generated|  
+|-----------------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig39.png)|
+
+* **Select the 3 original columns** (now unwanted), **right-click** and choose **Delete Columns**, Fig 14.  
+* Confirm the deletion, Fig. 15.  
+
+|Fig. 14 Delete unwanted columns|  
+|-------------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig40.png)|  
+
+|Fig. 15 Confirm the deletion|  
+|----------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig41.png)|
+
+Finally, for this section, re-order the columns in the data frame, so the date columns are before the data.  
+* Right-click in the name field again, and choose **Reorder Column(s)**, see Fig. 14.  
+* **Reorder the columns** as shown in Fig. 16.  
+* Press **Ok**.  The data frame is now as shown in Fig. 17.  
+
+|Fig. 16 Reorder columns in the data frame|  
+|-----------------------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig42.png)|
+
+|Fig. 17  The resulting data|  
+|---------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig43.png)|
+
+You could now save the data as described earlier, see section 3.  But the next section is very short and could perhaps be done first.
+
+# 5)	Define the data as climatic
+The final preparatory stage is to define the data as climatic.
+* Use **Climatic > Define Climatic Data**, Fig. 1.
+
+
+
+
+
+
 
 
 
