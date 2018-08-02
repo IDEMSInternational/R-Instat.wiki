@@ -340,6 +340,52 @@ You could now save the data as described earlier, see section 3.  But the next s
 The final preparatory stage is to define the data as climatic.
 * Use **Climatic > Define Climatic Data**, Fig. 1.
 
+|Fig. 1 Climatic > Define Climatic Data|  
+|--------------------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig44.png)|
+
+For this data set the dialogue was completed automatically.  That is because R-Instat recognised the names of the columns.  Otherwise the dialogue must be completed manually.
+* Press **Ok**.
+  
+It is unclear whether anything changed.  So, we take this opportunity to introduce a third window in R-Instat.
+
+So far you have seen a window for the data and another for the results.
+* On the toolbar **press the icon with an i** – for information, Fig. 2.
+
+|Fig. 2 The column metadata|  
+|--------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig45.png)|
+
+* Drag to make this metadata window bigger, as shown in Fig. 2
+
+This window has a row that corresponds to each column in the Data window.  What is new after the dialogue in Fig. 1 is that the column metadata includes the Climatic_Type information.
+
+This simplifies the dialogues for climatic analyses in further sections of this guide.
+
+Notice also that a label can be added to give further details about the contents of any column.
+* Press the **i button on the toolbar again** to close the metadata window.  Alternatively use the curly arrow to reset the windows back to their default positions.
+
+Finally, in this section, save the data.  This is now ready to start the analyses.
+* Use **File > Save As > Save Data As** to give the dialogue shown in Fig. 3.	
+* Click on **Browse**, Fig. 3 and choose where to save the data.
+
+|Fig. 3 File > Save As > Save Data As|  
+|------------------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig46.png)|
+
+|Fig. 4 Exporting the data|  
+|-------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig47.png)|
+
+* Click **Save **on the resulting dialogue, to return to Fig. 3.  
+* Click **Ok **which is the step that actually saves the file.  
+* If you wish, you can also choose **File > Export > Export Dataset**, Fig. 4.  Then, click **Browse**, **Save**, and press **Ok**.
+
+The export has saved a csv file.  This can be viewed in Excel, and later imported back into R-Instat.  However, it does not save the metadata.  
+
+
+
+
 
 
 
