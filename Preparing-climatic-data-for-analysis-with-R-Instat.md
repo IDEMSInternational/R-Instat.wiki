@@ -115,7 +115,7 @@ The first column, called Element is a text (character) type of column.  It must 
 * Use **Prepare > Column: Reshape > Unstack**, see Fig. 9 again.
 
 Complete the unstack dialogue as follows, see Fig. 14.
-* The **factor **is the **Element ****column**, while the **Column to Unstack** is **Value**.
+* The **factor** is the **Element column**, while the **Column to Unstack** is **Value**.
 * There are 3 **ID columns**, namely **Year, Month, Day** and the **New Data Frame** is called **Kankan**.
 * Press **Ok**.
 
