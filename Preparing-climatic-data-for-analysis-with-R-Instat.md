@@ -149,7 +149,7 @@ Finally, for these data, we now delete the other data frames.  The only one need
 The dialogues used so far are now also easily available, through the toolbar.
 * **Click on the icon**, Fig. 18, to see what has been used.
 * In the list – Fig. 18 – choose **Import Dataset**.	
-* In the resulting dialogue, Fig. 19, use **Browse **and choose the second station, **Koundara**.
+* In the resulting dialogue, Fig. 19, use **Browse** and choose the second station, **Koundara**.
 
 |Fig. 19 A second data set|  
 |--------------------------|  
@@ -189,7 +189,7 @@ To complete the initial task the resulting files are now saved.
 * After choosing the file name, you return to Fig. 24.  **Click OK**.  The file is not saved until **OK **is clicked.
  
 By default, it is a csv file, which can easily be read into Excel.
-* **Right click** on the **Kankan **name at the bottom of the data frame.  
+* **Right click** on the **Kankan** name at the bottom of the data frame.  
 * Select **Delete**, Fig. 25, to delete the individual station data.
 * Choose **File > Save As > Save Data As**, Fig. 26, to save a file of type RDS for reading back into R-Instat.
 
