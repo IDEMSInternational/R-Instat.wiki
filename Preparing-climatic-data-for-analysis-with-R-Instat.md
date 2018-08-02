@@ -102,7 +102,41 @@ In the resulting dialogue you want to use all the data frames.
 This has produced a new data frame with 79,861 rows of data.
 The first column, called Element is a text (character) type of column.  It must be converted into a category type, which is called a Factor column in R.  
 * **Right-click on the name Element**.  This gives the pull-down menu shown in Fig. 13.  
-* Choose **Convert to Factor**.  An (f) now appears after the column name  
+* Choose **Convert to Factor**.  An (f) now appears after the column name.
+
+|Fig. 13 The right ckick menu|  
+|----------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig13.png)|
+
+|Fig. 14 Unstack|  
+|---------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig14.png)|
+
+* Use **Prepare > Column: Reshape > Unstack**, see Fig. 9 again.
+
+Complete the unstack dialogue as follows, see Fig. 14.
+* The **factor **is the **Element ****column**, while the **Column to Unstack** is **Value**.
+* There are 3 **ID columns**, namely **Year, Month, Day** and the **New Data Frame** is called **Kankan**.
+* Press **Ok**.
+
+|Fig. 15 Right-click on the data frame|  
+|-------------------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig15.png)|
+
+|Fig. 16 The Kankan data in the R-viewer|  
+|---------------------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig16.png)|
+
+The grid, or spreadsheet, in R-Instat is just a window showing part of the data.
+* **Right-click** on the name **Kankan**, Fig. 15, and choose **View Data Frame**.
+* **Scroll down** the data in the R-viewer, Fig. 16, to see the complete data.
+
+Finally, for these data, we now delete the other data frames.  The only one needed is Kankan.
+* Choose the **Kankan_long** data frame. 
+* **Right-click at the bottom** of the window, see Fig. 15 again, and choose **Delete**, Fig. 17.
+* **Add the other data frames – except Kankan, of course** - see Fig. 17!	
+
+  
 
 
 	
