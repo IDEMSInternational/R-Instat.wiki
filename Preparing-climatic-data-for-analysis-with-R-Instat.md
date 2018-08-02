@@ -207,8 +207,54 @@ The details of this stage depend on the original “shape” of the data.  Other
 We used the File menu and then the Prepare menu in R-Instat.  Within the Prepare menu we particularly used the sub-menu **Prepare > Column: > Reshape** and then used the **Append** and **Unstack** dialogues.  Other data formats use additional options from this sub-menu, particularly **Stack** and **Merge**.  
 
 # 4) Adding a date column
-* If you are continuing from the section above, that is fine.  Continue with the data.  
-(* Otherwise start by loading the data you saved above.  Or go again to **File > Open from Library > Load from Instat Collection > Browse > Climatic > Guinee** and choose the file called **Guinee2.csv**.)  
+* If you are continuing from the section above, that is fine.  Continue with the data.    
+* (Otherwise start by loading the data you saved above.  Or go again to **File > Open from Library > Load from Instat Collection > Browse > Climatic > Guinee** and choose the file called **Guinee2.csv**.)  
+
+|Fig. 1 Convert Station to a factor column|  
+|-----------------------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig27.png)|
+
+|Fig. 2 Make Year, Month, Day Numeric|  
+|------------------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig28.png)|
+
+* **Right-click** on the **Station** name and choose Convert to Factor, Fig. 1.  
+* **Right-click** also on the **Year, Month and Day** columns (you can mark them all at once) and **convert them to numeric**, Fig. 2.
+
+Now we check the data are roughly as they should be.  Surprises are not wanted!
+
+|Fig. 3 Choose the Summarize dialog|  
+|----------------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig29.png)|
+
+|Fig. 4 Right-click to choose all variables|  
+|------------------------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig30.png)|
+
+* Choose **Describe > One Variable > Summarise**, Fig. 3.
+
+Notice, **Ok **is not enabled in the dialogue.  It first needs some variables to summarise.
+* **Right-click** in the data selector, Fig. 4, and choose the option to **Add All**.  (Or just select all the variables and press the Add button.) 
+
+|Fig. 5 Summarise dialog completed|  
+|---------------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig31.png)| 
+
+|Fig. 6 Results|  
+|--------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig32.png)|
+
+The dialogue is now completed and hence the Ok button is enabled.
+* Press Ok.
+* Examine the results – some interesting points are marked in red in Fig. 6.  They include:
+	* The _Station _factor has just 2 levels.  This is as expected, because we have 2 stations. There are more data for Kankan than Koundara and there are no missing values in this variable.
+	* For the _Rain _column, the minimum is zero (dry day) and the maximum is 163mm.  These are plausible values.  There are less than 400 missing values.  They are denoted by NA in R.
+	* The _Year, Month, Day_ columns are also as expected, for example Day is between 1 and 31 and there are no missing values.
+	* There are more missing values in the other 3 climatic elements.  For these elements the minimum and maximum values are reasonable.
+	* There are _no really odd values_, like -99 that should have been made into missing values.
+That’s all comforting.    
+The next step is to make a single date variable.
+* Choose **Climatic > Dates > Make Date**, Fig. 7.
 
 
 
