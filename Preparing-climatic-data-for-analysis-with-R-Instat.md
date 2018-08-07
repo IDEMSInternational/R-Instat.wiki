@@ -263,7 +263,7 @@ The next step is to make a single date variable.
 
 |Fig. 8 The Climatic > Date > Make Date dialogue|  
 |-----------------------------------------------|  
-|![](https://raw.githubusecontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig34.png)|
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig34.png)|
 
 * In the dialogue, Fig. 8 choose the **Year – Month -Day** button, because these 3 columns are in the current data frame.  
 * Complete the dialogue by **adding **the **three columns**, as shown in Fig. 8.  **Press Ok**.
