@@ -383,6 +383,18 @@ Finally, in this section, save the data.  This is now ready to start the analyse
 
 The export has saved a csv file.  This can be viewed in Excel, and later imported back into R-Instat.  However, it does not save the metadata.  
 
+# 6)	Checking data quality
+* **Continue with the data file** from the sections above.  
+* (Otherwise use **File > Open from Library > Load from Instat Collection > Browse > Climatic > Guinea** and open the file **Guinea2.RDS** )
+
+|Fig. 1 Climatic menu|  
+|--------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig48.png)|
+
+|Fig. 2 Climatic > Check Data > Inventory|  
+|----------------------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig49.png)|
+
 
 
 
