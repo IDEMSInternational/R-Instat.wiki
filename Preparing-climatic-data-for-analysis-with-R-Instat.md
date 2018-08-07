@@ -395,6 +395,34 @@ The export has saved a csv file.  This can be viewed in Excel, and later importe
 |----------------------------------------|  
 |![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig49.png)|
 
+Section 4 showed menu options for the Dates and Section 5 used the Define Climatic Data dialogue.  We now continue with dialogues that support checking the data.
+* Choose **Climatic > Check Data**, Fig. 1.  
+* Choose the **Inventory** dialogue from the menu in Fig. 1.  
+* In Fig. 2 Select the **Elements receiver**, then **choose the 4 climatic elements** and press **Add**.   
+* Press **Ok**.
+
+|Fig. 3 Inventory plot for Kankan and Koundara|  
+|---------------------------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig50.png)|
+
+|Fig. 4 Dialogue for a second plot|  
+|---------------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig51.png)|
+
+The top graph in Fig. 3 is for Kankan.  The red indicates missing data and the record for the rainfall shows few missing values.  The temperature data for Kankan also start in 1950.  There are slightly more missing values, particularly for Tmax.  
+The rainfall data for Koundara start in about 1970, but the temperature data start a few years later.  There are occasional missing periods in the early part of the rainfall record, but almost none later.  
+* Return to the **Inventory dialogue**.  (Use the toolbar icon.)
+* Press the **Reset** button, Fig. 4.	
+* Just put the **Rain** variable into the receiver, Fig. 4.
+* Set the other 2 options as shown in Fig. 4 to **display the rain days**, and to show **days in the year**.
+* Press **Ok** to give the results in Fig. 5.
+
+The results in Fig. 5 indicate a single rainy season at both sites, with a longer season at Kankan.  The data give an overall impression of good quality, e.g. there are no very odd years in the record.
+
+|Fig. 5 Pattern for rainfall|  
+|---------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig52.png)|
+
 
 
 
