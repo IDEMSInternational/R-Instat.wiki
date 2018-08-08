@@ -548,6 +548,67 @@ This dialogue is designed particularly for checks for **Tmax** and **Tmin**, tho
 |----------------------------------|  
 |![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig70.png)|
 
+When you press Ok the results are put into another data frame, which is called QcTemp, see Fig. 24, below.  
+Before explaining the results, we conduct further checks.
+* Return to the last dialogue.
+* **Uncheck the three options** from Fig. 22 and **check the next 2**, called **Jump** and **Difference**.
+  
+The jump option shows days when the day-to-day difference for Tmax, or Tmin is large.  The default is 10 degrees.
+The difference option compares Tmax with Tmin and the default is to show all days when the difference is less than or equal to zero.
+* **Press Ok** and you see that the results go into a further data frame, called QcTemp1.	
+* **Return** to the same dialogue again.
+* **Untick Jump and Difference** and **check the box for Outlier**.
+* Change the Outlier value from 1.5 (the default for a boxplot) to 3.
+* Press Ok to produce the filtered values in a new data frame called QcTemp2.
+Now examine the resulting data frames in turn.
+
+|Fig. 24 Results from the range and repeated values checks|  
+|---------------------------------------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig71.png)|
+
+Part of the first data frame, called QcTemp, is given above, Fig. 24.  
+There are 296 values to examine.  The last 2 rows, in the red box, at the bottom of Fig. 24are December 17th and 20th 2015 and are the only occasions when the temperatures were out of the range, and they were minimum temperatures of just 5 degrees.  The 4 rows above are September 6 to 9 2009 with a minimum temperature always 21.0 degrees.  
+The 8 rows above are February 26 to 29 2008, with a Tmax of 39.0 degrees, and then Match 1 to 4 has Tmax of 40.0 degrees.  
+One further feature of the “system” in R-Instat is that a logical column has been produced for each test, as shown in Fig. 24.  This is TRUE for each day where the condition was not satisfied. This makes it easy to filter to investigate an individual condition in more detail.  As an example we filter the data frame to look at the successive days when Tmin was the same.    
+We filtered before – see Fig. 6 and the following figures, so the ideas below should be familiar.
+* Make sure you are in the **data frame called QcTemp**. 
+* Then **right click** in the name row at the top and choose the option **Filter**.  
+* In the subsequent dialogue choose the button **Define new filter**. 
+* In the resulting sub-dialogue choose the column called **same_tmin**.
+* Make the condition that **same_tmin == TRUE**.
+* **Rename** the filter to be **sameTmin**.
+* Press **Return** to return to the main Filter dialogue, see Fig. 25.
+* **Press Ok** and you see the first column in the data frame has turned red, to indicate a filter is in operation.
+
+|Fig. 25 A filter for Tmin|  
+|-------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig72.png)|
+
+|Fig. 26 When Tmin is identical on successive days|  
+|-------------------------------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig73.png)|
+
+From Fig. 26 we see there are now just 139 days to investigate.  In Fig. 26 we have marked one interesting feature.  In Kankan in September 2015 there are as many as 9 successive days when Tmin was recorded as 21.1 degrees.  Also, on 7 of those days, the logical column for Tmax was also TRUE, i.e. Tmax was recorded as 32.5 degrees on each day.
+We now look briefly at the results from the other checks, shown in Fig. 27 and Fig. 28.
+  	
+|Fig. 27 Jumps between days or Tmax <= Tmin|  
+|------------------------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig74.png)|
+
+|Fig. 28 Outliers in Tmax or Tmin|  
+|--------------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig75.png)|
+
+In Fig. 27 Tmax was 36.5 degrees C on October 28 2014 and 26.0 on the following day, a difference of 10.5 degrees.  The second example indicated in Fig 27 was the only occasion in the record when Tmax was less than Tmin, which was on October 15th 2015.  The third example indicated was a jump from 7 degrees to 18.5 degrees on February 12 and 13th 2016.  
+Fig 28 shows outliers using similar criteria to those in the boxplots, shown earlier in Fig 17 and 18.  In Fig. 28 we have marked 2 days in December 1964 and 1967, where Tmax was low.  These days were also marked as likely to need investigation in Fig. 17 earlier.  
+Finally, one surprise in the data frame of the outliers was that 39 of the 139 outliers were from Tmin in Kankan in the Summer months of 2012 and 2013.  This was not obvious from boxplots of the type shown earlier.  We leave as a challenge the detailed steps needed (filter plus boxplot) to produce the boxplot by year and month together, shown in Fig. 29.
+
+|Fig. 29 Boxplots by year and month to examine outliers|  
+|------------------------------------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig76.png)|
+
+
+
 
 
 
