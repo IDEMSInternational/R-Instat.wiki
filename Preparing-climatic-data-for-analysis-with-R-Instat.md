@@ -423,6 +423,136 @@ The results in Fig. 5 indicate a single rainy season at both sites, with a longe
 |---------------------------|  
 |![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig52.png)|
 
+The next option in Climatic > Check data presents daily values in more detail.  
+This is slow for large amounts of data.  We first _filter_ to look just at the early years at Koundara.  
+Filtering is a powerful facility in R-Instat.  	
+* Put the cursor in **the name field of the data** and **right-click**, Fig. 6.
+
+|Fig. 6 Selecting Filter|  
+|-----------------------|
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig53.png)|
+
+|Fig. 7 Define a new filter|  
+|--------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig54.png)|
+
+* In the **Filter** dialogue, **click** to define a **new filter**, Fig. 7.
+	
+|Fig. 8 Filter for level of a factor|  
+|-----------------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig55.png)|
+
+|Fig. 9 Filter for particular years|  
+|----------------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig56.png)|
+
+First select the station.
+* Choose to filter on the **Station** variable, Fig. 8..  
+* **Choose Koundara**, rather than Kankan, Fig. 8.  Then **click to Add Condition**.
+
+In Fig. 9, notice that the Station condition has now been added -It says “Station %in% 'Koundara'”.
+Now we add a further condition as well.	
+* Choose the **year** column, Fig. 9.
+* Set the **condition to <** and type the year as **1983**, Fig. 9.
+* **Click to Add Condition**
+* Now that the 2 conditions are added, press **Return**.
+
+|Fig. 10 The filter has been defined|  
+|-----------------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig57.png)|
+
+|Fig. 11 The filter is applied|  
+|-----------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig58.png)
+
+* Back on the main Filter dialogue, Fig. 10, **press Ok**. 
+
+In Fig. 11 the first column is now in red, to indicate a filter is in operation.  The data now starts with Koundara.  Fig. 11 also indicates that just 4748 rows of data (out of the 42063 rows) have been selected for this stage in the analysis.
+* Choose **Climatic > Check Data**, as in Fig. 1 and choose the second option, **Display Daily**.
+* Choose to display the rainfall data, and **complete the dialogue** as shown in Fig. 12.
+
+One year of the data is shown in Fig. 13, with the zero values and missing data shown clearly.
+
+|Fig. 12 The display daily data dialogue|  
+|---------------------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig59.png)|
+
+|Fig. 13 One year of the data|  
+|----------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig60.png)|
+
+We remove the filter before our next check on the data.
+* Either **go into the name field**, Fig. 6 and choose the last option **Remove Current Filter**.  Or go to the left-hand column (the one in red), Fig. 14, right-click and choose **Remove Current Filter**.
+
+|Fig. 14 Right-click in the rows|  
+|-------------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig61.png)|
+
+|Fig. 15 Choosing boxplots|  
+|-------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig62.png)|
+
+Boxplots are a useful way to explore the data and to check for data quality at the same time.  
+* Use **Climatic > Check Data > Boxplots** as shown in Fig. 15.
+* Complete the dialogue **as shown in Fig. 16**, so change the data to **Tmax**, give 2 columns (facets) for the **stations** and show the seasonal pattern through plotting by **Months**.
+
+The result is shown in Fig. 17.  The seasonal pattern is clear with the hottest months being March and April, and with Koundara being hotter then compared to Kankan.
+There are also some surprising values to be investigated further and this is done later.  A few are marked in red in Fig. 17.  
+	
+|Fig. 16 Boxplots by month for Tmax|  
+|----------------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig63.png)|
+
+|Fig. 17 The seasonal pattern|  
+|----------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig64.png)|
+
+An alternative is to plot the data by year, i.e. in time-series order.  
+* Return to the last (climatic boxplot) dialogue.
+* In Fig. 18 change the **x-axis to the year column**.  Make the boxplots of **variable width** and also make the **x-axis labels vertical**.  Change the **Station** from **Facet Column**, to Facet Row.
+
+|Fig. 18 Boxplots by year for Tmax|  
+|---------------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig65.png)|
+
+|Fig. 19 Boxplots by month for rain|  
+|----------------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig66.png)|
+
+The result is shown below, Fig. 20.  
+Many other options are possible, but we illustrate with just one more
+* Return to the last dialogue.
+* In Fig. 19, change the variable to the **rain column** and tick the box to **omit zero rainfalls**.  Make the month into the x-axis again.  The **x-tick markers** do not need to be vertical.
+* Press Ok to give the results shown in Fig. 21.  They show that the overall pattern of seasonality is the same.  Kankan do have occasional rain in the December to March period, but this is very rare in Koundara.
+ 
+|Fig. 20 Boxplots for Tmax|  
+|-------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig67.png)|
+
+|Fig. 21 Boxplots on rain days|  
+|-----------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig68.png)|
+
+Finally, in the Check data menu, we use the quality control dialogues.  This is illustrated with checks for the temperature data.
+* Use **Climatic > Check Data > QC Temperatures**.
+This dialogue is designed particularly for checks for **Tmax** and **Tmin**, though it can be used for any temperature data.  
+* Put **Tmax** and **Tmin** into the respective field, see Fig. 22.
+* Tick the first 2 boxes and change the lower limit for Tmin (Element 2) to 5 degrees.
+* The third option checks if 4 or more successive values of either Tmax or Tmin are the same value.  Check this option also, see Fig. 22, leaving the option at the default value of 4 days
+
+|Fig. 22 Initial checks|  
+|----------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig69.png)|
+
+|Fig. 23 Two further sets of checks|  
+|----------------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig70.png)|
+
+
+
+
+
+
 
 
 
