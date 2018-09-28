@@ -157,39 +157,39 @@ We used the File menu and then the Prepare menu in R-Instat.  Within the Prepare
 * If you are continuing from the section above, that is fine.  Continue with the data.    
 * (Otherwise start by loading the data you saved above.  Or go again to **File > Open from Library > Load from Instat Collection > Browse > Climatic > Guinee** and choose the file called **Guinee2.csv**.)  
 
-|Fig. 1 Convert Station to a factor column|  
-|-----------------------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig27.png)|
+|Fig. 1 Convert Station to a factor column|Fig. 2 Make Year, Month, Day Numeric|   
+|-----------------------------------------|------------------------------------|   
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig27.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig28.png)|
 
-|Fig. 2 Make Year, Month, Day Numeric|  
-|------------------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig28.png)|
+
+ 
+ 
 
 * **Right-click** on the **Station** name and choose Convert to Factor, Fig. 1.  
 * **Right-click** also on the **Year, Month and Day** columns (you can mark them all at once) and **convert them to numeric**, Fig. 2.
 
 Now we check the data are roughly as they should be.  Surprises are not wanted!
 
-|Fig. 3 Choose the Summarize dialog|  
-|----------------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig29.png)|
+|Fig. 3 Choose the Summarize dialog|Fig. 4 Right-click to choose all variables|  
+|----------------------------------|------------------------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig29.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig30.png)|
 
-|Fig. 4 Right-click to choose all variables|  
-|------------------------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig30.png)|
+  
+  
+
 
 * Choose **Describe > One Variable > Summarise**, Fig. 3.
 
 Notice, **Ok **is not enabled in the dialogue.  It first needs some variables to summarise.
 * **Right-click** in the data selector, Fig. 4, and choose the option to **Add All**.  (Or just select all the variables and press the Add button.) 
 
-|Fig. 5 Summarise dialog completed|  
-|---------------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig31.png)| 
+|Fig. 5 Summarise dialog completed|Fig. 6 Results|  
+|---------------------------------|--------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig31.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig32.png)| 
 
-|Fig. 6 Results|  
-|--------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig32.png)|
+  
+  
+
 
 The dialogue is now completed and hence the Ok button is enabled.
 * Press Ok.
@@ -204,13 +204,13 @@ That’s all comforting.
 The next step is to make a single date variable.
 * Choose **Climatic > Dates > Make Date**, Fig. 7.
 
-|Fig. 7 Add a date variable|  
-|--------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig33.png)|
+|Fig. 7 Add a date variable|Fig. 8 The Climatic > Date > Make Date dialogue|   
+|--------------------------|-----------------------------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig33.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig34.png)|
 
-|Fig. 8 The Climatic > Date > Make Date dialogue|  
-|-----------------------------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig34.png)|
+
+ 
+  
 
 * In the dialogue, Fig. 8 choose the **Year – Month -Day** button, because these 3 columns are in the current data frame.  
 * Complete the dialogue by **adding **the **three columns**, as shown in Fig. 8.  **Press Ok**.
@@ -220,13 +220,13 @@ The next step is to check whether any dates are missing from the file.  This is 
 * Check the length of the data frame – currently 40475 rows (days) of data.
 * Choose **Climatic > Dates > Infill Missing Dates** Fig. 9.
 
-|Fig. 9 Climatic >Dates > Infill|  
-|-------------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig35.png)|
+|Fig. 9 Climatic >Dates > Infill|Fig. 10 Resetting one variable summarise|  
+|-------------------------------|----------------------------------------|    
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig35.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig36.png)|
+
 		
-|Fig. 10 Resetting one variable summarise|  
-|----------------------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig36.png)|
+  
+
 
 In Fig. 9 you should find the Date field was filled automatically.
 * Click in the **By Factors** field and **add the Station column**, Fig. 9.
@@ -249,37 +249,37 @@ The results are shown in Fig. 11.  Because the data have been infilled, there ar
 	
 This has generated 4 new columns, Fig. 13, for the year, the month (with labels), the day in the month, and the day of the year.  The first 3 can replace the original columns which now have missing values after the infilling.
 
-|Fig. 12 Climatic > Dates > Use Date|  
-|-----------------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig38.png)|
+|Fig. 12 Climatic > Dates > Use Date|Fig. 13 Resulting columns generated|    
+|-----------------------------------|-----------------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig38.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig39.png)|
 
-|Fig. 13 Resulting columns generated|  
-|-----------------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig39.png)|
+
+
+  
 
 * **Select the 3 original columns** (now unwanted), **right-click** and choose **Delete Columns**, Fig 14.  
 * Confirm the deletion, Fig. 15.  
 
-|Fig. 14 Delete unwanted columns|  
-|-------------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig40.png)|  
+|Fig. 14 Delete unwanted columns|Fig. 15 Confirm the deletion|  
+|-------------------------------|----------------------------|    
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig40.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig41.png)|
+  
 
-|Fig. 15 Confirm the deletion|  
-|----------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig41.png)|
+ 
+
 
 Finally, for this section, re-order the columns in the data frame, so the date columns are before the data.  
 * Right-click in the name field again, and choose **Reorder Column(s)**, see Fig. 14.  
 * **Reorder the columns** as shown in Fig. 16.  
 * Press **Ok**.  The data frame is now as shown in Fig. 17.  
 
-|Fig. 16 Reorder columns in the data frame|  
-|-----------------------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig42.png)|
+|Fig. 16 Reorder columns in the data frame|Fig. 17  The resulting data|    
+|-----------------------------------------|---------------------------|    
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig42.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig43.png)|
 
-|Fig. 17  The resulting data|  
-|---------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig43.png)|
+
+
+
 
 You could now save the data as described earlier, see section 3.  But the next section is very short and could perhaps be done first.
 
@@ -316,13 +316,13 @@ Finally, in this section, save the data.  This is now ready to start the analyse
 * Use **File > Save As > Save Data As** to give the dialogue shown in Fig. 3.	
 * Click on **Browse**, Fig. 3 and choose where to save the data.
 
-|Fig. 3 File > Save As > Save Data As|  
-|------------------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig46.png)|
+|Fig. 3 File > Save As > Save Data As|Fig. 4 Exporting the data|  
+|------------------------------------|-------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig46.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig47.png)|
 
-|Fig. 4 Exporting the data|  
-|-------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig47.png)|
+
+  
+  
 
 * Click **Save** on the resulting dialogue, to return to Fig. 3.  
 * Click **Ok** which is the step that actually saves the file.  
@@ -334,13 +334,13 @@ The export has saved a csv file.  This can be viewed in Excel, and later importe
 * **Continue with the data file** from the sections above.  
 * (Otherwise use **File > Open from Library > Load from Instat Collection > Browse > Climatic > Guinea** and open the file **Guinea2.RDS** )
 
-|Fig. 1 Climatic menu|  
-|--------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig48.png)|
+|Fig. 1 Climatic menu|Fig. 2 Climatic > Check Data > Inventory|   
+|--------------------|----------------------------------------|    
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig48.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig49.png)|
 
-|Fig. 2 Climatic > Check Data > Inventory|  
-|----------------------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig49.png)|
+
+ 
+
 
 Section 4 showed menu options for the Dates and Section 5 used the Define Climatic Data dialogue.  We now continue with dialogues that support checking the data.
 * Choose **Climatic > Check Data**, Fig. 1.  
@@ -348,13 +348,13 @@ Section 4 showed menu options for the Dates and Section 5 used the Define Climat
 * In Fig. 2 Select the **Elements receiver**, then **choose the 4 climatic elements** and press **Add**.   
 * Press **Ok**.
 
-|Fig. 3 Inventory plot for Kankan and Koundara|  
-|---------------------------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig50.png)|
+|Fig. 3 Inventory plot for Kankan and Koundara|Fig. 4 Dialogue for a second plot|    
+|---------------------------------------------|---------------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig50.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig51.png)|
 
-|Fig. 4 Dialogue for a second plot|  
-|---------------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig51.png)|
+
+
+  
 
 The top graph in Fig. 3 is for Kankan.  The red indicates missing data and the record for the rainfall shows few missing values.  The temperature data for Kankan also start in 1950.  There are slightly more missing values, particularly for Tmax.  
 The rainfall data for Koundara start in about 1970, but the temperature data start a few years later.  There are occasional missing periods in the early part of the rainfall record, but almost none later.  
@@ -375,23 +375,23 @@ This is slow for large amounts of data.  We first _filter_ to look just at the e
 Filtering is a powerful facility in R-Instat.  	
 * Put the cursor in **the name field of the data** and **right-click**, Fig. 6.
 
-|Fig. 6 Selecting Filter|  
-|-----------------------|
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig53.png)|
+|Fig. 6 Selecting Filter|Fig. 7 Define a new filter|   
+|-----------------------|--------------------------|
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig53.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig54.png)|
 
-|Fig. 7 Define a new filter|  
-|--------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig54.png)|
+
+ 
+  
 
 * In the **Filter** dialogue, **click** to define a **new filter**, Fig. 7.
 	
-|Fig. 8 Filter for level of a factor|  
-|-----------------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig55.png)|
+|Fig. 8 Filter for level of a factor|Fig. 9 Filter for particular years|    
+|-----------------------------------|----------------------------------|   
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig55.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig56.png)|
 
-|Fig. 9 Filter for particular years|  
-|----------------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig56.png)|
+
+ 
+
 
 First select the station.
 * Choose to filter on the **Station** variable, Fig. 8..  
@@ -404,13 +404,13 @@ Now we add a further condition as well.
 * **Click to Add Condition**
 * Now that the 2 conditions are added, press **Return**.
 
-|Fig. 10 The filter has been defined|  
-|-----------------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig57.png)|
+|Fig. 10 The filter has been defined|Fig. 11 The filter is applied|    
+|-----------------------------------|-----------------------------|   
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig57.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig58.png)
 
-|Fig. 11 The filter is applied|  
-|-----------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig58.png)
+
+
+ 
 
 * Back on the main Filter dialogue, Fig. 10, **press Ok**. 
 
@@ -420,24 +420,24 @@ In Fig. 11 the first column is now in red, to indicate a filter is in operation.
 
 One year of the data is shown in Fig. 13, with the zero values and missing data shown clearly.
 
-|Fig. 12 The display daily data dialogue|  
-|---------------------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig59.png)|
+|Fig. 12 The display daily data dialogue|Fig. 13 One year of the data|  
+|---------------------------------------|----------------------------|   
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig59.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig60.png)|
 
-|Fig. 13 One year of the data|  
-|----------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig60.png)|
+
+  
+ 
 
 We remove the filter before our next check on the data.
 * Either **go into the name field**, Fig. 6 and choose the last option **Remove Current Filter**.  Or go to the left-hand column (the one in red), Fig. 14, right-click and choose **Remove Current Filter**.
 
-|Fig. 14 Right-click in the rows|  
-|-------------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig61.png)|
+|Fig. 14 Right-click in the rows|Fig. 15 Choosing boxplots|    
+|-------------------------------|-------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig61.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig62.png)|
 
-|Fig. 15 Choosing boxplots|  
-|-------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig62.png)|
+
+
+  
 
 Boxplots are a useful way to explore the data and to check for data quality at the same time.  
 * Use **Climatic > Check Data > Boxplots** as shown in Fig. 15.
@@ -446,25 +446,25 @@ Boxplots are a useful way to explore the data and to check for data quality at t
 The result is shown in Fig. 17.  The seasonal pattern is clear with the hottest months being March and April, and with Koundara being hotter then compared to Kankan.
 There are also some surprising values to be investigated further and this is done later.  A few are marked in red in Fig. 17.  
 	
-|Fig. 16 Boxplots by month for Tmax|  
-|----------------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig63.png)|
+|Fig. 16 Boxplots by month for Tmax|Fig. 17 The seasonal pattern|    
+|----------------------------------|----------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig63.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig64.png)|
 
-|Fig. 17 The seasonal pattern|  
-|----------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig64.png)|
+
+
+  
 
 An alternative is to plot the data by year, i.e. in time-series order.  
 * Return to the last (climatic boxplot) dialogue.
 * In Fig. 18 change the **x-axis to the year column**.  Make the boxplots of **variable width** and also make the **x-axis labels vertical**.  Change the **Station** from **Facet Column**, to Facet Row.
 
-|Fig. 18 Boxplots by year for Tmax|  
-|---------------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig65.png)|
+|Fig. 18 Boxplots by year for Tmax|Fig. 19 Boxplots by month for rain|    
+|---------------------------------|----------------------------------| 
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig65.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig66.png)|
 
-|Fig. 19 Boxplots by month for rain|  
-|----------------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig66.png)|
+
+
+  
 
 The result is shown below, Fig. 20.  
 Many other options are possible, but we illustrate with just one more
@@ -472,13 +472,13 @@ Many other options are possible, but we illustrate with just one more
 * In Fig. 19, change the variable to the **rain column** and tick the box to **omit zero rainfalls**.  Make the month into the x-axis again.  The **x-tick markers** do not need to be vertical.
 * Press Ok to give the results shown in Fig. 21.  They show that the overall pattern of seasonality is the same.  Kankan do have occasional rain in the December to March period, but this is very rare in Koundara.
  
-|Fig. 20 Boxplots for Tmax|  
-|-------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig67.png)|
+|Fig. 20 Boxplots for Tmax|Fig. 21 Boxplots on rain days|   
+|-------------------------|-----------------------------|   
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig67.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig68.png)|
 
-|Fig. 21 Boxplots on rain days|  
-|-----------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig68.png)|
+
+ 
+ 
 
 Finally, in the Check data menu, we use the quality control dialogues.  This is illustrated with checks for the temperature data.
 * Use **Climatic > Check Data > QC Temperatures**.
@@ -487,13 +487,13 @@ This dialogue is designed particularly for checks for **Tmax** and **Tmin**, tho
 * Tick the first 2 boxes and change the lower limit for Tmin (Element 2) to 5 degrees.
 * The third option checks if 4 or more successive values of either Tmax or Tmin are the same value.  Check this option also, see Fig. 22, leaving the option at the default value of 4 days
 
-|Fig. 22 Initial checks|  
-|----------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig69.png)|
+|Fig. 22 Initial checks|Fig. 23 Two further sets of checks|   
+|----------------------|----------------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig69.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig70.png)|
 
-|Fig. 23 Two further sets of checks|  
-|----------------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig70.png)|
+
+ 
+  
 
 When you press Ok the results are put into another data frame, which is called QcTemp, see Fig. 24, below.  
 Before explaining the results, we conduct further checks.
@@ -527,24 +527,24 @@ We filtered before – see Fig. 6 and the following figures, so the ideas below 
 * Press **Return** to return to the main Filter dialogue, see Fig. 25.
 * **Press Ok** and you see the first column in the data frame has turned red, to indicate a filter is in operation.
 
-|Fig. 25 A filter for Tmin|  
-|-------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig72.png)|
+|Fig. 25 A filter for Tmin|Fig. 26 When Tmin is identical on successive days|   
+|-------------------------|-------------------------------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig72.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig73.png)|
 
-|Fig. 26 When Tmin is identical on successive days|  
-|-------------------------------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig73.png)|
+
+ 
+  
 
 From Fig. 26 we see there are now just 139 days to investigate.  In Fig. 26 we have marked one interesting feature.  In Kankan in September 2015 there are as many as 9 successive days when Tmin was recorded as 21.1 degrees.  Also, on 7 of those days, the logical column for Tmax was also TRUE, i.e. Tmax was recorded as 32.5 degrees on each day.
 We now look briefly at the results from the other checks, shown in Fig. 27 and Fig. 28.
   	
-|Fig. 27 Jumps between days or Tmax <= Tmin|  
-|------------------------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig74.png)|
+|Fig. 27 Jumps between days or Tmax <= Tmin|Fig. 28 Outliers in Tmax or Tmin|  
+|------------------------------------------|--------------------------------|   
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig74.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig75.png)|
 
-|Fig. 28 Outliers in Tmax or Tmin|  
-|--------------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig75.png)|
+  
+ 
+
 
 In Fig. 27 Tmax was 36.5 degrees C on October 28 2014 and 26.0 on the following day, a difference of 10.5 degrees.  The second example indicated in Fig 27 was the only occasion in the record when Tmax was less than Tmin, which was on October 15th 2015.  The third example indicated was a jump from 7 degrees to 18.5 degrees on February 12 and 13th 2016.  
 Fig 28 shows outliers using similar criteria to those in the boxplots, shown earlier in Fig 17 and 18.  In Fig. 28 we have marked 2 days in December 1964 and 1967, where Tmax was low.  These days were also marked as likely to need investigation in Fig. 17 earlier.  
