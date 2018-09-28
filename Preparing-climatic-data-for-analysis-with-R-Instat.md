@@ -90,7 +90,7 @@ Complete the unstack dialogue as follows, see Fig. 14.
 * There are 3 **ID columns**, namely **Year, Month, Day** and the **New Data Frame** is called **Kankan**.
 * Press **Ok**.
 
-|Fig. 15 Right-click on the data frame||Fig. 16 The Kankan data in the R-viewer|   
+|Fig. 15 Right-click on the data frame|Fig. 16 The Kankan data in the R-viewer|   
 |-------------------------------------|---------------------------------------| 
 |![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig15.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig16.png)|
 
