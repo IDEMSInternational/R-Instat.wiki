@@ -8,13 +8,13 @@ We gratefully acknowledge the permission of the Guinee Met Service for their per
 # 3)	Getting the data into shape
 We first open the data in roughly the form it was originally presented.  This is in 2 Excel files and hence we start by showing the data in Excel, rather than in R-Instat, Fig. 1. 
  
-|Fig 1. The Data for one station in Excel |
-|------------------------------------------|
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig1.png)|
+|Fig 1. The Data for one station in Excel |Fig 2. The shape used by R-Instat|
+|------------------------------------------|----------------------------------|
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig1.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig2.png)|
 
-|Fig 2. The shape used by R-Instat|
-|----------------------------------|
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig2.png)|
+
+
+
 
 The data are in the right “shape” for R-Instat, i.e. one row of data for each day.  The data for this station start in 1950 and continue to 2016 or 2017.  
 This is not always the case and in Appendix 1 we consider how to transform data that start in different “shapes”.  
