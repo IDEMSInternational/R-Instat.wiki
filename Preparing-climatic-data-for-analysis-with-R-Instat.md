@@ -12,10 +12,6 @@ We first open the data in roughly the form it was originally presented.  This is
 |------------------------------------------|----------------------------------|
 |![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig1.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig2.png)|
 
-
-
-
-
 The data are in the right “shape” for R-Instat, i.e. one row of data for each day.  The data for this station start in 1950 and continue to 2016 or 2017.  
 This is not always the case and in Appendix 1 we consider how to transform data that start in different “shapes”.  
 If your data are already in the right “shape”, as shown in Fig. 2 (and also Fig. 22) then you could jump to Section 4 of this guide.  This shape has the 4 elements and both stations in the same data frame.  The elements in Fig. 2 are in successive columns.  The stations are one below the other, with the first column in Fig. 2 giving the station name.  
@@ -27,25 +23,16 @@ Our aim is for the four elements, for both stations, to be in a single sheet or 
    
 (That is because these data are in the Instat library.  For your own data use **File > Open** instead and look for the file.)    
 
-|Fig 3. File > Open from library| 
-|--------------------------------| 
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig3.png)| 
-
-|Fig 4. Load from the Instat Collection|  
-|---------------------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig4.png)|  
-
+|Fig 3. File > Open from library|Fig 4. Load from the Instat Collection|
+|--------------------------------|---------------------------------------|
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig3.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig4.png)| 
  	 
 * Click on **Load from Instat collection**, Fig. 5.
 * Click **Browse**, then choose **Climatic** and then **Guinee**.  
 
-|Fig. 5 Choose the Excel file|  
-|-----------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig5.png)|
-
-|Fig. 6 The resulting dialog|  
-|---------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig6.png)|
+|Fig. 5 Choose the Excel file|Fig. 6 The resulting dialog| 
+|-----------------------------|---------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig5.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig6.png)|
 
 * Choose the file called **Kankan.xlsx** and **click on Open**, Fig, 5.  
 * **Examine the dialogue**, Fig. 6.  Do NOT yet click OK.  The current Excel sheet is not ready to import.
@@ -54,13 +41,9 @@ One issue is clearer from another look at the data in Excel in Fig. 1.  The firs
 * Change the **Rows to Skip to 1**, Fig. 6.  
 * **Change the name** of the resulting data frame to **Tmin**. The results now look as in Fig. 7.  
 
-|Fig. 7 The data ready to import|  
-|-------------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig7.png)|  
-
-|Fig. 8 Data in R-Instat|  
-|------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig8.png)|  
+|Fig. 7 The data ready to import|Fig. 8 Data in R-Instat| 
+|-------------------------------|------------------------|
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig7.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig8.png)|  
 
 * **Click OK** to import the data into R-Instat, Fig. 8.
 
@@ -74,25 +57,17 @@ You now have 2 data frames in R-Instat.  The Tmax data frame has 22215 rows of d
 * **Repeat twice** more to import **Rain and RelHum** into R-Instat.  You should now have 4 sheets or data frames in R as shown in Fig. 9.
 There are 24080 rows of rainfall data and 11,045 rows for relative humidity.
 
-|Fig. 9 The 4 Data frames in R-Instat|  
-|------------------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig9.png)|  
-
-|Fig. 10 The Prepare Menu|  
-|-------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig10.png)|  
+|Fig. 9 The 4 Data frames in R-Instat|Fig. 10 The Prepare Menu| 
+|------------------------------------|-------------------------|   
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig9.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig10.png)|  
 
 The next task is to merge the data for the different elements into a single data frame.  This is done in 2 stages.
 As we are preparing the data, this uses the Prepare menu, Fig. 10
 * In the **Prepare menu**, choose **Column: Reshape** and then **Append Data Frames**, Fig. 10.
 
-|Fig. 11 The Append dialog|  
-|--------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig11.png)|
-
-|Fig. 12 Append Completed|  
-|-------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig12.png)|
+|Fig. 11 The Append dialog|Fig. 12 Append Completed|  
+|--------------------------|-------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig11.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig12.png)|
 
 In the resulting dialogue you want to use all the data frames.
 * **Right-click** in the data selector, see Fig. 11.  Then choose * Add All.  
@@ -104,13 +79,9 @@ The first column, called Element is a text (character) type of column.  It must 
 * **Right-click on the name Element**.  This gives the pull-down menu shown in Fig. 13.  
 * Choose **Convert to Factor**.  An (f) now appears after the column name.
 
-|Fig. 13 The right ckick menu|  
-|----------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig13.png)|
-
-|Fig. 14 Unstack|  
-|---------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig14.png)|
+|Fig. 13 The right ckick menu|Fig. 14 Unstack|  
+|----------------------------|---------------|    
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig13.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig14.png)|
 
 * Use **Prepare > Column: Reshape > Unstack**, see Fig. 9 again.
 
@@ -119,13 +90,9 @@ Complete the unstack dialogue as follows, see Fig. 14.
 * There are 3 **ID columns**, namely **Year, Month, Day** and the **New Data Frame** is called **Kankan**.
 * Press **Ok**.
 
-|Fig. 15 Right-click on the data frame|  
-|-------------------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig15.png)|
-
-|Fig. 16 The Kankan data in the R-viewer|  
-|---------------------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig16.png)|
+|Fig. 15 Right-click on the data frame||Fig. 16 The Kankan data in the R-viewer|   
+|-------------------------------------|---------------------------------------| 
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig15.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig16.png)|
 
 The grid, or spreadsheet, in R-Instat is just a window showing part of the data.
 * **Right-click** on the name **Kankan**, Fig. 15, and choose **View Data Frame**.
@@ -136,13 +103,9 @@ Finally, for these data, we now delete the other data frames.  The only one need
 * **Right-click at the bottom** of the window, see Fig. 15 again, and choose **Delete**, Fig. 17.
 * **Add the other data frames – except Kankan, of course** - see Fig. 17!	
 
-|Fig. 17 Deleting Unwanted data frames|  
-|-------------------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig17.png)|
-
-|Fig. 18 The recent dialogs used|  
-|-------------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig18.png)|
+|Fig. 17 Deleting Unwanted data frames|Fig. 18 The recent dialogs used|   
+|-------------------------------------|-------------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig17.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig18.png)|
 
 * **Press OK**. 
 
@@ -151,13 +114,9 @@ The dialogues used so far are now also easily available, through the toolbar.
 * In the list – Fig. 18 – choose **Import Dataset**.	
 * In the resulting dialogue, Fig. 19, use **Browse** and choose the second station, **Koundara**.
 
-|Fig. 19 A second data set|  
-|--------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig19.png)|
-
-|Fig. 20 Data from two stations|  
-|------------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig20.png)|
+|Fig. 19 A second data set|Fig. 20 Data from two stations|  
+|--------------------------|------------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig19.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig20.png)|
 
 * **Change the name** of the resulting data frame to **Tmin**. Click **Ok**.
 * Now **repeat the steps** from Fig. 8, page 3, to Fig. 17, page 6, for the **Koundara **data.
@@ -165,25 +124,17 @@ The dialogues used so far are now also easily available, through the toolbar.
 The results, with the 2 data frames are in Fig. 20  
 * Use **Prepare > Column: Reshape > Append** again, see Fig 21 to put the data into a single data frame.
 
-|Fig. 21 Appending the data for the two stations|  
-|-----------------------------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig21.png)|
-
-|Fig. 22 Data for the two stations|  
-|---------------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig22.png)|
+|Fig. 21 Appending the data for the two stations|Fig. 22 Data for the two stations|  
+|-----------------------------------------------|---------------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig21.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig22.png)|
 
 This stage is now over.  The data for both stations, and with all four elements, are in a single data frame, Fig. 22.  There are 40475 rows (days) of data.    
 To complete the initial task the resulting files are now saved.
 * Choose **File > Export > Export Dataset**, Fig. 23.
 
-|Fig. 23 Export and save the data|  
-|--------------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig23.png)|
-
-|Fig. 24 Choose where to export the data|  
-|---------------------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig24.png)|
+|Fig. 23 Export and save the data|Fig. 24 Choose where to export the data|   
+|--------------------------------|---------------------------------------|   
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig23.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig24.png)|
 
 * Click on **Browse**, Fig. 24, and choose where to save the exported file. 
 * After choosing the file name, you return to Fig. 24.  **Click OK**.  The file is not saved until **OK **is clicked.
@@ -193,13 +144,9 @@ By default, it is a csv file, which can easily be read into Excel.
 * Select **Delete**, Fig. 25, to delete the individual station data.
 * Choose **File > Save As > Save Data As**, Fig. 26, to save a file of type RDS for reading back into R-Instat.
 
-|Fig. 25 Delete the extra data frames|  
-|------------------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig25.png)|
-
-|Fig. 26 File > Save As|  
-|----------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig26.png)|
+|Fig. 25 Delete the extra data frames|Fig. 26 File > Save As|  
+|------------------------------------|----------------------| 
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig25.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig26.png)|
 
 # Review
 This first stage has organised the data, ready for climatic analyses with R-Instat.  The main task has been to reshape the data into the form used by R-Instat.  
