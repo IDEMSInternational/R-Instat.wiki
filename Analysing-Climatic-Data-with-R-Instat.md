@@ -14,9 +14,11 @@ If you went through the first guide, then you will have your own copy of the fil
 |![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/Climatic%20Guide%202/fig1.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/Climatic%20Guide%202/fig2.png)|
 
 * On the toolbar press the _**icon with an i**_ for information, see above.    
-This shows the Column Metadata, Fig. 2.  In the metadata, each row gives information about a variable, or column, in the actual data.  
+This shows the Column Metadata, Fig. 2.  In the metadata, each row gives information about a variable, or column, in the actual data. 
+ 
 Check that the information includes the Climatic Type, i.e. that these data have been prepared for a climatic analysis.  If not, then see Appendix 1.  
-* Press the same button again, or the _**toolbar button with the curly arrow**_, see above, to reset the windows to their default positions.  
+* Press the same button again, or the _**toolbar button with the curly arrow**_, see above, to reset the windows to their default positions.
+  
 In the climatic menu, Fig. 3, the previous guide covered the use of the Dates, Define Climatic and the Check Data menus.  We review an example of the inventory briefly, because it will help guide the climatic analyses later.    
 * Select **Climatic > Check Data > Inventory**, Fig. 3.
 
