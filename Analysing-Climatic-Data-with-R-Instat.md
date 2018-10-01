@@ -69,10 +69,17 @@ The calculator expands to show an additional keyboard, Fig. 10.
 
 This should show FALSE for the first few rows of data, Fig. 10.  This is because they are dry days, i.e. Rain is 0, and hence is less than 0.85mm.  
 If it said: “Command produced an error or no output to display.”, then you need to correct the expression.    
-* Save the result into a **column called Rainday**, Fig, 10 and press Ok.
+* Save the result into a **column called Rainday**, Fig, 10 and press **Ok**.
 
 The result is shown in Fig. 11 for a few of the days.  
-* **Scroll down** in the data to confirm, Fig. 11, that when there is rain of more than 0.85mm the new column is TRUE.  Otherwise it is FALSE.  This is an example of a logical variable in R.  It is used in just the same way as the column called count, because TRUE is interpreted as 1, and FALSE = 0.    
+* **Scroll down** in the data to confirm, Fig. 11, that when there is rain of more than 0.85mm the new column is TRUE.  Otherwise it is FALSE.  This is an example of a logical variable in R.  It is used in just the same way as the column called count, because TRUE is interpreted as 1, and FALSE = 0.
+    
 So, as we show below, either of these variables can be used to give the total number of rain days. can total the number of TRUE values each year, to give the number of rain days.
+
+# 4)	Summarising the data
+Now move back to the Climatic > Prepare menu in R-Instat
+** Select Climatic > Prepare > Climatic Summaries, Fig. 10.
+Fig. 12 Climatic > Prepare menu	Fig. 13 Climatic Summaries
+
 
 
