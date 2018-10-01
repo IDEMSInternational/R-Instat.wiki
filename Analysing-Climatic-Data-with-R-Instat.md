@@ -47,3 +47,32 @@ This dialogue should be set to the first button at the top, namely Count.
 |------------------------------------------|-----------------------------|
 |                                          |![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/Climatic%20Guide%202/fig7.png)|
 
+In climatic analyses it is often useful to transform the data first, i.e. to add further columns to the data frame.  Often, as here, you use the Climatic menu.  After all it is designed to make climatic analyses as easy as possible.    
+Sometimes the transformation (or analysis) is not possible from the climatic menu.  The task may still be possible using the more general facilities for the analysis.  We illustrate here by producing the same column of rain days, using the general dialogues.
+* Use **Prepare > Column: Calculate > Calculations**, Fig 8.
+
+|Fig. 8 Prepare > Column: Calculate > Calculations|Fig. 9 Choosing the logical keyboard|  
+|-------------------------------------------------|------------------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/Climatic%20Guide%202/fig8.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/Climatic%20Guide%202/fig9.png)|
+
+* In the calculator click on the **pull-down, labelled Basic** and choose the Logical keyboard, Fig. 9.
+
+The calculator expands to show an additional keyboard, Fig. 10.
+
+|Fig. 10 Completing the Calculate dialogue|Fig. 11 The new variable|  
+|-----------------------------------------|------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/Climatic%20Guide%202/fig10.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/Climatic%20Guide%202/fig11.png)|
+
+* In Fig. 10 choose the variable called **Rain**.  Double-click, or **press on the Add button** to put it into the expression.  
+* **Press on >** symbol and then on 0.85, Fig. 10. The expression is therefore **Rain > 0.85**.    
+* Press the Try button, Fig. 10, to check you have a valid expression.  
+
+This should show FALSE for the first few rows of data, Fig. 10.  This is because they are dry days, i.e. Rain is 0, and hence is less than 0.85mm.  
+If it said: “Command produced an error or no output to display.”, then you need to correct the expression.    
+* Save the result into a **column called Rainday**, Fig, 10 and press Ok.
+
+The result is shown in Fig. 11 for a few of the days.  
+* **Scroll down** in the data to confirm, Fig. 11, that when there is rain of more than 0.85mm the new column is TRUE.  Otherwise it is FALSE.  This is an example of a logical variable in R.  It is used in just the same way as the column called count, because TRUE is interpreted as 1, and FALSE = 0.    
+So, as we show below, either of these variables can be used to give the total number of rain days. can total the number of TRUE values each year, to give the number of rain days.
+
+
