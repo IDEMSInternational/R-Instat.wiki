@@ -27,3 +27,23 @@ In the climatic menu, Fig. 3, the previous guide covered the use of the Dates, D
 |----------------------------------------|----------------------------|  
 |![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/Climatic%20Guide%202/fig3.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/Climatic%20Guide%202/fig4.png)|
 
+* Complete the dialogue as shown in Fig. 4.  
+* Press Ok to give the results shown in Fig. 5.  
+
+|Fig. 5 Seasonal patterns of the rainfall data|  
+|---------------------------------------------|
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/Climatic%20Guide%202/fig5.png)|
+
+Our concern is the missing data, particularly in Kankan There are missing data in 4 or 5 years, that are in the dry period of the year and hence would not affect the annual totals particularly.  
+	
+A second preliminary step is to facilitate calculating the number of rain days in the year.  We show two ways this can be done.
+* Use **Climatic > Prepare > Transform**
+
+This dialogue should be set to the first button at the top, namely Count.  
+* Add the **rainfall column**, so the dialogue is as shown in Fig. 6.  
+* **Press Ok**.  This produces a new column which is 1 whenever there is a rain day, and zero otherwise, Fig. 7.  
+
+|Fig. 6 Dialogue for the Count of rain days|Fig. 7 The resulting variable|  
+|------------------------------------------|-----------------------------|
+|                                          |![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/Climatic%20Guide%202/fig7.png)|
+
