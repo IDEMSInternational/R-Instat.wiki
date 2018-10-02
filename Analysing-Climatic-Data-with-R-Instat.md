@@ -79,7 +79,20 @@ So, as we show below, either of these variables can be used to give the total nu
 # 4)	Summarising the data
 Now move back to the Climatic > Prepare menu in R-Instat
 ** Select Climatic > Prepare > Climatic Summaries, Fig. 10.
-Fig. 12 Climatic > Prepare menu	Fig. 13 Climatic Summaries
+
+|Fig. 12 Climatic > Prepare menu|Fig. 13 Climatic Summaries|  
+|-------------------------------|--------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/Climatic%20Guide%202/fig12.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/Climatic%20Guide%202/fig13.png)|
+
+* Select the **Rain** column as the element, Fig. 13.  
+* Click on the checkbox to **Omit Missing Values**.  (Otherwise the summary is set to Missing whenever there is any missing day in the year.)  
+* Press the **Summaries** button to produce the sub-dialogue in Fig. 14.  
+* **Untick N Non Missing and N Total**, and tick **N Missing**, Fig. 14  
+
+|Fig. 14 Summaries sub-dialogue|Fig. 15 Day of Year sub-dialogue|  
+|------------------------------|--------------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/Climatic%20Guide%202/fig14.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/Climatic%20Guide%202/fig15.png)|
+
 
 
 
