@@ -77,8 +77,8 @@ The result is shown in Fig. 11 for a few of the days.
 So, as we show below, either of these variables can be used to give the total number of rain days. can total the number of TRUE values each year, to give the number of rain days.
 
 # 4)	Summarising the data
-Now move back to the Climatic > Prepare menu in R-Instat
-** Select Climatic > Prepare > Climatic Summaries, Fig. 12.
+Now move back to the **Climatic > Prepare** menu in R-Instat 
+* Select **Climatic > Prepare > Climatic Summaries**, Fig. 12.
 
 |Fig. 12 Climatic > Prepare menu|Fig. 13 Climatic Summaries|  
 |-------------------------------|--------------------------|  
@@ -110,6 +110,23 @@ This has produced a new data frame, with 116 rows, because there are 116 years o
 |--------------------------------|---------------------------|  
 |![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/Climatic%20Guide%202/fig16.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/Climatic%20Guide%202/fig17.png)|
 
+The results are in Fig. 17.  For example, in 2016, Kankan had 1333mm total between March and October from 92 rainy days.  
+The early years at Koundara also have many missing values.  There is an option in the Climatic Summaries dialogue to cope with this.  But we illustrate here with another method.
+* Use the **Prepare > Column: Calculate > Calculations** dialogue again.  You can **recall the last 10 items** from the toolbar.
+ 
+Complete the calculation as shown in Fig. 17. Then any year with more than 29 missing days will have the result set to missing.  
+This is not so easy, so numbers are included in Fig. 18 to provide the order, as follows:
+* **Step 1**: Check you are on the correct data frame.  It is Guinee2 by Station_year.
+* **Step 2**: Press on the **ifelse** function.
+* **Step 3**: Select the column called **count_missing_rain**.
+* **Step 4**: Press on the **“>” sign**, and add **29** to the formula.
+* Type **<comma> then NA and then another <comma>**.
+* **Step 5**: Select the column called sum_Rain.
+* **Step 6**: Check the formula is now **ifelse(count_missing_Rain > 29 , NA , sum_Rain)**.
+* **Step 7**: Rename the resulting column as **raintot**.
 
+|Fig. 18 Setting summary data to missing|Fig.19 Resulting data|  
+|---------------------------------------|---------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/Climatic%20Guide%202/fig18.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/Climatic%20Guide%202/fig19.png)|
 
 
