@@ -78,7 +78,7 @@ So, as we show below, either of these variables can be used to give the total nu
 
 # 4)	Summarising the data
 Now move back to the Climatic > Prepare menu in R-Instat
-** Select Climatic > Prepare > Climatic Summaries, Fig. 10.
+** Select Climatic > Prepare > Climatic Summaries, Fig. 12.
 
 |Fig. 12 Climatic > Prepare menu|Fig. 13 Climatic Summaries|  
 |-------------------------------|--------------------------|  
@@ -92,6 +92,23 @@ Now move back to the Climatic > Prepare menu in R-Instat
 |Fig. 14 Summaries sub-dialogue|Fig. 15 Day of Year sub-dialogue|  
 |------------------------------|--------------------------------|  
 |![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/Climatic%20Guide%202/fig14.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/Climatic%20Guide%202/fig15.png)|
+
+* Press on **Return** to go back to the main dialogue, Fig. 14.
+
+If we wanted the rainfall totals for the whole year, then we could now click on Ok.  But we choose them for the season, which we define as from March to October.
+* So, **click on Day Range** in Fig. 13.  
+* Change the **From** month to **March** and the **To** month to **October**, Fig. 15.
+* Press **Return** to go back to the main dialogue, Fig. 13; then press **Ok**.
+
+This has produced a new data frame, with 116 rows, because there are 116 years of data in the 2 stations together.
+* Return to the last dialogue – use the **icon on the toolbar**, or use **Climatic > Prepare > Climatic Summaries** again.
+* Change the element to **Raindays**, Fig. 16.
+* Press on the **Summaries** button, Fig. 16 and **untick the checkbox** to produce **N Missing**. 
+* Press **Return** on the sub-dialogue and then **Ok**.
+
+|Fig. 16 Climatic summaries again|Fig. 17 Resulting summaries|  
+|--------------------------------|---------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/Climatic%20Guide%202/fig16.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/Climatic%20Guide%202/fig17.png)|
 
 
 
