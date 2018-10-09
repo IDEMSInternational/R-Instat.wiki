@@ -129,4 +129,162 @@ This is not so easy, so numbers are included in Fig. 18 to provide the order, as
 |---------------------------------------|---------------------|  
 |![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/Climatic%20Guide%202/fig18.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/Climatic%20Guide%202/fig19.png)|
 
+* **Step 8**: Click on the **Try** button to check the command is giving results and not an error.
+* Press **Ok** to produce a new column.
+
+Now the same is done for the number of rain days.  
+* Get the dialogue back – use the **icon on the toolbar**.
+* In the formula, point 6 in Fig. 18 change the variable **sum_Rain** into **sum_Rainday**.  (Usually we suggest avoiding typing into this field, but it is tempting to just type the letters **day** here.)
+* Change the name (Step 7) into **Rainday**.
+* Press **Ok**.
+
+With the rainfall totals and the number of days, the mean rain per rain day can also easily be calculated.
+* Get the **last dialogue back** (or use **Prepare > Column: Calculate > Calculations** again).
+* Set the calculator back to **Basic**, Fig. 19.
+* Press the **Clear** button
+
+|Fig. 20 Calculate mean rain per rain day|Fig. 21 One Variable Summarise menu| 
+|----------------------------------------|-----------------------------------| 
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/Climatic%20Guide%202/fig20.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/Climatic%20Guide%202/fig21.png)|
+
+* Enter the formula **raintot/rainday** in Fig. 20 - no typing, just click.
+* Name the resulting column **meanrain** and press **Ok**.
+
+These summary data are processed in later sections of this guide.  
+* For now, use **Describe > One Variable > Summarise**, Fig. 21, to get an initial idea of the columns produced.
+* Check that you are processing the correct data frame, i.e. the annual summary values.
+* Select the 3 columns as shown in Fig. 22.
+* Press **Ok**.
+
+|Fig. 22 One Variable Summarise|Fig. 23 Results| 
+|------------------------------|---------------| 
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/Climatic%20Guide%202/fig22.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/Climatic%20Guide%202/fig23.png)|
+
+The results are shown in Fig. 23.  For example 120 was the maximum number of rain days in the year.  
+These results are not actually very useful, because they treat the 2 stations together.  
+* Return to the same **Summarise** dialogue. 
+* Press on **Data Options**, see Fig. 24.
+
+|Fig. 24 Data Options for a filter|Fig. 25 Filter for one station|  
+|---------------------------------|------------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/Climatic%20Guide%202/fig24.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/Climatic%20Guide%202/fig25.png)|
+
+* Select the **Station** column, Fig. 25
+* The condition is correct to select just Kankan, so press on **Add Condition**.
+* Then press **Return** to return to the sub-dialogue in Fig 24 again.
+* Press **Return** again to return to the **Summarise** dialogue.
+* Press **Ok** to get the results for just **Kankan**.
+* Repeat the **Data Options** again, this time filtering for just **Koundara** in Fig. 25.
+* Back on the main dialogue press **Ok** again to get the results for just Koundara, see Fig. 26
+
+|Fig. 26 Results for each station| 
+|--------------------------------| 
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/Climatic%20Guide%202/fig26.png)|
+
+## Review
+In this section you have taken daily data and produced some annual summaries.  These were rainfall totals, but could equally have been other values, such as temperature means or extremes.  
+These summaries were put into a second data frame and were then analysed further.  
+The calculator was used to produce some further columns (variables) also at the annual level.  
+The analyses were for both stations together.  The filtering facilities then permit results to be given for individual stations.  
+# 5)	Start and end of the rains
+If you completed the analyses above, then a filter is in operation, Fig. 1, so just the data for Koundara are visible. In Fig. 1 the first row is in red, and this confirms a filter is being used.
+* **Right-click** with the cursor in the name field, Fig. 1. 
+* Take the last option, to **Remove Current Filter**.
+## Start of the rains	
+* **Choose Climatic > Prepare > Start of the Rains**, Fig. 2.
+
+This is the menu item just below the Climatic Summaries used in the last section.
+
+|Fig. 1 Removing the filter|Fig. 2 Choose Start of the rains|  
+|--------------------------|--------------------------------|
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/Climatic%20Guide%202/fig27.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/Climatic%20Guide%202/fig28.png)|
+
+* In Fig. 3 check that the daily data **Guinea2** file is being used.
+
+Note that the 5 fields from Station to the day of the year have filled automatically.
+* Click on the **Day Range**, Fig. 3 to show the sub-dialogue, Fig. 4.
+* In Fig. 4, change the **From** date to **15 April**.  That is the earliest date considered for planting.
+* Change the **To** date to **31 July**.  We assume that no start by that date would then be too late.
+* Press **Return**.
+
+|Fig. 3 Start of the Rains|Fig. 4 Choose the earliest starting date|  
+|-------------------------|----------------------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/Climatic%20Guide%202/fig29.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/Climatic%20Guide%202/fig30.png)|
+
+* In Fig. 3 click on the **Total Rainfall** checkbox and change the 2 days to 3 days.
+* Press **Ok**.
+
+This adds a further column, called start, into the data frame with the annual data.  
+This may be termed a potential start date each year.  
+Now a second definition that also includes a dry spell.  
+* Return to the **last dialogue**.
+* Click on the checkbox to **add a dry-spell condition**, Fig. 5
+* Change the **spell length to 7** days and the length of the **period to 21** days.
+* Name the resulting column as **startdry**, Fig. 5.
+* Press **Ok**.
+
+|Fig. 5 Adding a dry spell condition|Fig. 6 Difference between start dates|  
+|-----------------------------------|-------------------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/Climatic%20Guide%202/fig31.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/Climatic%20Guide%202/fig32.png)|
+
+Now calculate the difference between these two columns
+* Use the **toolbar icon**, or **Prepare > Column: Calculate > Calculations**, to get the R-Instat calculator
+* In Fig. 6 the expression is **startdry – start**.
+* Call the resulting column **startdiff**.
+* Press **Ok**.
+This adds a further column to the data.  We interpret the result that when the column startdiff is zero i.e. the dry spell condition had no effect, then the first start date was ok.  Otherwise, there was a dry spell of more than 7 days in the first 3 weeks (21 days) after planting, and hence replanting was needed.
+
+## End of the rains
+* Choose **Climatic > Prepare > End of the Rains**, Fig. 7.
+* In Fig. 8 confirm that the **data frame is Guinea2**, i.e. with the daily data.  Hence that the controls on the right-hand side have been filled automatically.
+* Press the **Day Range** button to give the sub-dialogue.  
+* Change the **earliest date to 1 September**.  Press **Return**.
+* Click on the **End of the Season** checkbox.  Change the **Capacity** to 100mm.
+* Press **Ok**.
+
+|Fig. 7 Choose end of the rains|Fig. 8 End of the season|  
+|------------------------------|------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/Climatic%20Guide%202/fig33.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/Climatic%20Guide%202/fig34.png)|
+
+This has used a simple water-balance model to give the date of the end of the season.  
+Now we subtract the start date from the end date, to give the length of the season.
+* Use the **toolbar icon** to recall the **Calculator**, (or use **Prepare > Column: Calculate > Calculations**).
+* In Fig. 9 the expression is **end_season - startdry**.
+* Call the resulting column **length**.
+* Press **Ok**.
+
+|Fig. 9 Calculate the season length|Fig. 10 Spell length menu|  
+|----------------------------------|-------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/Climatic%20Guide%202/fig35.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/Climatic%20Guide%202/fig36.png)|
+
+## Spell Lengths
+Now calculate the length of the longest dry-spell in the season.  This could be for a fixed set of months, e.g. July to September.  Here we calculate the longest spell between the start and the end dates, and they are different each year.
+* Choose **Climatic > Prepare > Spells**, Fig. 10.
+
+|Fig 11 Spell Lengths|Fig. 12 Choose day range| 
+|--------------------|------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/Climatic%20Guide%202/fig37.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/Climatic%20Guide%202/fig38.png)|
+
+* In the dialogue, check that the daily data – **Guinea2** is being used.
+* Add the **Rain** column as the element, Fig. 11.
+* Press the **Day Range** button, Fig. 11.
+* In the sub-dialogue, on **From** click on **Variable Day**, Fig. 12.
+* Check that this data frame has the summary data, i.e. Guinea2_by_Station_year, Fig. 12.
+* Choose **startdry** as the starting column.
+* In the **To** section, use **Variable Day** also and select the column called **end_season**.
+* Press **Return**.
+* Press **Ok**.
+
+|Fig. 13 The summary data|  
+|------------------------|  
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/Climatic%20Guide%202/fig39.png)|
+
+
+
+
+
+
+
+
+
 
