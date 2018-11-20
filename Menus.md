@@ -11,7 +11,7 @@ For  now you can only copy data or select all, the others are not working yet.
 # Prepare
 The prepare menu comes in handy when dealing with data preparation, under the menu we have a number of sub dialogues making the data ready for analysis.  
 The data frame sub dialog allows users to view data, renaming, sorting and filtering the already imported data.  
-Users are also be to convert variables into different forms. Reshaping,merging and appending data-sets is enhanced under this dialog  
+Users are also able to convert variables into different forms. Reshaping,merging and appending data-sets is enhanced under this dialog  
 
 # Describe
 You can use the describe menu to summarise data,frequencies of different variables and produce graphs.  
