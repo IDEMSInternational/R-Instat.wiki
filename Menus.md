@@ -22,7 +22,7 @@ Facilities for the powerful themes component of ggplot2 have also been implement
 # Model
 R is so powerful in fitting (statistical) models.  Our challenge has been to make a subset of R-s modelling capabilities as easy as possible to use.
 
-#Special menus
+# Special menus
 You can choose (through the View menu) whether to make the special menus visible, or not.  
 There are currently four special menus in different stages of completeness.    
 * **Climatic** - for the analysis of historical climatic data
