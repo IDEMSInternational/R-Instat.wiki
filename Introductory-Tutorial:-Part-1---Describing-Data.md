@@ -43,7 +43,7 @@ before, or an updated version or R has been installed, you may see the message b
 
 > ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/personal%20library.png) 
 
-&#8594; Click **Yes** for the software to proceed
+* Click **Yes** for the software to proceed
 to install the required R packages onto your computer into a folder in
 your documents.
 
@@ -51,7 +51,7 @@ After clicking **Yes**, another message box may appear saying:
 
 "*Would you like to create a personal library*". 
 
-&#8594; Click **Yes** again to allow R to install packages to the specified folder.
+* Click **Yes** again to allow R to install packages to the specified folder.
 
 > ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/personal%20library%20again.png  )
 
