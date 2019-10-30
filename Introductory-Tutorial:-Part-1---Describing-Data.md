@@ -140,7 +140,7 @@ In the dialog in Fig. 5 the radio button changed from ***Facets*** to
 ***Combine Graph***, see Fig. 6. That is because the selected variables are of
 different data types. Some columns are categorical while others are numeric.
 
-&#8594; Press ***OK*** to give the results also shown in Fig. 6.
+* Press ***OK*** to give the results also shown in Fig. 6.
 
 | Fig. 6. One Variable graphs| |
 | ------------- |-----------|
