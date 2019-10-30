@@ -95,9 +95,9 @@ this:
 * Click on the ***From Package*** dropdown and choose ***ggplot2***.   
 * Choose the first example,
 ***diamonds*** as shown in Fig. 8. You should see that a second
-***Help*** button is now enabled, just below the list of datasets.  
-&#8594; Click on that button to get further information about the dataset.
-This help is shown in a window in a browser. (It is the dataset used by 
+***Help*** button is now enabled, just below the list of data sets.  
+* Click on that button to get further information about the data set.
+This help is shown in a window in a browser. (It is the data set used by 
 Hadley Wickham, the author of ggplot2, for many of the
 examples in his own documentation.)
 
@@ -105,7 +105,7 @@ examples in his own documentation.)
 | ------------- |-----------|
 | <img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/menu%20File%20open%20from%20library.png" width="300" height = "300"> | <img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/dialogue%20Open%20from%20library.png" width="400" height = "400">|
 
-&#8594; Now return to the dialog, *select the **diamonds** dataset again* and
+* Now return to the dialog, *select the **diamonds** dataset again* and
 press ***OK***.  
 
 | Fig. 3 The diamonds data |
@@ -114,8 +114,8 @@ press ***OK***.
 
 * Scroll to the bottom of the data to see it appears to have
 just 1000 rows. It is just a window onto part of the data frame which is stored in full in R.  
-&#8594; Use **right click** on the bottom tab, Fig. 4.  
-&#8594; Choose the last option, **View Data**.  This is one way to see all the rows, also shown in Fig. 4.
+* Use **right click** on the bottom tab, Fig. 4.  
+* Choose the last option, **View Data**.  This is one way to see all the rows, also shown in Fig. 4.
 
 | Fig. 4. Viewing a data set| |
 | ------------- |-----------|
@@ -128,8 +128,8 @@ These data are already well prepared for analysis, so we go straight to R-Instat
    
 ### 3. Some Graphs
 
-&#8594; Go to ***Describe > One Variable > Graph**, Fig. 5.  
-&#8594; * ***Right-click*** in the variables selector and choose the option to **Add All**. (Or you can
+* Go to ***Describe > One Variable > Graph**, Fig. 5.  
+* ***Right-click*** in the variables selector and choose the option to **Add All**. (Or you can
 just select all the columns and then click on ***Add***, Fig. 5.
 
 | Fig. 5. One Variable graphs dialogue| |
