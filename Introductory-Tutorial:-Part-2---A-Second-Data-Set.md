@@ -22,7 +22,7 @@ This is daily climatic data from Dodoma in Tanzania, from 1935 to 2013.  (Footno
 
  | Fig. 17 Opening the Dodoma sheet  |
 | ------------- |
-| ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/dodoma.png)| 
+| ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/dodoma.png)| 
 
 An initial objective is to provide time series graphs for the **annual mean temperatures**, both maximum and minimum .  The data are daily, and have first to be averaged to an annual level.  Hence dialogues in the **Prepare menu** will be used, to put the data in the "right shape" for the analysis.  
 
