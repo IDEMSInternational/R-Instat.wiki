@@ -91,9 +91,9 @@ this:
 
 ### 2. A first task - Importing data from the library
 
-&#8594; Go to ***File > Open From Library***.   
-&#8594; Click on the ***From Package*** dropdown and choose ***ggplot2***.   
-&#8594; Choose the first example,
+* Go to ***File > Open From Library***.   
+* Click on the ***From Package*** dropdown and choose ***ggplot2***.   
+* Choose the first example,
 ***diamonds*** as shown in Fig. 8. You should see that a second
 ***Help*** button is now enabled, just below the list of datasets.  
 &#8594; Click on that button to get further information about the dataset.
