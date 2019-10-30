@@ -150,7 +150,7 @@ You may already be familiar with boxplots?  We explain a little about them later
 
 Often, the results from using a dialogue can be improved, so you wish to use it again. You could use the same menu options as in Fig. 5, but there is a quicker way.
 
-&#8594; Click on the little dialogue picture on the toolbar, see Fig. 7, which takes you  back to the previous dialogue.  (Or the next icon lets you return to any of the recently used dialogues.)
+* Click on the little dialogue picture on the toolbar, see Fig. 7, which takes you  back to the previous dialogue.  (Or the next icon lets you return to any of the recently used dialogues.)
 
 | Fig. 7. Use the toolbar to return to a dialogue|Or to any of the recent dialogues |
 | ------------- |-----------|
@@ -158,19 +158,19 @@ Often, the results from using a dialogue can be improved, so you wish to use it 
   
 You see the dialogue has "remembered" the settings just as you left it, when you pressed OK.  This is often what you want.
 
-&#8594; But this time press the **Reset** button at the bottom of the dialogue, to clear all the settings.  
-&#8594; Then omit the first 4 variables and select the last 6, (from to put into the receiver.  
+* But this time press the **Reset** button at the bottom of the dialogue, to clear all the settings.  
+* Then omit the first 4 variables and select the last 6, (from to put into the receiver.  
 
 As these are all numeric columns the radio buttons on the right have permitted you to do a facetted graph, so you can see what this is!
 
-&#8594; Also click on the checkbox to **Save Graph**.  
-&#8594; Name it **one-var diamonds**  (Notice you are including a "dash" and a space.)  
-&#8594; Now click **OK**
+* Also click on the checkbox to **Save Graph**.  
+* Name it **one-var diamonds**  (Notice you are including a "dash" and a space.)  
+* Now click **OK**
 
 The dialogue didn't work.  Instead it gives a message that "The name cannot contain a space" (or a dash).  It is the name of an object in R and these are not allowed.
 
-&#8594; Click on **OK** to clear the message box.   
-&#8594; Change the name to **OneVarDiamonds** or perhaps **one_var_diamonds**, Fig. 8, and click **OK** again.
+* Click on **OK** to clear the message box.   
+* Change the name to **OneVarDiamonds** or perhaps **one_var_diamonds**, Fig. 8, and click **OK** again.
 
 | Fig. 8. The One Variable Graph dialogue again|With a faceted graph |
 | ------------- |-----------|
@@ -178,27 +178,27 @@ The dialogue didn't work.  Instead it gives a message that "The name cannot cont
 
 This shows a **faceted** graph, Fig. 8.  This is a multiple graph where the y-axis, by default is the same for all the graphs.  This is often what is wanted for a multiple graph, because you don't then need the axis to be labelled for each variable.  However it isn't what we need here.  The different variables have very different scales and we need to reflect this in the graph.
 
-&#8594; Return to the same dialogue again.   
-&#8594; Click on the **Graph Option**s button.
+* Return to the same dialogue again.   
+* Click on the **Graph Option**s button.
 
 You now see a sub-dialogue with just 2 tabs, Fig. 9. One tab allows you to change the type of graph that is shown.
 
-&#8594; Press on the tab labelled **Display** and then click on the **Free Scale Axis**.  
-&#8594; Press on the **Return** button and then on **OK** again, to give the graph also shown in Fig. 9.
+* Press on the tab labelled **Display** and then click on the **Free Scale Axis**.  
+* Press on the **Return** button and then on **OK** again, to give the graph also shown in Fig. 9.
 
 | Fig. 9. The One variable graph sub-dialogue| The next graph |
 | ------------- |-----------|
 |<img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20one%20variable%20graph%20sub-dialogue.png" width="250" height = "250">  | <img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20one%20variabel%20graph%20diamonds%203.png" width="550" height = "350"> |
 
-&#8594; Choose the **Describe > View Graph** dialogue to examine this last graph further, Fig. 10.
+* Choose the **Describe > View Graph** dialogue to examine this last graph further, Fig. 10.
 
 | Fig. 10. The Describe menu again|With the View Graph dialogue |
 | ------------- |-----------|
 |<img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20menu%20view%20graph.png" width="250" height = "250"> | <img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20view%20graph%20dialogue.png" width="550" height = "350">|
 
 
-&#8594;  Press **OK** to show the graphs in a separate (interactive) window, Fig. 11.    
-&#8594; Hover over a particular graph to add numerical summaries automatically, Fig. 11.
+* Press **OK** to show the graphs in a separate (interactive) window, Fig. 11.    
+* Hover over a particular graph to add numerical summaries automatically, Fig. 11.
 
 | Fig. 11. The View Graph results|Including a numerical summary |
 | ------------- |-----------|
@@ -208,9 +208,9 @@ You now see a sub-dialogue with just 2 tabs, Fig. 9. One tab allows you to chang
 
 Often analyses involve numerical as well as graphical summaries.  
 
-&#8594; Go to ***Describe > One Variable > Summarise***.  
-&#8594; Select all the variables again (as you did with for the first use of the Graph dialogue), Fig. 12.  
-&#8594; Press **OK** to give the results also shown in Fig. 12.
+* Go to ***Describe > One Variable > Summarise***.  
+* Select all the variables again (as you did with for the first use of the Graph dialogue), Fig. 12.  
+* Press **OK** to give the results also shown in Fig. 12.
 
 | Fig. 12. The One Variable Summarise dialogue|With some results |
 | ------------- |-----------|
@@ -218,43 +218,43 @@ Often analyses involve numerical as well as graphical summaries.
 
 This is almost right, but the variable marked in a red box in Fig. 12 is not quite clear.  It has more than 7 levels (categories), so the remaining ones have been put together.
 
-&#8594; Return to the last dialogue.  
-&#8594; In the dialogue, Fig. 12, change the **Maximum Factor Levels Shown** from 7 to 10.  Press **OK**.  
+* Return to the last dialogue.  
+* In the dialogue, Fig. 12, change the **Maximum Factor Levels Shown** from 7 to 10.  Press **OK**.  
 
 The levels are now all given for that factor column.
 
-&#8594; Examine the correspondence between the values given for the x-variable in Fig. 12, with those for the boxplot for x in Fig. 11.  They are given together in Fig. 13 to help.
+* Examine the correspondence between the values given for the x-variable in Fig. 12, with those for the boxplot for x in Fig. 11.  They are given together in Fig. 13 to help.
 
 In Fig. 13 the correspondence of the median in the 2 summaries is marked.  Are any other values the same?  Is the correspondence useful to understand (or to teach) what a boxplot provides.
 
 ### 5.  A small challenge 
 
-&#8594; Return to the Describe > One Variable > Graph dialogue.    
-&#8594; With the same 6 variables, from **Depth to z**, change from a boxplot to a Violin Plot (Don't worry that you may not know what a violin plot is).
+* Return to the Describe > One Variable > Graph dialogue.    
+* With the same 6 variables, from **Depth to z**, change from a boxplot to a Violin Plot (Don't worry that you may not know what a violin plot is).
 
-&#8594; Look at the curious shape (Fig. 13) for some of the variables, particularly for the one called **table**.  (This is showing something about the data that is not evident from a boxplot.)
+* Look at the curious shape (Fig. 13) for some of the variables, particularly for the one called **table**.  (This is showing something about the data that is not evident from a boxplot.)
 
 | Fig. 13 Curious results from a violin plot |
 | ------------- |
 | <img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20Violin%20plot%20Diamonds.png" width="550" height = "350">|
 
-&#8594; Examine this further by repeating the violin plot for just the variable called **table**.    
-&#8594; Now use the dialogue **Describe > One Variable > Frequencies** for the variable **table**.  What do you notice?      
+* Examine this further by repeating the violin plot for just the variable called **table**.    
+* Now use the dialogue **Describe > One Variable > Frequencies** for the variable **table**.  What do you notice?      
 
 ### 6. A more ambitious analysis
 
-&#8594; Go to the ***Describe > Multivariate > Correlations*** dialog.  (Note that only the numeric columns are
+* Go to the ***Describe > Multivariate > Correlations*** dialog.  (Note that only the numeric columns are
 visible for this dialog.)  
-&#8594; Select the **Multiple Columns** button at the top of the dialogue, Fig. 14.   
-&#8594;  Select the first 2 variables (Carat and Depth) and the last two (y and z), Fig. 14.  
-&#8594; Click on the **Options button** to go to the sub-dialogue, Fig. 14. 
+* Select the **Multiple Columns** button at the top of the dialogue, Fig. 14.   
+*  Select the first 2 variables (Carat and Depth) and the last two (y and z), Fig. 14.  
+* Click on the **Options button** to go to the sub-dialogue, Fig. 14. 
 
 | Fig. 14. The Correlations dialogue|And sub-dialogue |
 | ------------- |-----------|
 |<img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20correlations%20dialogue%20diamonds.png" width="300" height = "300"> | <img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20correlations%20sub%20dialogue%20diamonds.png" width="250" height = "250">|       
 
-&#8594; Select the ***Pairwise Plot***. Then press ***Return***   
-&#8594; Press ***OK*** to give the results shown in Fig. 15.
+* Select the ***Pairwise Plot***. Then press ***Return***   
+* Press ***OK*** to give the results shown in Fig. 15.
 
  | Fig. 15 Correlations |
 | ------------- |
