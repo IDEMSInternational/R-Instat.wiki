@@ -4,23 +4,25 @@ This tutorial guide follows on from Part 1 of the introductory tutorial. We reco
 ### 1. The Dodoma data set
 This is daily climatic data from Dodoma in Tanzania, from 1935 to 2013.  (Footnote:  We are very grateful to the Tanzania Met Authority who have given permission for these data to be used for training purposes.)
 
-&#8594; If the diamonds data are still in R-Instat then use **File > Close Data File**, Fig. 16.
+* If the diamonds data are still in R-Instat then use **File > Close Data File**, Fig. 16.
 
-&#8594; You will be asked if you are sure.  Respond **Yes**.
+* You will be asked if you are sure.  Respond **Yes**.
 
 | Fig. 16. Closing the previous data file| To start again |
 | ------------- |-----------|
 |<img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/File%20Menu%20Close%20Data%20File.png" width="300" height="300"> | <img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Data%20window%20No%20Data.png" width="300" height="300">|       
 
-&#8594; Use **File > Open from Library**. Take the option to **Load from Instat Collection** and then press **Browse**.
+* Use **File > Open from Library**. Take the option to **Load from Instat Collection** and then press **Browse**.
 
-&#8594; Choose **Climatic** and select the Excel file **Climatic_guide_datasets**.
+* Choose **Climatic** and open **Tanzania**.
 
-&#8594; This Excel file has multiple sheets.  Choose the one called **Dodoma**, see Fig. 17 
+* Open **dodoma.RDS**.
+
+* Click **Ok** to open in R-Instat, see Fig. 17. 
 
  | Fig. 17 Opening the Dodoma sheet  |
 | ------------- |
-| <img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Import%20Excel%20Dodoma%20file.png" width="400" height="400">| 
+| <img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/dodoma.png" width="600" height="400">| 
 
 An initial objective is to provide time series graphs for the **annual mean temperatures**, both maximum and minimum .  The data are daily, and have first to be averaged to an annual level.  Hence dialogues in the **Prepare menu** will be used, to put the data in the "right shape" for the analysis.  
 
