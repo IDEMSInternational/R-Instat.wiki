@@ -49,11 +49,12 @@ Otherwise, you may have to download .NET Framework from - [Here](https://dotnet.
 | ------------- |
 |  |
 
-9. When installation is successful, the dialog box on Fig 7 will appear, leave the Launch R-Instat box checked if you would like to launch R-Instat immediately, else uncheck it and click on **Finish**.
+9. When installation is successful, the dialog box on Fig 7 will appear, leave the Launch R-Instat box checked if you would like to launch R-Instat immediately, else uncheck it and click on **Finish**.  
 
-| Fig. 7: Finish Installation |
-| ------------ |
-|  |
+| Fig. 7: Finish Installation |  
+| ----------- |  
+| |  
+
 
 10. To run R-Instat for the first time, you can access the shortcut from the start menu, or from the desktop. **Right click** on the R-Instat Icon and click open to launch R-Instat. The interface on Fig 8 appears. R-Instat is ready for use. 
 
