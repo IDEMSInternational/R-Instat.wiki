@@ -38,9 +38,10 @@ Otherwise, you may have to download .NET Framework from - [Here](https://dotnet.
 | -------------- |
 |  |
 
-7. Finally, click **Install** when you reach the Ready to Install dialog, Fig 5.   
-| Fig.5: Install |  
-| -------------- |  
+7. Finally, click **Install** when you reach the Ready to Install dialog, Fig 5.  
+   
+| Fig.5: Install |    
+| -------------- |    
 |  |  
 
 8. Another dialog box with a progress bar will appear, Fig 6, showing the progress of R-Instat Installation. Please be patient as this might take a few minutes, depending on the speed of your computer. This will install everything needed for R-Instat to run properly on your machine. 
