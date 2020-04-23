@@ -17,7 +17,7 @@ Otherwise, you may have to download .NET Framework from - [Here](https://dotnet.
 
 | Fig. 1 Run It |
 | ------------------- |
-|  |
+| ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Installation-Guide/fig%201.png) |
 
 3. A pop up will appear, asking whether you want to install the software, click on **Yes**.
 4. On the Select Destination Folder, Fig 2, click **Next **to accept the default installation path for R-Instat. We recommend you leave it as it is. 
@@ -25,43 +25,43 @@ Otherwise, you may have to download .NET Framework from - [Here](https://dotnet.
 
 | Fig. 2: R Location |
 | ------------------ |
-|  |
+| ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Installation-Guide/fig2.png) |
 
 5. The Select Start Menu Folder dialog will appear, click **Next **on Fig 3, we again recommend you to leave it is.
 
 | Fig. 3: Start Menu |
 | --------------- |
-|  |
+| ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Installation-Guide/fig3.png) |
 6. On the Select Additional Tasks dialog, Fig 4, ensure you have the **Create Desktop Shortcut** checked and Click on **Next**. This helps you create an R-Instat shortcut on the desktop. 
 
 | Fig. 4: Create Desktop Shortcut |
 | -------------- |
-|  |
+| ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Installation-Guide/fig4.png) |
 
 7. Finally, click **Install** when you reach the Ready to Install dialog, Fig 5.  
    
 | Fig.5: Install |    
 | -------------- |    
-|  |  
+| ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Installation-Guide/fig5.png) |  
 
 8. Another dialog box with a progress bar will appear, Fig 6, showing the progress of R-Instat Installation. Please be patient as this might take a few minutes, depending on the speed of your computer. This will install everything needed for R-Instat to run properly on your machine. 
 
 | Fig. 6: Progress of Installation |
 | ------------- |
-|  |
+| ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Installation-Guide/fig6.png) |
 
 9. When installation is successful, the dialog box on Fig 7 will appear, leave the Launch R-Instat box checked if you would like to launch R-Instat immediately, else uncheck it and click on **Finish**.  
 
 | Fig. 7: Finish Installation |  
 | ----------- |  
-| |  
+| ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Installation-Guide/fig7.png) |  
 
 
 10. To run R-Instat for the first time, you can access the shortcut from the start menu, or from the desktop. **Right click** on the R-Instat Icon and click open to launch R-Instat. The interface on Fig 8 appears. R-Instat is ready for use. 
 
 | Fig. 8: Run R-Instat |
 | ------------- |
-|  |
+| ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Installation-Guide/fig8.png) |
 
 # Installing .NET Framework 
 1.	Navigate to where you downloaded .NET Installer
@@ -70,7 +70,7 @@ Otherwise, you may have to download .NET Framework from - [Here](https://dotnet.
 
 | Fig. 9: Installing .NET Framework |
 | ------------- |
-|  |
+| ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Installation-Guide/fig9.png) |
 
 4.	At the end of the installation, click on **Finish**.
 5.	Restart your machine and install R-Instat.
