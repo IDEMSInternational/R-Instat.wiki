@@ -12,169 +12,63 @@ Otherwise, you may have to download .NET Framework from - [Here](https://dotnet.
 
 ## Step by step installation
 
-1.  Browse to where you have saved the R-Instat installer
+1. Browse to where you have saved the R-Instat installer.
+2. **Right click** and then click **Open**. A dialog like one below will appear, click on **Run**, Fig 1, to run it. 
 
-2.  **Right click** and then click **Open** to run it
-
-3.  If the software determines that you are lacking any of the prerequisites mentioned above, it will prompt you to install them. Otherwise it will go straight to installing R-Instat (go to [step 14](#step14)). If prerequisites are missing, the following dialog box will appear. Click **Next** to continue.
-
-| Fig. 1 Welcome Prerequisites |
+| Fig. 1 Run It |
 | ------------------- |
-| ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Installation-Guide/welcomeprerequisites.PNG) |
+|  |
 
-4.  The following dialog, Fig. 2, shows the prerequisites that need to be
-    installed. (In Fig. 2 we no longer install Rtools automatically) In the case displayed below, none of the prerequisites
-    were detected so they have been checked to be installed. We do not
-    recommended changing the default check boxes. Click **Next** to
-    start installing the checked prerequisites.
+3. A pop up will appear, asking whether you want to install the software, click on **Yes**.
+4. On the Select Destination Folder, Fig 2, click **Next **to accept the default installation path for R-Instat. We recommend you leave it as it is. 
 
-| Fig. 2: Prerequisites Install |
+
+| Fig. 2: R Location |
 | ------------------ |
-| ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Installation-Guide/prerequisitesinstall.PNG) |
+|  |
 
-### Installing Microsoft .NET Framework. 
+5. The Select Start Menu Folder dialog will appear, click **Next **on Fig 3, we again recommend you to leave it is.
 
-5.  The installer will extract the Microsoft .NET Framework files to be
-    installed. At the end of the procedure, a dialog will be displayed
-    (see below). Check the **I have read and accept the licence terms**
-    option, and then click **Install.** At the end of the installation,
-    click on **Finish**. The installer will then start installing the
-    next prerequisites if any, in our case: R for Windows 3.4.4.
-
-| Fig. 3: Net framework |
+| Fig. 3: Start Menu |
 | --------------- |
-| ![install](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/netframework.png.png) |
-### Installing R for Windows 3.4.4
+|  |
+6. On the Select Additional Tasks dialog, Fig 4, ensure you have the **Create Desktop Shortcut** checked and Click on **Next**. This helps you create an R-Instat shortcut on the desktop. 
 
-6.  You will be first asked to choose the language you wish to use
-    during the installation. Select your preferred language and then
-    click **OK**
-
-| Fig. 4: Language |
+| Fig. 4: Create Desktop Shortcut |
 | -------------- |
-| ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Installation-Guide/setuplanguage.PNG) |
+|  |
 
-7.  Click **Next** on the following dialog
-
-| Fig.5: Welcome to R |
+7. Finally, click **Install** when you reach the Ready to Install dialog, Fig 5. 
+| Fig.5: Install |
 | -------------- |
-| ![install](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/04bd2d2a7d1249f9c31ce33d881acbb80867607a/wiki/Installation-Guide/welcometoR.png.png) |
+|  |
 
-8.  The following dialog then displays the license, which you accept by
-    clicking **Next**
+8. Another dialog box with a progress bar will appear, Fig 6, showing the progress of R-Instat Installation. Please be patient as this might take a few minutes, depending on the speed of your computer. This will install everything needed for R-Instat to run properly on your machine. 
 
-| Fig. 6: R licence |
+| Fig. 6: Progress of Installation |
 | ------------- |
-| ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Installation-Guide/rlicence.PNG) |
+|  |
 
-9.  Then click **Next** again on the following dialog to accept the
-    default path for R installation
+9. When installation is successful, the dialog box on Fig 7 will appear, leave the Launch R-Instat box checked if you would like to launch R-Instat immediately, else uncheck it and click on **Finish**.
 
-| Fig. 7: R location |
+| Fig. 7: Finish Installation |
 | ------------ |
-| ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Installation-Guide/rlocation.PNG) |
+|  |
 
-10.  The subsequent dialog shows user installation options. Click
-    **Next** without changing any settings as all the displayed
-    components are necessary for R-Instat to run.
-**Warning** : If you do not
-    select all at this stage, R-Instat will not run.
+10. To run R-Instat for the first time, you can access the shortcut from the start menu, or from the desktop. **Right click** on the R-Instat Icon and click open to launch R-Instat. The interface on Fig 8 appears. R-Instat is ready for use. 
 
-| Fig. 8: Installation options |
+| Fig. 8: Run R-Instat |
 | ------------- |
-| ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Installation-Guide/selectcomponents.PNG) |
+|  |
 
-11.  On the Startup Options dialog, either accept defaults or choose to
-    customise. We recommend accepting the defaults in most cases. Then
-    click **Next**.
+# Installing .NET Framework 
+1.	Navigate to where you downloaded .NET Installer
+2.	**Right Click** on it and click on **Open**. Click **Yes** if a pop up appears to allow the installation to proceed.
+3.	The dialog on Fig 9 will appear. Check the **I have read and accept the license terms** option, and then click **Install**.  The installation may take some time depending on the speed of your laptop. 
 
-| Fig. 9: Startup |
+| Fig. 9: Installing .NET Framework |
 | ------------- |
-| ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Installation-Guide/startup.PNG) |
+|  |
 
-12.  Again, we recommend leaving all the default settings on the Select
-    Start Menu Folder dialog and clicking **Next**
-
-| Fig. 10: Start Menu |
-| ---------------- |
-| ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Installation-Guide/startmenu.PNG) |
-
-13.  On the Select Additional Tasks dialog shown below, you can choose
-    which shortcuts to create. **Save version number in registry** must
-    be checked for R-Instat to run. Click **Next**. This will then run
-    an installation of R for Windows 3.4.1, at the end of which you
-    click on **Finish**. 
-
-### Installing R-Instat 
-
-<a name="step14"></a>14.  The first dialog to be displayed will be a welcome dialog. Click
-    **Next** to proceed.
-
-| Fig. 11: Welcome to R-Instat |
-| ---------------------------- |
-| ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Installation-Guide/welcometorinstat.PNG) |
-
-15.  On the Select Installation Folder dialog, we recommend leaving the
-    default path and clicking **Next**.
-
-| Fig.12: Select Installation |
-| --------------------------- |
-| ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Installation-Guide/selectinstallation.PNG) |
-
-
-16.  Finally, click **Install** when you reach the Ready to Install
-    dialog shown below. Click **Yes** if a pop up appears to allow the
-    installation to proceed. Click on **Finish** after completion of the
-    installation.
-
-| Fig. 13: Install R-Instat |
-| ------------------------- |
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Installation-Guide/installrinstat.PNG) |
-
-After a successful installation, you should be able to see a new icon
-on your desktop with the name R-Instat 0.4.16 as well as a folder named
-R-Instat 0.4.16 from the main menu. There is another document which
-shows how to get started running R-Instat for the first time!
-
-## Running R-Instat for the first time
-
-Once you have installed R-Instat, it is time to open it!
-
-When R-Instat runs for the very first time, if you have not used R
-before, or an updated version has been installed, you may see the message box asking: 
-
-**"Would you like to use a personal library instead?".** Click **Yes** for the software to proceed
-to install the required R packages onto your computer into a folder in
-your documents.
-
-If you do not see this message box (and no errors appear) then you can
-assume the R packages installed correctly as it is likely you already
-had the necessary folder structures.
-
-| Fig. 14: Open R-Instat |
-| ---------------------- |
-| ![install](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Installation-Guide/openR-Instat.png.png) |
-
-When a command takes longer to run (in this case installing
-packages), you will see the "Sorry for the wait" dialog box (below),
-just to let you know R-Instat is still running and hasn’t frozen.
-
-| Fig. 15: Sorry Wait |
-| ------------------- |
-| ![install](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Installation-Guide/sorrywait.png.png) |
-
-After clicking **Yes**, another message box may appear saying: 
-
-"*Would you like to create a personal library"*. Click **Yes** again to allow
-R to install packages to the specified folder.
-
-| Fig. 16: Personal Lib |
-| --------------------- |
-| ![install](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Installation-Guide/personallib.png.png) |
-
-The very first time you use R-Instat this may take several minutes, as
-many R packages will be installed. Please be patient! After your first
-use, this will be much faster as packages will already be installed.
-
-Once the waiting dialog has disappeared you are ready to start using
-R-Instat!
+4.	At the end of the installation, click on **Finish**.
+5.	Restart your machine and install R-Instat.
