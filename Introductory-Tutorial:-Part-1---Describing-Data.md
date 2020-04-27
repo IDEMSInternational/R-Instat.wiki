@@ -87,7 +87,7 @@ this:
 
 | Fig. 1: R-Instat main Interface |
 | ------------- |
-| ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/R-Instat%20Main%20Interface.PNG) |
+| ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Installation-Guide/fig8.png) |
 
 ### 2. A first task - Importing data from the library
 
