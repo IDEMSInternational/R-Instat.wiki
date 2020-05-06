@@ -34,19 +34,19 @@ Our aim is for the four elements, for both stations, to be in a single sheet or 
 |-----------------------------|---------------------------|  
 |![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig5.png)|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig6.png)|
 
-** Choose the file called **kankan.xlsx** and click on **Open**, Fig, 5.
-** **Examine the dialogue**, Fig. 6.  Do NOT yet click OK.  The current Excel sheet is not ready to import.  
+* Choose the file called **kankan.xlsx** and click on **Open**, Fig, 5.
+* **Examine the dialogue**, Fig. 6.  Do NOT yet click OK.  The current Excel sheet is not ready to import.  
 One issue is clearer from another look at the data in Excel in Fig. 1.  The first row is a heading, and the variable names are in row 2 of the sheet.  
-** Change the **Rows to Skip** to 1, because we can see in the Data Preview that we want to ignore the first row. Fig. 6.  
-** Then click on the check boxes to select all four sheets which contain four elements. The results now look as in Fig. 7.  
+* Change the **Rows to Skip** to 1, because we can see in the Data Preview that we want to ignore the first row. Fig. 6.  
+* Then click on the check boxes to select all four sheets which contain four elements. The results now look as in Fig. 7.  
 
 |Fig. 7 The data ready to import|Fig. 8 Data in R-Instat| 
 |-------------------------------|------------------------|
 |![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig7.png)|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig8.png)|  
 
-** **Click OK** to import the data into R-Instat, Fig. 8.  
-The bottom of Fig. 8 indicates there are 22,521 days, i.e. rows of data, of which only 1000 are shown.  The grid in R-Instat is just a window showing part of the data.  They are stored in R.  
-You now have 4 data frames in R-Instat shown on Fig 8.  The tmax data frame has 22215 rows of data. There are 24080 rows of rainfall data and 11,045 rows for relative humidity.
+* **Click OK** to import the data into R-Instat, Fig. 8.    
+The bottom of Fig. 8 indicates there are 22,521 days, i.e. rows of data, of which only 1000 are shown.  The grid in R-Instat is just a window showing part of the data.  They are stored in R.    
+You now have 4 data frames in R-Instat shown on Fig 8.  The tmax data frame has 22215 rows of data. There are 24080 rows of rainfall data and 11,045 rows for relative humidity.  
 
 |Fig. 9 The Prepare Menu| 
 |------------------------------------|   
@@ -54,7 +54,7 @@ You now have 4 data frames in R-Instat shown on Fig 8.  The tmax data frame has 
 
 The next task is to merge the data for the different elements into a single data frame.  This is done in 2 stages.
 As we are preparing the data, this uses the Prepare menu, Fig. 9
-** In the **Prepare menu**, choose **Data: Reshape** and then **Append Data Frames**, Fig. 9.
+* In the **Prepare menu**, choose **Data: Reshape** and then **Append Data Frames**, Fig. 9.
 
 
 |Fig. 10 The Append dialog|Fig. 11 Append Completed|  
@@ -62,24 +62,24 @@ As we are preparing the data, this uses the Prepare menu, Fig. 9
 |![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig10.png)|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig11.png)|
 
 In the resulting dialogue you want to use all the data frames.
-** **Right-click** in the data selector, see Fig. 10.  Then choose **Add All**.
-** **Change the ID column name** to **element** and the **Data Frame name** to **kankan_long**. Fig. 11.
-** Press **OK**,   
+* **Right-click** in the data selector, see Fig. 10.  Then choose **Add All**.
+* **Change the ID column name** to **element** and the **Data Frame name** to **kankan_long**. Fig. 11.
+* Press **OK**,   
 This has produced a new data frame with 79,861 rows of data.
 The first column, called element is a text (character) type of column.  It must be converted into a category type, which is called a Factor column in R.
-** **Right-click** on the name **element**.  This gives the pull-down menu shown in Fig. 12.
-** Choose **Convert to Factor**.  An (f) now appears after the column name.
+* **Right-click** on the name **element**.  This gives the pull-down menu shown in Fig. 12.
+* Choose **Convert to Factor**.  An (f) now appears after the column name.
 
 
 |Fig. 12 The right click menu|Fig. 13 Unstack|  
 |----------------------------|---------------|    
 |![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig12.png)|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig13.png)|
 
-** Use **Prepare > Data: Reshape > Unstack**, see Fig. 9 again.  
+* Use **Prepare > Data: Reshape > Unstack**, see Fig. 9 again.  
 Complete the unstack dialogue as follows, see Fig. 13.
-** The **factor** is the **element column**, while the **Column to Unstack** is **value**.
-** There are 3 **ID columns**, namely **year, month, day** and the **New Data Frame** is called **kankan**.
-** Press **Ok**.
+* The **factor** is the **element column**, while the **Column to Unstack** is **value**.
+* There are 3 **ID columns**, namely **year, month, day** and the **New Data Frame** is called **kankan**.
+* Press **Ok**.
 
 
 |Fig. 14 Right-click on the data frame|Fig. 15 The kankan data in the R-viewer|   
@@ -87,12 +87,12 @@ Complete the unstack dialogue as follows, see Fig. 13.
 |![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig14.png)|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig15.png)|
 
 The grid, or spreadsheet, in R-Instat is just a window showing part of the data.
-** **Right-click** on the name **kankan**, Fig. 14, and choose **View Data Frame**.
-** **Scroll down** the data in the R-viewer, Fig. 15, to see the complete data.
+* **Right-click** on the name **kankan**, Fig. 14, and choose **View Data Frame**.
+* **Scroll down** the data in the R-viewer, Fig. 15, to see the complete data.  
 Finally, for these data, we now delete the other data frames.  The only one needed is kankan.
-** Choose the **kankan_long** data frame. 
-** **Right-click** at the bottom of the window, see Fig. 14 again, and choose **Delete**, Fig. 16.	
-** **Add the other data frames – except kankan, of course** - see Fig. 16!
+* Choose the **kankan_long** data frame. 
+* **Right-click** at the bottom of the window, see Fig. 14 again, and choose **Delete**, Fig. 16.	
+* **Add the other data frames – except kankan, of course** - see Fig. 16!
 	
 
 |Fig. 16 Deleting Unwanted data frames|Fig. 17 The recent dialogs used|   
@@ -101,41 +101,41 @@ Finally, for these data, we now delete the other data frames.  The only one need
 
 * **Press OK**. 
 The dialogues used so far are now also easily available, through the toolbar.
-** **Click on the icon**, Fig. 18, to see what has been used.
-** In the list – Fig. 17 – choose **Import Dataset**.	
-** In the resulting dialogue, Fig. 18, use **Browse** and choose the second station, **koundara**.
+* **Click on the icon**, Fig. 18, to see what has been used.
+* In the list – Fig. 17 – choose **Import Dataset**.	
+* In the resulting dialogue, Fig. 18, use **Browse** and choose the second station, **koundara**.
 
 
 |Fig. 18 A second data set|Fig. 19 Data from two stations|  
 |--------------------------|------------------------------|  
 |![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig18.png)|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig19.png)|
 
-** Choose the file called **koundara.xlsx** and click on **Open**.
-** **Examine the dialogue**, Fig. 18.  Do NOT yet click OK.  Click on the check boxes to select all four sheets which contain four elements. The results now look as in Fig. 18. The current Excel sheet is not ready to import.	
-** Now **repeat the steps** from Fig. 8, page 3, to Fig. 17, page 6, for the **koundara** data.
+* Choose the file called **koundara.xlsx** and click on **Open**.
+* **Examine the dialogue**, Fig. 18.  Do NOT yet click OK.  Click on the check boxes to select all four sheets which contain four elements. The results now look as in Fig. 18. The current Excel sheet is not ready to import.	
+* Now **repeat the steps** from Fig. 8, page 3, to Fig. 17, page 6, for the **koundara** data.  
 The results, with the 2 data frames are in Fig. 19  
-** Use **Prepare > Data: Reshape > Append** again, see Fig 20 to put the data into a single data frame.
+* Use **Prepare > Data: Reshape > Append** again, see Fig 20 to put the data into a single data frame.
 
 
 |Fig. 20 Appending the data for the two stations|Fig. 21 Data for the two stations|  
 |-----------------------------------------------|---------------------------------|  
 |![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig20.png)|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig21.png)|
 
-This stage is now over.  The data for both stations, and with all four elements, are in a single data frame, Fig. 21.  There are 40475 rows (days) of data.  
-To complete the initial task the resulting files are now saved.
-** Choose **File > Export > Export Dataset**, Fig. 22.
+This stage is now over.  The data for both stations, and with all four elements, are in a single data frame, Fig. 21.  There are 40475 rows (days) of data.    
+To complete the initial task the resulting files are now saved.  
+* Choose **File > Export > Export Dataset**, Fig. 22.
 
 
 |Fig. 22 Export and save the data|Fig. 23 Choose where to export the data|   
 |--------------------------------|---------------------------------------|   
 |![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig22.png)|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig23.png)|
 
-** Click on **Browse**, Fig. 23, and choose where to save the exported file. 
-** After choosing the file name, you return to Fig. 23.  **Click OK**.  The file is not saved until **OK** is clicked 
+* Click on **Browse**, Fig. 23, and choose where to save the exported file. 
+* After choosing the file name, you return to Fig. 23.  **Click OK**.  The file is not saved until **OK** is clicked   
 By default, it is a csv file, which can easily be read into Excel.
-** **Right click** on the **kankan** name at the bottom of the data frame.  
-** Select Delete, Fig. 24, to **delete** the individual station data.
-** Choose **File > Save As > Save Data As**, Fig. 25, to save a file of type RDS for reading back into R-Instat.
+* **Right click** on the **kankan** name at the bottom of the data frame.  
+* Select Delete, Fig. 24, to **delete** the individual station data.
+* Choose **File > Save As > Save Data As**, Fig. 25, to save a file of type RDS for reading back into R-Instat.
 
 
 |Fig. 24 Delete the extra data frames|Fig. 25 File > Save As|  
