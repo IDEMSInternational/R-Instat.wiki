@@ -42,7 +42,7 @@ One issue is clearer from another look at the data in Excel in Fig. 1.  The firs
 
 |Fig. 7 The data ready to import|Fig. 8 Data in R-Instat| 
 |-------------------------------|------------------------|
-|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig7.png)|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig8.png)|  
+|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig8.png)|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig9.png)|  
 
 * **Click OK** to import the data into R-Instat, Fig. 8.    
 The bottom of Fig. 8 indicates there are 22,521 days, i.e. rows of data, of which only 1000 are shown.  The grid in R-Instat is just a window showing part of the data.  They are stored in R.    
@@ -50,7 +50,7 @@ You now have 4 data frames in R-Instat shown on Fig 8.  The tmax data frame has 
 
 |Fig. 9 The Prepare Menu| 
 |------------------------------------|   
-|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig9.png)|  
+|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig10.png)|  
 
 The next task is to merge the data for the different elements into a single data frame.  This is done in 2 stages.
 As we are preparing the data, this uses the Prepare menu, Fig. 9
@@ -59,7 +59,7 @@ As we are preparing the data, this uses the Prepare menu, Fig. 9
 
 |Fig. 10 The Append dialog|Fig. 11 Append Completed|  
 |--------------------------|-------------------------|  
-|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig10.png)|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig11.png)|
+|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig11.png)|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig12.png)|
 
 In the resulting dialogue you want to use all the data frames.
 * **Right-click** in the data selector, see Fig. 10.  Then choose **Add All**.
@@ -73,7 +73,7 @@ The first column, called element is a text (character) type of column.  It must 
 
 |Fig. 12 The right click menu|Fig. 13 Unstack|  
 |----------------------------|---------------|    
-|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig12.png)|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig13.png)|
+|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig13.png)|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig14.png)|
 
 * Use **Prepare > Data: Reshape > Unstack**, see Fig. 9 again.  
 Complete the unstack dialogue as follows, see Fig. 13.
@@ -84,7 +84,7 @@ Complete the unstack dialogue as follows, see Fig. 13.
 
 |Fig. 14 Right-click on the data frame|Fig. 15 The kankan data in the R-viewer|   
 |-------------------------------------|---------------------------------------| 
-|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig14.png)|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig15.png)|
+|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig15.png)|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig16.png)|
 
 The grid, or spreadsheet, in R-Instat is just a window showing part of the data.
 * **Right-click** on the name **kankan**, Fig. 14, and choose **View Data Frame**.
@@ -97,7 +97,7 @@ Finally, for these data, we now delete the other data frames.  The only one need
 
 |Fig. 16 Deleting Unwanted data frames|Fig. 17 The recent dialogs used|   
 |-------------------------------------|-------------------------------|  
-|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig16.png)|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig17.png)|
+|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig17.png)|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig18.png)|
 
 * **Press OK**. 
 The dialogues used so far are now also easily available, through the toolbar.
@@ -108,7 +108,7 @@ The dialogues used so far are now also easily available, through the toolbar.
 
 |Fig. 18 A second data set|Fig. 19 Data from two stations|  
 |--------------------------|------------------------------|  
-|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig18.png)|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig19.png)|
+|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig19.png)|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig20.png)|
 
 * Choose the file called **koundara.xlsx** and click on **Open**.
 * **Examine the dialogue**, Fig. 18.  Do NOT yet click OK.  Click on the check boxes to select all four sheets which contain four elements. The results now look as in Fig. 18. The current Excel sheet is not ready to import.	
@@ -119,7 +119,7 @@ The results, with the 2 data frames are in Fig. 19
 
 |Fig. 20 Appending the data for the two stations|Fig. 21 Data for the two stations|  
 |-----------------------------------------------|---------------------------------|  
-|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig20.png)|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig21.png)|
+|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig21.png)|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig22.png)|
 
 This stage is now over.  The data for both stations, and with all four elements, are in a single data frame, Fig. 21.  There are 40475 rows (days) of data.    
 To complete the initial task the resulting files are now saved.  
@@ -128,7 +128,7 @@ To complete the initial task the resulting files are now saved.
 
 |Fig. 22 Export and save the data|Fig. 23 Choose where to export the data|   
 |--------------------------------|---------------------------------------|   
-|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig22.png)|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig23.png)|
+|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig23.png)|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig24.png)|
 
 * Click on **Browse**, Fig. 23, and choose where to save the exported file. 
 * After choosing the file name, you return to Fig. 23.  **Click OK**.  The file is not saved until **OK** is clicked   
@@ -140,7 +140,7 @@ By default, it is a csv file, which can easily be read into Excel.
 
 |Fig. 24 Delete the extra data frames|Fig. 25 File > Save As|  
 |------------------------------------|----------------------| 
-|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig24.png)|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig25.png)|
+|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig25.png)|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig26.png)|
 
 # Review
 
