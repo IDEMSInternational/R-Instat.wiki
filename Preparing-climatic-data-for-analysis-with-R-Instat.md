@@ -44,7 +44,7 @@ One issue is clearer from another look at the data in Excel in Fig. 1.  The firs
 |-------------------------------|------------------------|
 |![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig8.png)|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig9.png)|  
 
-* **Click OK** to import the data into R-Instat, Fig. 8.    
+* **Click OK** to import the data into R-Instat, Fig. 8.      
 The bottom of Fig. 8 indicates there are 22,521 days, i.e. rows of data, of which only 1000 are shown.  The grid in R-Instat is just a window showing part of the data.  They are stored in R.    
 You now have 4 data frames in R-Instat shown on Fig 8.  The tmax data frame has 22215 rows of data. There are 24080 rows of rainfall data and 11,045 rows for relative humidity.  
 
@@ -151,24 +151,24 @@ We used the File menu and then the Prepare menu in R-Instat.  Within the Prepare
 
 # 4) Adding a date column
 * If you are continuing from the section above, that is fine.  Continue with the data.    
-* (Otherwise start by loading the data you saved above.  Or go again to **File > Open from Library > Load from Instat Collection > Browse > Climatic > Guinee** and choose the file called **Guinee2.csv**.)  
+* (Otherwise start by loading the data you saved above.  Or go again to **File > Open from Library > Load from Instat Collection > Browse > Climatic > Guinea** and choose the file called **guinea_two_stations.csv**.)  
 
 |Fig. 1 Convert Station to a factor column|Fig. 2 Make Year, Month, Day Numeric|   
 |-----------------------------------------|------------------------------------|   
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig27.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig28.png)|
+|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig27.png)|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig28.png)|
 
 
  
  
 
-* **Right-click** on the **Station** name and choose Convert to Factor, Fig. 1.  
-* **Right-click** also on the **Year, Month and Day** columns (you can mark them all at once) and **convert them to numeric**, Fig. 2.
+* **Right-click** on the **station** name and choose **Convert to Factor**, Fig. 1.  
+* **Right-click** also on the **year, month and day** columns (you can mark them all at once) and **convert them to numeric**, Fig. 2.
 
 Now we check the data are roughly as they should be.  Surprises are not wanted!
 
 |Fig. 3 Choose the Summarize dialog|Fig. 4 Right-click to choose all variables|  
 |----------------------------------|------------------------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig29.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig30.png)|
+|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig29.png)|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig30.png)|
 
   
   
@@ -181,7 +181,7 @@ Notice, **Ok **is not enabled in the dialogue.  It first needs some variables to
 
 |Fig. 5 Summarise dialog completed|Fig. 6 Results|  
 |---------------------------------|--------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig31.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig32.png)| 
+|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig31.png)|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig32.png)| 
 
   
   
@@ -190,9 +190,9 @@ Notice, **Ok **is not enabled in the dialogue.  It first needs some variables to
 The dialogue is now completed and hence the Ok button is enabled.
 * Press Ok.
 * Examine the results – some interesting points are marked in red in Fig. 6.  They include:
-	* The _Station _ factor has just 2 levels.  This is as expected, because we have 2 stations. There are more data for Kankan than Koundara and there are no missing values in this variable.
-	* For the _Rain _ column, the minimum is zero (dry day) and the maximum is 163mm.  These are plausible values.  There are less than 400 missing values.  They are denoted by NA in R.
-	* The _Year, Month, Day_ columns are also as expected, for example Day is between 1 and 31 and there are no missing values.
+	* The _station _ factor has just 2 levels.  This is as expected, because we have 2 stations. There are more data for Kankan than Koundara and there are no missing values in this variable.
+	* For the _rain _ column, the minimum is zero (dry day) and the maximum is 163mm.  These are plausible values.  There are less than 400 missing values.  They are denoted by NA in R.
+	* The _year, month, day_ columns are also as expected, for example Day is between 1 and 31 and there are no missing values.
 	* There are more missing values in the other 3 climatic elements.  For these elements the minimum and maximum values are reasonable.
 	* There are _no really odd values_, like -99 that should have been made into missing values.
 That’s all comforting. 
@@ -202,7 +202,7 @@ The next step is to make a single date variable.
 
 |Fig. 7 Add a date variable|Fig. 8 The Climatic > Date > Make Date dialogue|   
 |--------------------------|-----------------------------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig33.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig34.png)|
+|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig33.png)|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig34.png)|
 
 
  
@@ -218,7 +218,7 @@ The next step is to check whether any dates are missing from the file.  This is 
 
 |Fig. 9 Climatic >Dates > Infill|Fig. 10 Resetting one variable summarise|  
 |-------------------------------|----------------------------------------|    
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig35.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig36.png)|
+|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig35.png)|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig36.png)|
 
 		
   
@@ -231,12 +231,12 @@ In Fig. 9 you should find the Date field was filled automatically.
 The length has now changed to 42063 rows.  So about 1600 rows (days) have been added.  
 * Now use the **Describe > One Variable > Summarise** dialogue again.  (Remember you also have a toolbar button to recall the last 10 dialogues.)  
 * Press the **Reset** button, Fig. 10.  
-* **Right-click in the data selector** (as you did before, Fig. 4) and Add All.  
+* **Right-click in the data selector** (as you did before, Fig. 4) and **Add All**.  
 * Press **Ok**.  
 
 |Fig. 11 Results from Describe > One Variable > Summarise|  
 |--------------------------------------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig37.png)|
+|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig37.png)|
 
 The results are shown in Fig. 11.  Because the data have been infilled, there are now missing values in the Year, Month and Day columns.  Something must be done about this.  Fortunately, there are no missing values in the Date and the Station columns.  
 * Choose **Climatic > Dates > Use Date**, see Fig. 4 for the menu.
@@ -247,7 +247,7 @@ This has generated 4 new columns, Fig. 13, for the year, the month (with labels)
 
 |Fig. 12 Climatic > Dates > Use Date|Fig. 13 Resulting columns generated|    
 |-----------------------------------|-----------------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig38.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig39.png)|
+|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig38.png)|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig39.png)|
 
 
 
@@ -258,7 +258,7 @@ This has generated 4 new columns, Fig. 13, for the year, the month (with labels)
 
 |Fig. 14 Delete unwanted columns|Fig. 15 Confirm the deletion|  
 |-------------------------------|----------------------------|    
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig40.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig41.png)|
+|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig40.png)|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig41.png)|
   
 
  
@@ -271,7 +271,7 @@ Finally, for this section, re-order the columns in the data frame, so the date c
 
 |Fig. 16 Reorder columns in the data frame|Fig. 17  The resulting data|    
 |-----------------------------------------|---------------------------|    
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig42.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/climatic-guide-1/fig43.png)|
+|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig42.png)|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/climatic-guide-1/fig43.png)|
 
 
 
