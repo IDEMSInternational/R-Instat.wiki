@@ -12,7 +12,7 @@ If you went through the first guide, then you will have your own copy of the fil
 |Fig. 1 The Guinea data|Fig. 2 The column metadata|  
 |----------------------|--------------------------|  
 |![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/Climatic%20Guide%202/fig1.png)|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/Climatic%20Guide%202/fig2.png)|
-|-----------------------------------------------------------------------------------------------------|
+
 |![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/Climatic%20Guide%202/fig42.png)|
 
 * On the toolbar press the _**icon with an i**_ for information, see above.
