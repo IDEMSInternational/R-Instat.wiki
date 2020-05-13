@@ -7,11 +7,13 @@ We gratefully acknowledge the permission of the Guinee Met Service for their per
 # 3)	Adding a new variable
 If you went through the first guide, then you will have your own copy of the file called Guinee2.rds.    
 * **Open this file**, either from where you saved it, or from the Instat library:
-* (If from the Instat library use **Open From Library > Load from Instat Collection > Browse > Climatic > Guinee** and open the file called **Guinee2.rds**, Fig. 1
+* (If from the Instat library use **Open From Library > Load from Instat Collection > Browse > Climatic > Guinea** and open the file called **guinea_two_stations.RDS**, Fig. 1
   
-|Fig. 1 The Guinee data|Fig. 2 The column metadata|  
+|Fig. 1 The Guinea data|Fig. 2 The column metadata|  
 |----------------------|--------------------------|  
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/Climatic%20Guide%202/fig1.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/Climatic%20Guide%202/fig2.png)|
+|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/Climatic%20Guide%202/fig1.png)|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/Climatic%20Guide%202/fig2.png)|
+|--------------------|
+|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/Climatic%20Guide%202/fig42.png)|
 
 * On the toolbar press the _**icon with an i**_ for information, see above.
     
