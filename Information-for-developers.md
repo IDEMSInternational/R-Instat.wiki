@@ -13,4 +13,4 @@ install.packages(pkgs)
 3. After all the packages have installed close all instances of R/RStudio before running your development version of R-Instat.
 
 ## Note: Using multiple versions of R
-If you need to use multiple versions of R, for example, when working on a branch or testing an older PR that still uses the the previous version of R, just reinstall the older version of R needed. R-Instat will detect and use the last version of R that was installed (not automatically the most recent version). There is no need to uninstall the other version of R. You can have multiple installed and R-Instat will always use the last installed version.
+If you need to use multiple versions of R, for example, when working on a branch or testing an older PR that still uses the the previous version of R, just reinstall the older version of R needed. R-Instat will detect and use the last version of R that was installed (not the most recent version number). There is no need to uninstall the other version of R. You can have multiple installed and R-Instat will always use the last installed version.
