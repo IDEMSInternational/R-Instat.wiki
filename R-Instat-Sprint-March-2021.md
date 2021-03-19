@@ -363,7 +363,7 @@ Suggestions
 Ask for priorities for the tasks and estimate the time needed so as to leave non-essential tasks
 
 
-![](https://github.com/maxwellfundi/SprintPhotos/blob/main/DSC_1397.NEF)
+https://github.com/maxwellfundi/SprintPhotos/blob/main/DSC_1397%20(1).jpg
 
 
 
