@@ -37,3 +37,102 @@ Gather Town stayed live all day so that it was easy for people to collaborate, s
 The Scrum Master then discussed that the team will be meeting everyday at 1100hrs EAT for a daily stand up meeting in Gather Town.
 
 At around 1100 EAT everyone went away to start working on the tasks on the To Do board assigned to them.
+
+
+# Day two Summary
+
+
+# Day three Summary
+
+The day started with members of the “home team” (Kenya-based team) carrying on with tasks assigned to them on the project board.
+We then had a daily stand-up meeting at 1100hrs East African Time on Gather Town to access progress made over the last day. 
+
+  
+
+The stand-up meeting on the Gather Town below. 
+https://github.com/maxwellfundi/SprintPhotos/blob/main/sprintt1.png
+
+
+Every member of the team had to report back on these three things namely 
+
+What they did the day before 
+What they plan to work on today 
+Any blockages preventing progress/help they need. 
+
+
+Below is an update given by everyone 
+
+Patrick
+Worked with Haward to investigate the best way to handle non-ggplot graphics and ways to implement it.
+He also worked on position dialogue and save control to be adaptable and also made pull requests on the same.
+He had discussion on climatic data entry
+Today he will finalize on handling non-ggplot and data entry dialogue design
+He will also have a discussion on R-Instat and stack
+Maxwell
+Reviewed previous pull requests and assigning various pull requests
+Updated the project on issues concerning Milestone zero
+Also worked on other R-Instat tasks and other projects
+Today he will be making pull requests and updating codes, pushing anything that is ready for review and that in review to done column
+	Lily
+Worked on pull requests on fixing bugs, key link changes and also reviewing the same.
+Updated video document 3 – Challenges in tidying data and updated video 5-Quality control.
+	Roger
+Gave assistance on various pull requests 
+Acquired data set from Germany and today he will be using it to test various pull requests
+	Wycliffe
+Created an inventory for Rachael video
+Worked on various pull requests assigned 
+Today he will work on video scripts and have a discussion with Chiara 
+	John
+Had a discussion with James on how the videos may be used in a learning institution(Maseno University).
+Tested and approved various pull request assigned
+Today work on one variable frequency
+	Tobby
+Tested if R Instat can work on Linux system and reported that in deed it worked though slowly
+Downloaded data from MICS website and today he will be working with the same data set
+	Danny
+Worked on stack questions, produced them and they were ready for review
+Worked on cross bar video and scripts 
+Today he will be having a ggplot progress and needs support over the same
+	Chiara
+Worked with Wycliffe on inventory video 
+Today she will be updating the video and making the comments over the same
+Steffen
+Worked on pull requests and also merged them
+Today he will be working on tiny data pull requests and multilingual translations in the library
+	Beryl
+Finished editing video 2-Getting climatic data, and video 4-transfering data from climsoft
+Finished updating scripts for video 2-getting climatic data
+Today she will be working on video 6-transfering data from climsoft
+Harward
+Worked towards fixing issues raised after his work was reviewed
+Corrected the record function for plotting functions not contained in ggplot
+Today he will work on openair package and he will open pull requests over the same
+	Ivan
+Tested pull requests on making changes on color tab and their controls
+Today he will be cleaning errors, fixing a bug on one variable frequency
+	Antoine
+Worked on various pull requests and finished some
+Had a discussion with roger about data entry grid
+Today have a discussion and have pull requests over the same.
+
+
+Below is the board showing the progress that had been made
+
+https://github.com/maxwellfundi/SprintPhotos/blob/main/sprintt2.png
+
+
+#Day four summary
+
+
+
+
+#Day five summary
+
+
+
+
+
+
+
+
