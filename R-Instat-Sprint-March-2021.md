@@ -50,7 +50,8 @@ We then had a daily stand-up meeting at 1100hrs East African Time on Gather Town
   
 
 The stand-up meeting on the Gather Town below. 
-https://github.com/maxwellfundi/SprintPhotos/blob/main/sprintt1.png
+
+![](https://github.com/maxwellfundi/SprintPhotos/blob/main/sprintt1.png)
 
 
 Every member of the team had to report back on these three things namely 
@@ -60,14 +61,16 @@ What they plan to work on today
 Any blockages preventing progress/help they need. 
 
 
-Below is an update given by everyone 
+Below is an update was given by everyone 
 
 Patrick
-Worked with Haward to investigate the best way to handle non-ggplot graphics and ways to implement it.
-He also worked on position dialogue and save control to be adaptable and also made pull requests on the same.
-He had discussion on climatic data entry
-Today he will finalize on handling non-ggplot and data entry dialogue design
+
+Worked with Haward to investigate the best way to handle non-ggplot graphics and ways to implement them.
+worked on position dialogue and save control to be adaptable and also made pull requests on the same.
+He had a discussion on climatic data entry
+He planned to finalize on handling non-ggplot and data entry dialogue design
 He will also have a discussion on R-Instat and stack
+
 Maxwell
 Reviewed previous pull requests and assigning various pull requests
 Updated the project on issues concerning Milestone zero
