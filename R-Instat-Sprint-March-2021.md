@@ -149,7 +149,224 @@ Below is the board showing the progress that had been made
 
 ## Day Four Summary - Thursday 18 March 2021
 
+The day started with participants carrying on with the tasks as assigned on the project board. We then had our daily stand-up meeting at 1100hrs East African Time on Gather Town which was led by Stephen
+
+The updates were given according to the different groups in the sprint namely 
+
+- Developers
+- Video Making team 
+- Interns
+
+The updates of what was achieved and what the team planned to do were as follows. 
+
+Bonyo
+
+He reviewed video scripts
+Encountered a problem/problems with the scripts and needs to discuss with other documentation team members today.
+Kelvin
+Updated video scripts
+Encountered a problem with the scripts from Chiara and needs to discuss with about the same today
+Chiara
+Progressed with the video and created graph PowerPoint presentations 
+Reported that videos are not ready and changed them in the so that she can receive comments on the same
+Today he will be holding a discussion with video team to approve some of the issues with the video scripts
+
+Beryl
+
+Worked with the video scripts
+Edited the supplementary video although they are not ready. The need review before they are done
+Today she will decide if she will be working on the videos or the scripts
+
+
+Haward
+
+Worked on solving issues with circular plots and finished them
+Also worked on saving non-gglot plots
+Worked with datasets contained in openair package
+Today he will work on one variable frequency variable
+
+Ivan
+
+Worked on adding more changes in plots sub dialogue and needs review on the same
+Worked on redundant codes in the one variable frequencies
+Patrick
+Managed to find a way to handle non-ggplots and did a sample on how it can be done other than using the openair package
+Had a discussion on stack that needed java script to export data
+Had a discussion on one variable frequency dialogue and hoe to model ones are done
+Designed a data entry dialogue
+Today he will have discussion on how data frames could be created and non-numeric dialogues
+Resolve conflicts in posting into data frame
+Work on how to use a java script to export data to csv
+
+Lily
+
+Commented on pull requests
+Worked on summary table
+Scale pull requests and make edits on it
+Steffen
+Focused on reviewing pull requests
+Focused on translation tools
+Today he will be handling quick reactions
+
+Roger
+
+Supported Danny to become a developer by using videos and development
+Received a proposal from Zimbabwe to use grid data entry
+Today he will construct video scripts for new videos
+
+Danny
+
+Discussed with Patrick on displaying of graphs
+Reviewed pull requests
+He will prepare a daft and discussion related to stack
+Today he will be having a discussion and taking tasks
+
+Tobby
+
+Working on testing R-Instat in Linux system and reported its progress in the system
+Prepared notes on the same
+
+James
+
+He was away and he will be setting up the beginning activity
+Ha will be evaluating boxplot 
+Have a chat with the interns on how R-Instat can be used in a learning institution
+
+John
+
+Worked with Maxwell in testing the OK button in the start rain dialogue
+Worked on various assigned requests
+Today he will be working on changes to default values of variables and columns
+Chat with James on using R-Instat in a learning institution such as Maseno University
+Take any duty assigned by James and Maxwell
+
+Maxwell
+
+Assigning tests and tasks
+Had a discussion on bugs in circular plots
+Made a report on yesterday activity
+Was dealing with issues related with PLH website and its content
+Today he will be making a report of today’s activities
+He will be assigning activities
+Checking deliverables of each person and getting in touch with people
+Also, will be giving help on how things are done and their progress
+
+The meeting was then adjorned for the team to keep working on their tasks. 
+
+
+
 ## Day Five Summary - Friday 19 March 2021
+
+This was the end of the first week of the sprint. The day started with the scrum master sending out emails to all developers with a list of taks that they were to report on about their progress. 
+
+The other team members carried on with their tasks. 
+
+Then we had our usual 1100hrs EAT stand up meeting for updates led by the scrum master. 
+
+The updates were are as follows 
+
+
+Review of Thursday Activities
+19th March 2021
+
+Haward
+Fixed issues raised in pull requests and had also various consultations.
+Worked om fixing graphs for one-way frequency
+Today he will continue one-way frequency and work on any reviews
+He will also be waiting for further assignment from Roger.
+
+
+Ivan
+Worked on adding facet control
+Made changes on color scale functionality
+Today he will continue on color scale and also have discussion with Danny and Lily
+
+Patrick
+
+Finished java script for stack and tested it 
+Wrote two functions for climatic data entry
+Resolved conflicts for pasting into existing data frames
+Discussion with Ivan on one variable fit dialogue and how to use record graph function  
+Today
+Fhe will finish conflicts in pasting into data frame
+Work on climatic data entry
+Discussion with Danny on non-numeric dialogue and position  
+Investigation on ggplot plotify and give feedback
+Help Haward to solve issue with circular plots
+Modify data frame example
+
+Danny
+
+Had various discussions on pull requests and reviewed some
+Worked on pull request on data entry with Antoine and Patrick   
+Prepared stack questions on R-Instat
+Today he will help integrate Jason file
+Define climatic data on discussions   
+
+Stephen
+
+Worked on pull requests and merged them
+Worked on translation system and reached library                                                                                                                                       
+Today he will work on pull requests and continue with translation task and test how it works
+He will have discussion with Danny about crowd and importing data into database
+
+Antony
+
+Today he will work on grid data entry
+Discussion with Roger on some possibilities
+Wycliffe
+
+Had a meeting and discussed issues related to the scripts
+Made changes on script 12 and 13
+Today he will work on scripts and pull requests
+
+Chiara
+
+Meeting and resolving of issues about scripts
+Updated videos on YouTube
+Today continue with events of data sets
+
+Kelvin
+
+Make changes on videos 
+Today he will incorporate the changes discussed yesterday in the meeting
+
+Beryl
+
+Finished scripts she was editing 
+Today to work on supplementary videos 
+She will have a meeting for the way forward
+
+James 
+
+Started box plot and will continue with it today since he needs to review different packages
+Discussion with Roger on issues  
+Discussion with interns on using R-Instat in a learning institution
+Discussion on a given data set from Kakamega and issued to interns
+Today plans to have a discussion with Roger
+
+Roger 
+
+Worked on improving graphing system
+Meeting on e-Learning on using videos and scripts
+Did some separate work
+He was giving talk to a statistical society
+He was pleased with the progress of the people in the sprint
+
+John
+
+Had a discussion with James
+Started working on default values desired to be displayed in data window and today he will be testing it
+Continue to work with assigned data from Kakamega to check if R-Instat has a similar output as that in SPSS
+	
+Suggestions
+Ask for priorities for the tasks and estimate the time needed so as to leave non-essential tasks
+
+
+![](https://github.com/maxwellfundi/SprintPhotos/blob/main/DSC_1397.NEF)
+
+
+
 
 ## Weekend Summary - Saturday 20 March & Sunday 21 March 2021
 
