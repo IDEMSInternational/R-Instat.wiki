@@ -1,4 +1,4 @@
-# Day one summary
+## Day One Summary - Monday 15 March 2021
 
 The R-Instat Sprint started on Monday the 15th of March 2021. It will run for two weeks until Friday 26 March 2021.
 The sprint kicked off at 10:00hrs East African Time, with the introduction of all the participants. The 21 participants were from AMI, INNODEMS, IDEMS and AIMS based in Kenya, Ghana, Rwanda, the UK, Netherlands, Italy & USA.
@@ -7,7 +7,7 @@ We then had a brief overview of the sprint, and the different teams, roles, resp
 
 We then reviewed the tasks that should be done by different people. These included the predetermined activities to be done by the end of the sprint. We then reviewed the collaboration tools that will be used in the sprint namely:
 
-## 1. GitHub Project
+### 1. GitHub Project
 GitHub is a version control and collaboration tool for software development. We are using Scrum (an agile methodology for software development management/project management) which has a model task board to help visualise the tasks and the progress being made. For our sprint, we created the board - https://github.com/orgs/africanmathsinitiative/projects/2
 
 ![day1_board](https://user-images.githubusercontent.com/11214914/111654087-573e2480-8800-11eb-865b-bb1154b41c3d.png)
@@ -20,7 +20,7 @@ The board contains the following columns:
 * Ready for Review – Finished tasks that need review before being merged into the R-Instat codebase
 * Done – Contains a list of all the tasks that have been successfully completed and merged into the codebase.
 
-## 2. Gather Town
+### 2. Gather Town
 Gather Town is an interactive video conferencing tool that we are trying out to make the working experience of developers similar to that of people working together in the same space. It provides for multiple parallel video sessions, with different rooms where people can have private conversations.
 
 ![day1_gathertownmeeting](https://user-images.githubusercontent.com/11214914/111654169-6c1ab800-8800-11eb-8a73-339eb354fd27.png)
@@ -39,10 +39,10 @@ The Scrum Master then discussed that the team will be meeting everyday at 1100hr
 At around 1100 EAT everyone went away to start working on the tasks on the To Do board assigned to them.
 
 
-# Day two Summary
+## Day Two Summary - Tuesday 16 March 2021
 
 
-# Day three Summary
+## Day Three Summary - Wednesday 17 March 2021
 
 The day started with members of the “home team” (Kenya-based team) carrying on with tasks assigned to them on the project board.
 We then had a daily stand-up meeting at 1100hrs East African Time on Gather Town to access progress made over the last day. 
@@ -147,16 +147,21 @@ Below is the board showing the progress that had been made
 ![](https://github.com/maxwellfundi/SprintPhotos/blob/main/sprintt2.png)
 
 
-#Day four summary
+## Day Four Summary - Thursday 18 March 2021
 
+## Day Five Summary - Friday 19 March 2021
 
+## Weekend Summary - Saturday 20 March & Sunday 21 March 2021
 
+## Day Six Summary - Monday 22 March 2021
 
-#Day five summary
+## Day Seven Summary - Tuesday 23 March 2021
 
+## Day Eight Summary - Wednesday 24 March 2021
 
+## Day Nine Summary - Thursday 25 March 2021
 
-
+## Day Ten Summary - Friday 26 March 2021
 
 
 
