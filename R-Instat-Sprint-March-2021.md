@@ -363,9 +363,9 @@ Suggestions
 Ask for priorities for the tasks and estimate the time needed so as to leave non-essential tasks
 
 
-https://github.com/maxwellfundi/SprintPhotos/blob/main/DSC_1397%20(1).jpg
+![](https://github.com/maxwellfundi/SprintPhotos/blob/main/DSC_1397%20(1).jpg)
 
-
+A picture of the home team in Manor House Kitale, Kenya. 
 
 
 ## Weekend Summary - Saturday 20 March & Sunday 21 March 2021
