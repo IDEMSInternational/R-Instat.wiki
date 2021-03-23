@@ -372,7 +372,186 @@ A picture of the home team in Manor House Kitale, Kenya.
 
 ## Day Six Summary - Monday 22 March 2021
 
+The day started with the team continuing with the ongoing tasks from the previous week. 
+
+We then had our stand up meeting which had the following updates 
+
+Ivan
+Worked o functionality for scale color function for color palette and its working
+He needs his work reviewed so that he can make changes if any
+Today he will focus on making changes and work on annotations
+Steffen
+Worked on translation system and made a project on it
+Today he will continue to monitor reviews on pull requests
+	
+Kelvin
+
+Made final edits on the two videos; 8 & 11 and now they are ready to be uploaded in YouTube
+Made future edits needed to be done in future and highlighted them in the feedback section
+Today he will be updating the scripts
+
+Wycliffe
+
+Worked on pending videos and uploaded them to drive
+Worked on data sets to be in proper format 
+He needs his work reviewed so that he work on the reviews
+
+Zack
+
+Received updates of the progress of activities in the sprint exercise and any reported challenges
+Worked on a program installed in his computer
+He will be defining a super user by identifying new activities and how to actualize them
+	
+James
+
+Had an RSS talk
+Today he will work on autocomplete developers function 
+Work with john on evaluation of R-Instat
+Have a discussion with Roger on tasks that need invoice stack and how R-Instat wil be implemented in a learning institution
+Any activity needed to be done by him since it is his last day in the sprint 
+	
+Danny
+
+Worked on translation system st up that will be connecting automatically to the Repository
+Today he will work on R functions and have a dialogue download
+Have a preparation for access to teaching ideas
+	
+Patrick
+
+Worked on script as how passing position parameter to climatic data entry
+Worked on importing multiple files
+Had a discussion with Roger
+Today he will work on how data entered in climatic can be sent to R Backend
+Helping Haward in fixing any bugs
+Finish non-numeric example
+	
+Haward
+
+Responded to issues in pull requests on circular and openair package
+Today he will be improving visualizations in base package
+	
+Lily
+
+Worked on option to the function and general edits on dialogues
+Today he will review pull requests and make summary table system
+	
+Roger
+
+Worked on video scripts needed and their pull requests
+Worked on data entry and needs comments on it
+Today he will be handling any inconveniences
+	
+Antoine
+
+Worked on climatic data entry
+Preparation of data translation
+Had a discussion with Danny on Crowd system
+Today he will continue with climatic data entry and have discussions regarding it
+	
+Shadrack
+
+He was away and joined over the weekend
+Worked on pull requests that had been merged, testing and reporting any bugs
+Worked on one variable frequency improvements and needs reviews 
+Today he will work with people and do any other task
+
+John
+
+Worked on number of default variables and cases needed to be displayed in data window
+Today he will work evaluating the output of R-Instat if it can produce a similar output as that produced by SPSS as per the Kenya (Kakamega) MICS report
+
+Maxwell
+
+Listed activities needed to be done in the code sprint; those that were already done, in progress and what was to be done
+Worked on developer task with Roger
+Worked on puller requests and the need to be reviewed
+Today he will continue to work on pull requests that need to be reviewed 
+Work on logistic with what is needed
+ 
 ## Day Seven Summary - Tuesday 23 March 2021
+
+The following was the daily update from the stand-up meeting 
+
+Review of Monday Activities
+Maxwell
+
+Had discussion with Zack and James on the general working of R-Instat and its graphs
+Had a discussion with Roger for check point on Milestone task
+Today he will be adding extra geoms to ggglot plotting system
+He also reported that nothing is hindering his progress
+
+
+Zack
+
+Evaluated R-Instat by testing what it can produce and what it cannot and reported some of the challenges that he encountered
+
+Antoine
+
+Worked on climatic data entry
+Worked on file recognition system by R-Instat
+Today he will work on comments in pull requests
+Finalize climatic data entry
+
+Wycliffe
+
+Worked on video scripts and edited some videos
+Today he will summarize the edits on the scripts and data set into library
+
+Haward
+
+Responded on the issues raised by reviewers
+Today he will receive some tasks from Maxwell
+
+Patrick
+
+Finished on non-numeric dialogues and transforms
+Added some functions on climatic data entry and today he will finalize it
+He will also initiate some discussions 
+Finish the two tasks he was working on yesterday
+Resolve some conflicts raised in the two pull requests
+Initiate a discussion with Roger on importing multiple files 
+
+Ivan
+
+Received pull requests on distributions
+Helped Haward fix bugs that had been raised
+Today he will make changes on color plots and begin his task on annotations
+
+Chiara
+
+Was away and will rejoin with the team today
+
+Stephen
+
+Worked on the translation system
+Today he will menu system to production quality
+Review pull requests
+
+	
+Danny
+
+Had discussion with Roger on teaching statistics using R-Instat
+Today he will check pull requests raised and start the priority task
+
+	
+
+Roger
+Worked on pull requests and made announcements
+	
+John
+
+Worked on evaluating R-Instat
+Today he will make a report on what he did yesterday
+	
+#Announcements 
+
+We need to work on pull requests so that at the end of code sprin we have minimum pull requests as possible
+Shadrack will join Manor House by the end of the day and be part of the team starting Wednesday
+Antoine being given a six months internship courtesy of AMI and will also be based in Manor House 
+
+
+
+
 
 ## Day Eight Summary - Wednesday 24 March 2021
 
