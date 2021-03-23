@@ -203,7 +203,9 @@ Lily
 Commented on pull requests
 Worked on summary table
 Scale pull requests and make edits on it
-Steffen
+
+Stephen
+
 Focused on reviewing pull requests
 Focused on translation tools
 Today he will be handling quick reactions
@@ -377,10 +379,13 @@ The day started with the team continuing with the ongoing tasks from the previou
 We then had our stand up meeting which had the following updates 
 
 Ivan
+
 Worked o functionality for scale color function for color palette and its working
 He needs his work reviewed so that he can make changes if any
 Today he will focus on making changes and work on annotations
-Steffen
+
+Stephen
+
 Worked on translation system and made a project on it
 Today he will continue to monitor reviews on pull requests
 	
