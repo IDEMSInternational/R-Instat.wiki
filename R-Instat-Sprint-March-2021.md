@@ -554,16 +554,269 @@ We need to work on pull requests so that at the end of code sprin we have minimu
 Shadrack will join Manor House by the end of the day and be part of the team starting Wednesday
 Antoine being given a six months internship courtesy of AMI and will also be based in Manor House 
 
-
-
-
-
 ## Day Eight Summary - Wednesday 24 March 2021
+
+The updates from the stand up meeting were as follows 
+
+John
+
+Evaluated R-Instat, prepared a report that he handed to James.
+Work on priority task today from Maxwell.
+
+Documentation team
+
+Updated videos in you tube to be in the latest version
+Update d scripts that were remaining 
+Today they will update the data set inventory to ensure all videos are in the same structure
+They will also update supplementary titles for the videos
+Work on the final video 7
+Hand the videos to Danny to know what they have done
+
+Shadrack
+
+Spent time in travelling to Manor House
+Worked on some reviews in pull requests on adding keys, one variable frequency and others
+Today he will be working with people in making his progress such as on circular dialogues and also finish rose plot
+
+Ivan
+
+Worked with Haward in fixing bugs on position dialogue
+Reviewed pull requests on distributions
+Made changes on color palette
+Today he will work on adding changes to color palette using position sub dialogue
+
+Antoine
+
+Had discussion on climatic data entry dialogue
+Made changes on requested pull requests
+Today he will work on changes needed on climatic data entry and requested changes in the pull requests
+	
+
+Patrick
+
+He finalized data entry and prepared a testing 
+Worked on non-numeric dialogues, position control dialogue and transform dialogue
+Today he will resolve conflicts in pasting into data frames 
+Work on naming new queries
+Continues working on importing multiple files
+Come up with an example code for creating new data entry
+
+Haward
+
+Worked on pull requests in fixing bugs and issues
+Today he will be having discussions and finding positions on finding points on a polygon
+
+Lily
+
+Worked on general changes in pull requests
+Reviewed pull requests on color scale
+Worked on summary tables and today he will continue with this and review and any comments
+He will also be fixing small error on distributions
+
+Stephen
+Worked on pull requests and progressed to translation system
+Today he will be creating a new package that can be integrated into R-Instat
+
+Danny
+
+Did not make much progress in the sprint but he spent time making suggestion on how R-Instat can be implemented in a learning set up
+Today he will work on specific task assigned to him 
+Work also on issue raised by Lily
+
+Zack
+
+Today he will be working with James to think about setting up a workshop to discuss key translation from Excel to R-Instat. 
+
+Maxwell 
+
+Updated a list of geoms in ggplot plotting system
+Drafted a pull request
+Worked on urgent task that involved web development
+Today he will be defining new things on board for different people and reviewing other people’s tasks to have it done
+
+Roger
+
+Commented on the progress of the code sprint s compared on the previous sprints
+Announced that the home team should not relax but rather work and ask questions to the away team
+Outlined some of key pull requests that need to be nailed at the end of the sprint such as graphic system, translation system, data entry, distributions and tables to be working
+
 
 ## Day Nine Summary - Thursday 25 March 2021
 
+The updates from the stand up meeting were as follows 
+
+Ivan
+
+Worked om adding color option on graphic dialogue 
+Proceed to annotations today
+
+Wycliffe
+
+Made changes in scripts
+Today he will get the data sets in the right format
+
+Kelvin
+
+Updated videos and made an inventory in the scripts to have data show datasets used for specific figure
+Today he will work on general reviews for the scripts
+
+Patrick
+
+Responded to general review
+Fixed bugs in his pull requests
+Worked on pasting into existing dialogue
+Today he will work on importing multiple files 
+Make a follow up in pasting new data file
+Additional on climatic data entry
+
+Haward
+
+Worked on finding points in a polygon
+Today he will be responding to issues related to yesterday task
+
+Lily
+
+Worked on general changes in pull requests and summary table
+Today he will be fixing the issues in his pull request
+Have some discussions
+
+Chiara
+
+Had a discussion to check video scripts in training course
+Today she will have a general check on the videos
+She will review names of the data sets
+
+Maxwell
+
+Added extra geoms and fixing bugs in them by testing them with John
+Worked on pull requests and assigning reviews to different people
+Today he will be working on pull requests towards his yesterday activities
+He will be reaching people who need pull request
+He announced that people need to work on issues that need small changes to be of priority so as to reduce pull requests at the end of the sprint
+
+Roger
+
+Worked on pull requests and commented on the progress of the activities that are of priority in the sprint
+
+Shadrack
+
+Reviewed activities in the pull requests
+Worked with Haward to locate fill dialogue
+Looked at Taylor diagram 
+Today he will work on pull requests
+Promised to work with people who may need his assistance
+Work on new tasks and support Patrick on climatic data entry
+He will also have discussions with Roger
+
+Stephen
+
+Worked on translation system and managed to create a package that will be used in R-Instat
+Today he will work on pull requests on R-Instat regarding the package he created
+He will also be working through the GitHub activities
+Take a priority task
+
+John
+
+Worked on testing extra geoms added in R-Instat
+Today he will be taking a priority task
+
+Beryl
+
+Investigated slides in the supplementary video
+Finish editing video 7 today
+
+Antoine
+
+Worked on resolving comments in pull requests
+Had a discussion on climatic data entry
+Today he will be working on additional changes needed
+
+Danny
+
+Worked on pull requests and comments
+Today he will investigate issues on graph saving option
+Take urgent task related to graphs and translation
+Other priority task
+
+
 ## Day Ten Summary - Friday 26 March 2021
 
+This was the last day of the sprint. The away and the home team started working normally. We had our normal stand up at 11:00 am Kenyan time, which was coupled up with a sprint retrospective to determine how the sprint went, and to get feedback to improve future sprints. 
+
+The sprint retrospective included feedback on 
+- what went well 
+- what could be improved 
+- how things can be improved 
+
+Each team discussed these in half an hour and the responses are available [here](https://docs.google.com/document/d/1hgqv4gs_mI1yEkzsnm2B73ethFkv0W0bDotJASZfRV8/edit?usp=sharing)
+
+The updates for the day were as follows 
+
+# Documentation team
+It was a productive week for the documentation team. 
+The distributed their activities to each person as Wycliffe worked on data sets to ensure they are in the same format. Kelvin worked on general review of the scripts as Beryl reviewed the videos. Chiara was on the supervision of their as activities and uploading the videos in You Tube.
+The will have a meeting today to discuss their next move.
+
+Danny
+
+Had a discussion on data entry dialogue and worked on graph saving as well.
+Today he will summarize data entry dialogue and work on other tasks.
+
+Haward
+
+Had discussions on locating stations on a shape files
+Worked on changes in pull requests and today he will continue with them
+
+Patrick
+
+Worked on reviews in pull requests and made changes in them
+Today he will summarize importing multiple files and issues raised in advancing climatic data entry
+
+Maxwell
+
+Added extra geoms 
+Had a meeting on how to plan how to carry out activities
+Today he will update the report of the activities in the week
+He will also review tasks of different people
+Hold a discussion the product owner 
+
+Shadrack
+
+Had a discussion on locating points on a shape file 
+Worked on rose plot and reviewed pull requests
+Progressed to his priority task and merged some pull requests
+Today he will have discussions with Roger and Wycliffe
+He will also work on extreme dialogue
+
+Ivan
+
+Worked on changes suggested in color points
+Attended a meeting 
+Today he will work on two variable frequencies
+Ensure distributions to be merged
+
+Lily
+
+Reviewed pull requests and today he will work on summary tables and take the priority task
+
+Antoine
+Worked on crowd system and today he will proceed to climatic data entry
+
+Stephen
+
+Worked on translation, pull requests and merged
+Today he will continue merging and finalize the translation system
+
+John
+
+Tested the added extra geoms
+Had discussions and today he will be taking a priority task
+	
+Roger
+
+Worked on pull requests and commented on the progress of the sprint activities.
+
+On behalf of the product owner, David made final remarks. He congratulated everyone for the good work everyone had done during the sprint and all the progress that was made was very impressive. 
 
 
 
