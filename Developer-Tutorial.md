@@ -45,6 +45,19 @@ To setup for R-Instat development, you need the following on your laptop:
 |![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/teamexplorer.PNG)|
  
 
+7. You will also need to download the R packages used in R-Instat.
+
+a) open `RSetup.R` in RStudio and run everything before the line:
+
+`load_R_Instat_packages <- function() {`
+
+b) Then run `packages_not_installed()` and install all these packages i.e. `install.packages(packages_not_installed())`.
+
+
+c) Rerun `packages_not_installed()` to confirm nothing is needed. You may need to restart R and run multiple times and rerun the install.
+
+
+d) **Close RStudio before running R-Instat to check it runs without any messages.**
 
 ## Using VB.Net – your first dialog.  
 In R-Instat, we use modal dialog boxes (Windows Forms) as a way of interacting with the user to retrieve information. Below are examples of dialog boxes in R-Instat. The main controls of our dialogs include a Selector, Receiver (Single or Multiple) and the Base Buttons. Other controls are added as needed.
