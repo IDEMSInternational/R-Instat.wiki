@@ -45,7 +45,7 @@ To setup for R-Instat development, you need the following on your laptop:
 |![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/teamexplorer.PNG)|
  
 
-7. You will also need to download the R packages used in R-Instat.
+9. You will also need to download the R packages used in R-Instat.
 
 a) open `RSetup.R` in RStudio and run everything before the line:
 
