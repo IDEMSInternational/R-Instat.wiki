@@ -47,7 +47,7 @@ To setup for R-Instat development, you need the following on your laptop:
 
 9. You will also need to download the R packages used in R-Instat.
 
-a) open `RSetup.R` in RStudio and run everything before the line:
+a) open `R-Instat\instat\static\InstatObject\R\RSetup.R` in RStudio and run everything before the line:
 
 `load_R_Instat_packages <- function() {`
 
