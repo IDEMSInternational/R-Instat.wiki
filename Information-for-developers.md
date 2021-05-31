@@ -20,3 +20,18 @@ In `clsRLink.vb` in the function `StartREngine()` edit the line `REngine.SetEnvi
 `REngine.SetEnvironmentVariables("C:\Program Files\R\R-3.6.2\bin\i386", "C:\Program Files\R\R-3.6.2")`
 
 where the two paths are the location of the version of R you wish to use in R-Instat. R-Instat will then run with this version of R instead of your most recently installed version referred to the registry. Remember to change this line this back before committing any changes or making a pull request.
+# Translations
+By default, the R-Instat user interface displays English language text. The Options dialog allows the user to change to a different language. Currently, the user can select English, French or Portuguese. This section describes how to maintain or improve the current translations. It also describes how to add a new language (e.g. Russian).
+
+The R-Instat translation system consists of three main areas:
+## The CrowdIn translation system
+TODO
+
+Resources:
+- ISI produced translations of statistical terms into 31 languages ([link](https://www.isi-web.org/isi.cbs.nl/glossary/index.htm)). Please see issue #6504 for further details.
+## Text positioning
+Translated text may be longer than the original English text. This means that text is overwritten by (or overwrites) other user interface elements. Therefore, the user interface needs to be tested with the translations, and any positioning issues need to be resolved.
+TODO
+## Translation mechanism
+This is the mechanism, used by all languages, that facilitates the switching and display of the different translations.
+TODO
