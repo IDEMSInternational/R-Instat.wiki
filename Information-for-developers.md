@@ -25,10 +25,7 @@ By default, the R-Instat user interface displays English language text. The Opti
 
 The R-Instat translation system consists of three main areas:
 ## The CrowdIn translation system
-TODO
-
-Resources:
-- ISI produced translations of statistical terms into 31 languages ([link](https://www.isi-web.org/isi.cbs.nl/glossary/index.htm)). Please see issue #6504 for further details.
+Please see [Translating R-Instat](https://github.com/africanmathsinitiative/R-Instat/wiki/Translating-R-Instat) for further details.
 ## Text positioning
 Translated text may be longer than the original English text. This means that text is overwritten by (or overwrites) other user interface elements. Therefore, the user interface needs to be tested with the translations, and any positioning issues need to be resolved.
 TODO
