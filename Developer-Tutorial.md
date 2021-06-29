@@ -15,17 +15,27 @@ To setup for R-Instat development, you need the following on your laptop:
  
 1. R (must be the latest version) which you could download from https://cran.r-project.org/
 2. RStudio which you could download from https://www.rstudio.com/products/rstudio/download/
-3. Visual Studio Community 2015 (https://www.visualstudio.com/vs-2015-product-editions) The download file is small but the installation process requires continuous internet access. If this is an issue, you may want to find an image file for Visual Studio Community 2015 which could be installed offline. 4. Create a GitHub account if you don’t have one already at https://github.com/
-4. Log in your GitHub account and create your own **fork** of the R-Instat project at: https://github.com/africanmathsinitiative/R-Instat by clicking the fork button on your top right and selecting your account.
-5. Install the GitHub Extension for Visual Studio by downloading it at https://visualstudio.github.com/
-6. Create a local copy of the R-Instat project on your machine (**Cloning**). To Clone follow this procedure: - 
+3. Visual Studio Community 2019 (https://visualstudio.microsoft.com/vs/) The download file is small but the installation process requires continuous internet access to the end.    
+4. Once the small installer has downloaded, navigate to where it has been downloaded, and run it.   
+5. You will see a similar dialog to the one below. It will be downloading necessary files for installation  
+   
+|Figure 1: Installation|  
+|--------------------|  
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Installer.jpg)|   
+6.	After all the files are downloaded another dialog similar to the one below will pop up. Please check **.NET desktop development** and at the bottom select **Download then install** (the highlighted ones) and click install.  
+  
+|Figure2: .NET Desktop Development|  
+|---------------------|    
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/.NET.jpg)|
+ 
+  
 >a)Open your remote repository from https://github.com/yourusername/R-Instat. You will see an interface similar to the one below.  
 >b)Click on the green **Clone or download** button on the right. A small box appears below it.   
 >c)Copy the URL to your repository.
   
 |Fig.1 Cloning|
 |--------------------|
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/setup.PNG)|
+![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/.NET.jpg)
  
 
  
