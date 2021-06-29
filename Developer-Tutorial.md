@@ -140,10 +140,11 @@ To add controls on the dialog;-
 
 1.	Scroll through the toolbox, find the required control (in our case we need ucrSelectorByDataFrameAddRemove). Drag and drop the control on the desired position on the dialog.  Select the control, and on the properties window change the name property to **ucrSummaryTestSelector**. Do the same for the single receiver and call it **ucrSummaryTestReceiver** and base buttons. Our base buttons always have the name **ucrBase**.   
 2.	On top of the ucrSummaryTestReceiver, add a control from the toolbar called Label by dragging it in the same way. Change its Name property to **lblSelectedColumn** and the Text property to “Selected Column” (the value of text property is what the user will see on the control). Naming conventions for VB.NET controls may be found here which we mostly follow:-  https://msdn.microsoft.com/en-us/library/aa263493(v=vs.60).aspx  
+3.	You should now have a dialog looking like this  
 
-
-
-
+|Figure 15: A dialog with controls|  
+|-------------------|   
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/dlgWitcontrls.jpg)| 
  
  
 
