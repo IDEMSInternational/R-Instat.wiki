@@ -82,11 +82,22 @@ To get yourself set up to do the testing
 5.	For example, if I want to test the first PR on the list, which was opened by **Shadrack Kibet** – I need to double click on it.   
 6.	The pane will load the changes made by Shadrack as shown below  
 
-|Figure 7: Merging pull a request|  
+|Figure 8: Merging a pull request|  
 |--------------------------------|  
 |![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/pane.jpg)|  
 7.	To pull the changes to your local machine, click on the link **Check out to pr/5858-enabled-summary**. This means that it will create a branch locally which will have these changes. If a dialog comes up saying there are changes in some files made outside of your solution, and asks to reload – Select **Reload All**.  
-8.	Now a new branch has been created in your local machine with the changes from Shadrack. You can confirm this by clicking on the **Team Explorer then Branches**. You will realize there is a new branch with a name similar to Shadrack’s PR title. #
+8.	Now a new branch has been created in your local machine with the changes from Shadrack. You can confirm this by clicking on the **Team Explorer then Branches**. You will realize there is a new branch with a name similar to Shadrack’s PR title. #  
+
+|Figure 9: Creating a branch|  
+|----------------------|   
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Branches.jpg)|  
+
+9.	Now you are all set, click on start and test the changes made.   
+10.	Once you are certain the changes work as required, Click on the GitHub tab again and click on the **Add a review** you can leave a review or a comment using the text box that appears as shown below. Three things you can do are – Comment only to just add a comment- Approve- Meaning the changes work okay and no bugs were found, Request changes- meaning the changes work but not as per the specifications, and so more changes are needed.  
+
+|Figure 10: Adding a review|  
+|------------------|
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Review.jpg)| 
  
  
 
