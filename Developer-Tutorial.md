@@ -129,7 +129,19 @@ e)	Start Position to CenterScreen
 
 |Figu 14: Setting the properties of a dialog|  
 |-----------------------|
-![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Properties.JPG) 
+![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Properties.JPG)  
+
+Currently, we have an empty dialog with no controls on it. Let’s look at how to add controls to the dialog.   
+
+ ## Adding Controls to a dialog.  
+In our dlgSummaryTest, we will need the dialog to have simply a selector, a receiver, and the base buttons. The dialog will run a simple command: calculating the summary of an individual column, hence we need a single receiver.   
+
+To add controls on the dialog;-  
+
+1.	Scroll through the toolbox, find the required control (in our case we need ucrSelectorByDataFrameAddRemove). Drag and drop the control on the desired position on the dialog.  Select the control, and on the properties window change the name property to **ucrSummaryTestSelector**. Do the same for the single receiver and call it **ucrSummaryTestReceiver** and base buttons. Our base buttons always have the name **ucrBase**.   
+2.	On top of the ucrSummaryTestReceiver, add a control from the toolbar called Label by dragging it in the same way. Change its Name property to **lblSelectedColumn** and the Text property to “Selected Column” (the value of text property is what the user will see on the control). Naming conventions for VB.NET controls may be found here which we mostly follow:-  https://msdn.microsoft.com/en-us/library/aa263493(v=vs.60).aspx  
+
+
 
 
  
