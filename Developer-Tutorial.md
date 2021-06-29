@@ -100,13 +100,26 @@ To get yourself set up to do the testing
 |![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Review.jpg)|   
 
 
-##Using VB.Net – your first dialog.  
+##  Using VB.Net – your first dialog.  
 In R-Instat, we use modal dialog boxes (Windows Forms) as a way of interacting with the user to retrieve information. Below are examples of dialog boxes in R-Instat. The main controls of our dialogs include a Selector, Receiver (Single or Multiple), and the Base Buttons. Other controls are added as needed.  
 The selector contains available variables (or other objects e.g. graphs) from a data frame. Receivers indicate the selected variable for use in the analysis.  
 
 |Figure 11: Components of a dialog|  
 |----------------------|  
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/dialog.JPG)|
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/dialog.JPG)|  
+
+Now, let’s look at how to create your first dialog.   
+1.	Open Visual Studio and load up the Instat project. From the **Project** menu, click **Add Windows Form** and give it an appropriate name from the dialog that appears. All our dialogs start with the prefix dlg. For our case, let’s call our dialog **dlgSummaryTest** and click **Add**.   
+
+|Figure 12: Creating a dialog|  
+|-----------------|   
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Firstdlg.jpg)|  
+
+
+|Figure 13: Naming a dialog|  
+|--------------------------|
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Summarydlg.jpg)|   
+
 
  
  
@@ -147,7 +160,7 @@ The selector contains available variables (or other objects e.g. graphs) from a 
 
 
 
-Currently we have an empty dialog with no controls on it. Let’s look at how to add controls to the dialog. 
+Currently, we have an empty dialog with no controls on it. Let’s look at how to add controls to the dialog. 
 
 
 
