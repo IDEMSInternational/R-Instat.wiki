@@ -76,7 +76,17 @@ To get yourself set up to do the testing
 
 |Figure 7: Github Extension|  
 |--------------------------|
-| ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Extension.jpg)|  
+| ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Extension.jpg)|   
+
+4.	This tab now shows a list of Pull Requests that have been opened by the developers. This list corresponds to the PRs on - https://github.com/africanmathsinitiative/R-Instat/pulls.    
+5.	For example, if I want to test the first PR on the list, which was opened by **Shadrack Kibet** – I need to double click on it.   
+6.	The pane will load the changes made by Shadrack as shown below  
+
+|Figure 7: Merging pull a request|  
+|--------------------------------|  
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/pane.jpg)|  
+7.	To pull the changes to your local machine, click on the link **Check out to pr/5858-enabled-summary**. This means that it will create a branch locally which will have these changes. If a dialog comes up saying there are changes in some files made outside of your solution, and asks to reload – Select **Reload All**.  
+8.	Now a new branch has been created in your local machine with the changes from Shadrack. You can confirm this by clicking on the **Team Explorer then Branches**. You will realize there is a new branch with a name similar to Shadrack’s PR title. #
  
  
 
