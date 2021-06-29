@@ -26,68 +26,64 @@ To setup for R-Instat development, you need the following on your laptop:
   
 |Figure2: .NET Desktop Development|  
 |---------------------|    
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/.NET.jpg)|
- 
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/.NET.jpg)|  
   
->a)Open your remote repository from https://github.com/yourusername/R-Instat. You will see an interface similar to the one below.  
->b)Click on the green **Clone or download** button on the right. A small box appears below it.   
->c)Copy the URL to your repository.
+7.  	Install the GitHub Extension for Visual Studio by downloading it at https://visualstudio.github.com/  
+ 
+8.	Create a GitHub account if you don’t have one already at https://github.com/  
   
-|Fig.1 Cloning|
-|--------------------|
-![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/.NET.jpg)
- 
+9. 	Log in to your GitHub account and create your own fork of the R-Instat project at: https://github.com/africanmathsinitiative/R-Instat by clicking the fork button on your top right and selecting your account.  
+
+10. Create a local copy of the R-Instat project on your machine (Cloning). To Clone follow this procedure: -   
+a)	Open your remote repository from https://github.com/yourusername/R-Instat. You will see an interface similar to the one below.  
+b)	Click on the green Clone or download button on the right. A small box appears below it.   
+c)	Copy the URL to your repository.   
+
+|Figure 3: Cloning|  
+|-----------------|  
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/clone.jpg)|  
+
+11. From your start menu, open Visual Studio. You will find an interface like the one below. On the bottom left side of the screen, click on Team Explorer to view GitHub connections manager.   
+
+|Figure 4: Explorer|  
+|------------------|  
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Explorer.jpg)|  
+
+12. The Team Explorer should be similar to the screenshot below. Click on the Manage Connections button, the green plug-like button on the top of the team explorer window. Then Click on the Clone link and paste the URL you copied from GitHub on the yellow textbox, then click the Clone button below it. (This might take some minutes)  
+
+|Figure 5: Team Explorer|  
+|-----------------------|    
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/TeamExplorer.JPG)|  
 
  
+## Testing work done by other developers  
+Every developer is assigned programming tasks. Once they have made all required changes to the software, they carry out the following processes;  
+1.	They commit the changes   
+2.	They push the changes   
+3.	They open a Pull Request so that it can be merged into the master 
+(Don’t worry about them for the moment, you will learn them as you go by)   
+
+You can view the list of open R-Instat Pull requests here - https://github.com/africanmathsinitiative/R-Instat/pulls. Each of these pull requests includes some changes to the soft3ware that need to be checked/reviewed before they are merged into the master.   
  
-7. From your start menu, open Visual Studio. You will find an interface like the one below. On the bottom left side of the screen, click on **Team Explorer** to view GitHub connections manager. 
+To get yourself set up to do the testing   
+1.	Open your visual Studio 2019  
+2.	From your visual studio, (Assuming you downloaded and installed GitHub Extension for Visual Studio), go to **View>Other Windows>Github**   
+   
+|Figure 6: Testing|    
+|-----------------|      
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Testing.jpg)|   
+3.	You should now see a new tab – Github-  on your left-hand side pane with Team Explorer and Solution Explorer.   
 
-| Fig2. Start Menu |
-|---------------------|
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/startmenu.PNG)|
+|Figure 7: Github Extension|  
+|--------------------------|
+| ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Extension.jpg)|  
+ 
  
 
- 
-8. The **Team Explorer** should be similar to the screen shot below. Click on the **Manage Connections** button, the green plug-like button on the top of the team explorer window. Then Click on the **Clone** link and paste the URL you copied from GitHub on the yellow textbox, then click Clone button below it. (This might take some minutes)
+  
 
-|Fig3. Team Explorer|
-|----------------------|
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/teamexplorer.PNG)|
  
 
-9. You will also need to download the R packages used in R-Instat.
-
-a) open `R-Instat\instat\static\InstatObject\R\RSetup.R` in RStudio and run everything before the line:
-
-`load_R_Instat_packages <- function() {`
-
-b) Then run `packages_not_installed()` and install all these packages i.e. `install.packages(packages_not_installed())`.
-
-
-c) Rerun `packages_not_installed()` to confirm nothing is needed. You may need to restart R and run multiple times and rerun the install.
-
-
-d) **Close RStudio before running R-Instat to check it runs without any messages.**
-
-## Using VB.Net – your first dialog.  
-In R-Instat, we use modal dialog boxes (Windows Forms) as a way of interacting with the user to retrieve information. Below are examples of dialog boxes in R-Instat. The main controls of our dialogs include a Selector, Receiver (Single or Multiple) and the Base Buttons. Other controls are added as needed.
-The selector contains available variables (or other objects e.g. graphs) from a data frame. Receivers indicate the selected variable for use in analysis.
-
-|Fig4. Polynomial|
-|-----------------|
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/firstdialog.PNG)|
-
-|Fig.5 One variable|
-|------------------|
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/onevariable.PNG)|
-
-
-
-
-
-
-Now, let’s look at how to create your first dialog. 
-1. Open Visual Studio and load up the Instat project. From the **Project Menu**, click **Add Windows Form** and give it an appropriate name from the dialog that appears. All our dialogs start with the prefix *dlg*. For our case, let’s call our dialog **dlgSummaryTest** and click **Add**.
 
 |Fig.6 dlg summary test|
 |----------------------|
