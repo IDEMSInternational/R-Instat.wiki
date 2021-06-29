@@ -118,7 +118,18 @@ Now, let’s look at how to create your first dialog.
 
 |Figure 13: Naming a dialog|  
 |--------------------------|
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Summarydlg.jpg)|   
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Summarydlg.jpg)|  
+
+2.	From the design view of the form which appears, as shown below, go to the **Properties** window which is on your bottom right, and change the following properties:   
+a)	FormBorderStyle to FixedToolWindow  
+b)	Maximizebox to False  
+c)	Minimizebox to False  
+d)	Text to an appropriate dialog name, in this case, I will call it “Summary Test”  
+e)	Start Position to CenterScreen   
+
+|Figu 14: Setting the properties of a dialog|  
+|-----------------------|
+![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Properties.JPG) 
 
 
  
