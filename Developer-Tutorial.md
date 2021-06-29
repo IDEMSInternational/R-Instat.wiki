@@ -97,7 +97,17 @@ To get yourself set up to do the testing
 
 |Figure 10: Adding a review|  
 |------------------|
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Review.jpg)| 
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Review.jpg)|   
+
+
+##Using VB.Net – your first dialog.  
+In R-Instat, we use modal dialog boxes (Windows Forms) as a way of interacting with the user to retrieve information. Below are examples of dialog boxes in R-Instat. The main controls of our dialogs include a Selector, Receiver (Single or Multiple), and the Base Buttons. Other controls are added as needed.  
+The selector contains available variables (or other objects e.g. graphs) from a data frame. Receivers indicate the selected variable for use in the analysis.  
+
+|Figure 11: Components of a dialog|  
+|----------------------|  
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/dialog.JPG)|
+
  
  
 
