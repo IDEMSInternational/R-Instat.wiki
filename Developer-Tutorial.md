@@ -146,72 +146,13 @@ To add controls on the dialog;-
 |-------------------|   
 |![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/dlgWitcontrls.jpg)| 
  
- 
-
-  
-
- 
-
-
-|Fig.6 dlg summary test|
-|----------------------|
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/dlgsummarytest.PNG)|
-
-|Fig.7 Add new item|
-|------------------|
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/addnewitem.PNG)|
-
-
-
-2. From the design view of the form which appears, as shown below, go to the **Properties** window which is on your bottom right and change the following properties:
->a) FormBorderStyle to FixedToolWindow  
->b) Maximizebox to False  
->c) Minimizebox to False  
->d) Text to an appropriate dialog name, in this case I will call it “Summary Test”  
->e) Start Position to CenterScreen  
-
-|Fig.8 Design view|
-|-------------------|
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/dessignview.PNG)|
-
-**Toolbox** - Contains controls that are used in the dialogs. ucr indicates custom controls created by R-Instat developers.  
-**Solution Explorer** - Shows available items on current project.  
-**Properties Window** - Shows the properties of a selected form or control.  
-
-
-
-
-
-
-
-Currently, we have an empty dialog with no controls on it. Let’s look at how to add controls to the dialog. 
-
-
-
-
-## Adding Controls to a dialog. 
-
-In our **dlgSummaryTest**, we will need the dialog to have simply a selector, a receiver and the base buttons. The dialog will run a simple command: *calculating the summary of an individual column*, hence we need a single receiver.  
-
-To add controls on the dialog;-  
-
-1. Scroll through the toolbox, find the required control (in our case we need *ucrSelectorByDataFrameAddRemove*). Drag and drop the control on the desired position on the dialog.  Select the control, and on the properties window change the name property to **ucrSummaryTestSelector**. Do the same for the single receiver and call it **ucrSummaryTestReceiver** and base buttons. Our base buttons always have the name **ucrBase**. 
-2. On top of the *ucrSummaryTestReceiver*, add a control from the tool bar called Label by dragging it in the same way. Change its Name property to **lblSelectedColumn** and the text property to “Selected Column” (the value of text property is what the user will see on the control). Naming conventions for VB.NET controls may be found here which we mostly follow :-  https://msdn.microsoft.com/en-us/library/aa263493(v=vs.60).aspx
-3. You should now have a dialog looking like this 
-
-|Fig.9 Add Controls|
-|------------------|
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/summarytest.PNG)|
-
-
-
 
 ## Adding Code to the dialog.   
 Once we have the design of our dialog created, we need to add functionality to it and the controls we’ve added. We can do this by adding code to the dialog to do what we want. 
 
 For our example we need our dialog to be able to give us a summary of a single column by using the **summary()** function in R. So how do we do this?
 
-To add code to a dialog, double click on the dialog or press F7 to view its code.  This opens the code editor with these lines. In VB.NET we use subroutines to do “things” when events happen. The below code is a subroutine called **dlgSummaryTest_Load** which handles the event **Load**. This means that any code inside this sub routine will be executed when the dialog Summary Test loads i.e. when the Load event happens. 
+To add code to a dialog, double click on the dialog or press F7 to view its code.  This opens the code editor with these lines. In VB.NET we use subroutines to do “things” when events happen. The below code is a subroutine called **dlgSummaryTest_Load** which handles the event **Load**. This means that any code inside this subroutine will be executed when the dialog Summary Test loads i.e. when the Load event happens. 
 
 ```r
 ``Public Class dlgSummaryTest  
@@ -224,7 +165,7 @@ To add code to a dialog, double click on the dialog or press F7 to view its code
  
 Below is the code for our dialog which makes the dialog functional. 
 
-|Fig.10 Adding Code to Dialog|
+|Figure 16: Adding Code to Dialog|
 |----------------------------|
 |![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/summarytest2.PNG)|  
 
