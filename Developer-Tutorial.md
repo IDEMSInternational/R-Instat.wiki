@@ -26,10 +26,9 @@ To setup for R-Instat development, you need the following on your laptop:
   
 |Figure2: .NET Desktop Development|  
 |---------------------|    
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/.NET.jpg)|  
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/.NET.jpg)|    
   
-7.  	Install the GitHub Extension for Visual Studio by downloading it at https://visualstudio.github.com/  
- 
+ 7.	Log in your GitHub account and create your own fork of the R-Instat project at: https://github.com/africanmathsinitiative/R-Instat by clicking the fork button on your top right and selecting your account.
 8.	Create a GitHub account if you don’t have one already at https://github.com/  
   
 9. 	Log in to your GitHub account and create your own fork of the R-Instat project at: https://github.com/africanmathsinitiative/R-Instat by clicking the fork button on your top right and selecting your account.  
