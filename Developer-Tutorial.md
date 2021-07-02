@@ -187,11 +187,12 @@ First, you need to add the code below which is the license for our open source p
 'You should have received a copy of the GNU General Public License 
 'along with this program.  If not, see <http://www.gnu.org/licenses/>.
 Public Class dlgSummaryTest
-'We define a Boolean to know if the dialog is opening for the first time
+    'We define a Boolean to know if the dialog is opening for the first time
     Private bFirstLoad As Boolean = True
-'We define a Boolean to know if the dialog is being reset
+    'We define a Boolean to know if the dialog is being reset
     Private bReset As Boolean = True
-'We define an object of class RFunction which is a VB.NET class defined to represent an R function that a dialog will run
+    'We define an object of class RFunction which is a VB.NET class defined to represent an R function 
+    'that a dialog will run
     Private clsSummaryFunction As New RFunction
  
     Private Sub dlgSummaryTest_Load(sender As Object, e As EventArgs) Handles MyBase.Load
@@ -203,58 +204,67 @@ Public Class dlgSummaryTest
         If bReset Then
             SetDefaults()
         End If
-'We always set the R code for the controls. This sub updates the values of the dialog controls so that they in sync with the values in the RFunction.
+        'We always set the R code for the controls. This sub updates the values of the dialog controls so
+        'that they in sync with the values in the RFunction.
         SetRCodeForControls(bReset)
         bReset = False
-'We always translate the dialog in case the language has been changed
+        'We always translate the dialog in case the language has been changed
         autoTranslate(Me)
-'We finally test and set the Ok button to be enabled or disabled.
+        'We finally test and set the Ok button to be enabled or disabled.
         TestOkEnabled()
-        End If
     End Sub
  
     'This sub sets initial values for the controls on the dialog
     Private Sub InitialiseDialog()
-         'Sets the R parameter linked to this control.
-         'In this case, the receiver will contain the variable to summarise. In the R command `summary` the parameter of the object to summarise is called `object`
-         'Therefore, we set the parameter of the receiver as a New RParameter object with name `object`. The 0 is the position of the parameter in the R function, with the first parameter being 0.
- ucrSummaryTestReceiver.SetParameter(New RParameter("object", 0))
-         'Sets the type of information we want from the receiver to be passed to R. The `IsRFunction` indicates that the parameter should be the column of data with name as in the receiver. The alternative is `IsString` which will just pass the text displayed in the receiver.
+        'Sets the R parameter linked to this control.
+        'In this case, the receiver will contain the variable to summarise. In the R command `summary` 
+        'the parameter of the object to summarise is called `object`
+        'Therefore, we set the parameter of the receiver as a New RParameter object with name `object`. 
+        'The 0 is the position of the parameter in the R function, with the first parameter being 0.
+        ucrSummaryTestReceiver.SetParameter(New RParameter("object", 0))
+        'Sets the type of information we want from the receiver to be passed to R. The `IsRFunction` 
+        'indicates that the parameter should be the column of data with name as in the receiver. The
+        'alternative is `IsString` which will just pass the text displayed in the receiver.
         ucrSummaryTestReceiver.SetParameterIsRFunction()
 
-'Links the selector to the receiver
+        'Links the selector to the receiver
         ucrSummaryTestReceiver.Selector = ucrSummaryTestSelector 
- 'Sets the receiver as the current receiver, ready to accept variables
+        'Sets the receiver as the current receiver, ready to accept variables
         ucrSummaryTestReceiver.SetMeAsReceiver()
 
- 'Sets the help page ID for the dialog
- 'We don’t know this yet for our dialog so we comment out the line
-        ucrBaseDescribeOneVar.iHelpTopicID =
+        'Sets the help page ID for the dialog
+        'We don’t know this yet for our dialog so we comment out the line
+        'ucrBaseDescribeOneVar.iHelpTopicID =
 
- 'This sets the type of output for our function that will be displayed in the output window. 2 indicates that there will be text output.
-'clsRsyntax manages the R script that the dialog will run.
- ucrBase.clsRsyntax.iCallType = 2
+        'This sets the type of output for our function that will be displayed in the output window. 
+        '2 indicates that there will be text output.
+        'clsRsyntax manages the R script that the dialog will run.
+        ucrBase.clsRsyntax.iCallType = 2
    End Sub
 
     'This sub sets the defaults for the function the dialog runs
     Private Sub SetDefaults()
-     'Resets the summary function so that all previous information is cleared
+        'Resets the summary function so that all previous information is cleared
         clsSummaryFunction = New RFunction        
-     'Resets the selector so that the current data frame in the spreadsheet is selected by default.
+        'Resets the selector so that the current data frame in the spreadsheet is selected by default.
         ucrSummaryTestSelector.Reset()
 
-     'Sets the name of the R command for our function.
+        'Sets the name of the R command for our function.
         clsSummaryFunction.SetRCommand("summary")
-     'Adds any default parameters to our function.
-     'This is adding: `maxsum = 7, na.rm = FALSE` to our function.
+        'Adds any default parameters to our function.
+        'This is adding: `maxsum = 7, na.rm = FALSE` to our function.
         clsSummaryFunction.AddParameter("maxsum", 7, iPosition:=1)
         clsSummaryFunction.AddParameter("na.rm", "FALSE", iPosition:=2)
 
-     'Sets the main (base) R command of the R syntax, meaning that clsSummaryFunction is the main function this dialog will run.
+        'Sets the main (base) R command of the R syntax, meaning that clsSummaryFunction is the 
+        'main function this dialog will run.
         ucrBaseDescribeOneVar.clsRsyntax.SetBaseRFunction(clsSummaryFunction)
     End Sub
 
-    'The links the controls on the dialog to the RFunctions the dialog will run. During the linking process, the controls will read the RFunction that it has been assigned and update its value based on the value so that the RFunctions stored in the dialog are in sync with the values the control displays on the dialog to the user.
+    'The links the controls on the dialog to the RFunctions the dialog will run. During the linking 
+    'process, the controls will read the RFunction that it has been assigned and update its value based 
+    'on the value so that the RFunctions stored in the dialog are in sync with the values the control 
+    'displays on the dialog to the user.
     'In this example, we only have one control which links to a parameter in the function.
     Private Sub SetRCodeForControls(bReset As Boolean)
         ucrSummaryTestReceiver.SetRCode(clsSummaryFunction, bReset)
@@ -262,7 +272,7 @@ Public Class dlgSummaryTest
 
     'Enables/disables Ok depending on whether the required information is complete on the dialog.
     'In our example, if the receiver is not empty, Ok can be clicked.
-   Private Sub TestOkEnabled()
+    Private Sub TestOkEnabled()
         If ucrSummaryTestReceiver.IsEmpty Then
             ucrBase.OKEnabled(False)
         Else
@@ -270,14 +280,17 @@ Public Class dlgSummaryTest
         End If
     End Sub
 
-    'This handles the ClickReset event of ucrBase, which is triggered when the Reset button is clicked. Here we set the defaults, set the R code for the controls and run TestOKEnabled().
+    'This handles the ClickReset event of ucrBase, which is triggered when the Reset button is clicked. 
+    'Here we set the defaults, set the R code for the controls and run TestOKEnabled().
     Private Sub ucrBase_ClickReset(sender As Object, e As EventArgs) Handles ucrBase.ClickReset
         SetDefaults()
         SetRCodeForControls(True)
         TestOKEnabled()
     End Sub
 
-    'This handles the ControlContentsChanged event of ucrSummaryTestReceiver. This event is triggered when the contents of the receiver control changes in any way. Which is why it is necessary to run TestOKEnabled() on this event.
+    'This handles the ControlContentsChanged event of ucrSummaryTestReceiver. This event is triggered 
+    'when the contents of the receiver control changes in any way. Which is why it is necessary to run 
+    'TestOKEnabled() on this event.
     Private Sub Controls_ControlContentsChanged(ucrChangedControl As ucrCore) Handles ucrSummaryTestReceiver.ControlContentsChanged
         TestOKEnabled()
     End Sub
