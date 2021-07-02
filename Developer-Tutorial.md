@@ -27,13 +27,12 @@ To setup for R-Instat development, you need the following on your laptop:
 |Figure2: .NET Desktop Development|  
 |---------------------|    
 |![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/.NET.jpg)|    
+ 
+7.	Create a GitHub account if you don’t have one already at https://github.com/  
   
- 7.	Log in your GitHub account and create your own fork of the R-Instat project at: https://github.com/africanmathsinitiative/R-Instat by clicking the fork button on your top right and selecting your account.
-8.	Create a GitHub account if you don’t have one already at https://github.com/  
-  
-9. 	Log in to your GitHub account and create your own fork of the R-Instat project at: https://github.com/africanmathsinitiative/R-Instat by clicking the fork button on your top right and selecting your account.  
+8. 	Log in to your GitHub account and create your own fork of the R-Instat project at: https://github.com/africanmathsinitiative/R-Instat by clicking the fork button on your top right and selecting your account.  
 
-10. Create a local copy of the R-Instat project on your machine (Cloning). To Clone follow this procedure: -   
+9. Create a local copy of the R-Instat project on your machine (Cloning). To Clone follow this procedure: -   
 a)	Open your remote repository from https://github.com/yourusername/R-Instat. You will see an interface similar to the one below.  
 b)	Click on the green Clone or download button on the right. A small box appears below it.   
 c)	Copy the URL to your repository.   
@@ -42,13 +41,13 @@ c)	Copy the URL to your repository.
 |-----------------|  
 |![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/clone.jpg)|  
 
-11. From your start menu, open Visual Studio. You will find an interface like the one below. On the bottom left side of the screen, click on Team Explorer to view GitHub connections manager.   
+10. From your start menu, open Visual Studio. You will find an interface like the one below. On the bottom left side of the screen, click on Team Explorer to view GitHub connections manager.   
 
 |Figure 4: Explorer|  
 |------------------|  
 |![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Explorer.jpg)|  
 
-12. The Team Explorer should be similar to the screenshot below. Click on the Manage Connections button, the green plug-like button on the top of the team explorer window. Then Click on the Clone link and paste the URL you copied from GitHub on the yellow textbox, then click the Clone button below it. (This might take some minutes)  
+11. The Team Explorer should be similar to the screenshot below. Click on the Manage Connections button, the green plug-like button on the top of the team explorer window. Then Click on the Clone link and paste the URL you copied from GitHub on the yellow textbox, then click the Clone button below it. (This might take some minutes)  
 
 |Figure 5: Team Explorer|  
 |-----------------------|    
