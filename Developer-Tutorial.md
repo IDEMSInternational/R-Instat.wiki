@@ -170,7 +170,7 @@ Below is the code for our dialog which makes the dialog functional.
 
 First, you need to add the code below which is the license for our open source project. Make sure to add the rest of the code as well to make the dialog functional. See explanations in the comments above the code.
 
-```r
+```vbnet
 `R- Instat
 `Copyright (C) 2015-2017
 `
@@ -186,19 +186,14 @@ First, you need to add the code below which is the license for our open source p
 `
 `You should have received a copy of the GNU General Public License 
 `along with this program.  If not, see <http://www.gnu.org/licenses/>.
-```
-
-```r
-``Public Class dlgSummaryTest
+`Public Class dlgSummaryTest
 `We define a Boolean to know if the dialog is opening for the first time
     `Private bFirstLoad As Boolean = True
 `We define a Boolean to know if the dialog is being reset
     `Private bReset As Boolean = True
 `We define an object of class RFunction which is a VB.NET class defined to represent an R function that a dialog will run
     `Private clsSummaryFunction As New RFunction
-```
-
-```r
+ 
     ``Private Sub dlgSummaryTest_Load(sender As Object, e As EventArgs) Handles MyBase.Load
         `On first load we initialise the dialog
         `If bFirstLoad Then
@@ -217,9 +212,7 @@ First, you need to add the code below which is the license for our open source p
         TestOkEnabled()
         `End If
     `End Sub
-```
-
-```r
+ 
     'This sub sets initial values for the controls on the dialog
     Private Sub InitialiseDialog()
          `Sets the R parameter linked to this control.
@@ -242,9 +235,7 @@ First, you need to add the code below which is the license for our open source p
 `clsRsyntax manages the R script that the dialog will run.
  ucrBase.clsRsyntax.iCallType = 2
    `End Sub
-```
 
-```r
     `This sub sets the defaults for the function the dialog runs
     Private Sub SetDefaults()
      `Resets the summary function so that all previous information is cleared
@@ -262,17 +253,13 @@ First, you need to add the code below which is the license for our open source p
      `Sets the main (base) R command of the R syntax, meaning that clsSummaryFunction is the main function this dialog will run.
         ucrBaseDescribeOneVar.clsRsyntax.SetBaseRFunction(clsSummaryFunction)
     `End Sub
-```
 
-```r
     `The links the controls on the dialog to the RFunctions the dialog will run. During the linking process, the controls will read the RFunction that it has been assigned and update its value based on the value so that the RFunctions stored in the dialog are in sync with the values the control displays on the dialog to the user.
     `In this example, we only have one control which links to a parameter in the function.
     `Private Sub SetRCodeForControls(bReset As Boolean)
         ucrSummaryTestReceiver.SetRCode(clsSummaryFunction, bReset)
     `End Sub
-```
 
-```r
     `Enables/disables Ok depending on whether the required information is complete on the dialog.
     `In our example, if the receiver is not empty, Ok can be clicked.
    `Private Sub TestOkEnabled()
@@ -282,18 +269,14 @@ First, you need to add the code below which is the license for our open source p
             ucrBase.OKEnabled(True)
         `End If
     `End Sub
-```
 
-```r
     `This handles the ClickReset event of ucrBase, which is triggered when the Reset button is clicked. Here we set the defaults, set the R code for the controls and run TestOKEnabled().
     `Private Sub ucrBase_ClickReset(sender As Object, e As EventArgs) Handles ucrBase.ClickReset
         SetDefaults()
         SetRCodeForControls(True)
         TestOKEnabled()
     `End Sub
-```
 
-```r
     `This handles the ControlContentsChanged event of ucrSummaryTestReceiver. This event is triggered when the contents of the receiver control changes in any way. Which is why it is necessary to run TestOKEnabled() on this event.
     `Private Sub Controls_ControlContentsChanged(ucrChangedControl As ucrCore) Handles ucrSummaryTestReceiver.ControlContentsChanged
         TestOKEnabled()
