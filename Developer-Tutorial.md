@@ -61,7 +61,7 @@ Every developer is assigned programming tasks. Once they have made all required 
 3.	They open a Pull Request so that it can be merged into the master 
 (Don’t worry about them for the moment, you will learn them as you go by)   
 
-You can view the list of open R-Instat Pull requests here - https://github.com/africanmathsinitiative/R-Instat/pulls. Each of these pull requests includes some changes to the soft3ware that need to be checked/reviewed before they are merged into the master.   
+You can view the list of open R-Instat Pull requests here - https://github.com/africanmathsinitiative/R-Instat/pulls. Each of these pull requests includes some changes to the software that need to be checked/reviewed before they are merged into the master.   
  
 To get yourself set up to do the testing   
 1.	Open your visual Studio 2019  
