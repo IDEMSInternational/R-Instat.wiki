@@ -192,26 +192,26 @@ First, you need to add the code below which is the license for our open source p
 `We define a Boolean to know if the dialog is being reset
     `Private bReset As Boolean = True
 `We define an object of class RFunction which is a VB.NET class defined to represent an R function that a dialog will run
-    `Private clsSummaryFunction As New RFunction
+    Private clsSummaryFunction As New RFunction
  
-    ``Private Sub dlgSummaryTest_Load(sender As Object, e As EventArgs) Handles MyBase.Load
-        `On first load we initialise the dialog
-        `If bFirstLoad Then
-            `InitialiseDialog()
-            `bFirstLoad = False
+    Private Sub dlgSummaryTest_Load(sender As Object, e As EventArgs) Handles MyBase.Load
+        'On first load we initialise the dialog
+        If bFirstLoad Then
+            InitialiseDialog()
+            bFirstLoad = False
         `If resetting, we set the defaults
-        `If bReset Then
-            `SetDefaults()
-        `End If
+        If bReset Then
+            SetDefaults()
+        End If
 `We always set the R code for the controls. This sub updates the values of the dialog controls so that they in sync with the values in the RFunction.
-        `SetRCodeForControls(bReset)
-        `bReset = False
+        SetRCodeForControls(bReset)
+        bReset = False
 `We always translate the dialog in case the language has been changed
         autoTranslate(Me)
 `We finally test and set the Ok button to be enabled or disabled.
         TestOkEnabled()
-        `End If
-    `End Sub
+        End If
+    End Sub
  
     'This sub sets initial values for the controls on the dialog
     Private Sub InitialiseDialog()
@@ -234,7 +234,7 @@ First, you need to add the code below which is the license for our open source p
  `This sets the type of output for our function that will be displayed in the output window. 2 indicates that there will be text output.
 `clsRsyntax manages the R script that the dialog will run.
  ucrBase.clsRsyntax.iCallType = 2
-   `End Sub
+   End Sub
 
     `This sub sets the defaults for the function the dialog runs
     Private Sub SetDefaults()
@@ -256,32 +256,32 @@ First, you need to add the code below which is the license for our open source p
 
     `The links the controls on the dialog to the RFunctions the dialog will run. During the linking process, the controls will read the RFunction that it has been assigned and update its value based on the value so that the RFunctions stored in the dialog are in sync with the values the control displays on the dialog to the user.
     `In this example, we only have one control which links to a parameter in the function.
-    `Private Sub SetRCodeForControls(bReset As Boolean)
+    Private Sub SetRCodeForControls(bReset As Boolean)
         ucrSummaryTestReceiver.SetRCode(clsSummaryFunction, bReset)
-    `End Sub
+    End Sub
 
     `Enables/disables Ok depending on whether the required information is complete on the dialog.
     `In our example, if the receiver is not empty, Ok can be clicked.
-   `Private Sub TestOkEnabled()
-       ` If ucrSummaryTestReceiver.IsEmpty Then
+   Private Sub TestOkEnabled()
+        If ucrSummaryTestReceiver.IsEmpty Then
             ucrBase.OKEnabled(False)
-        `Else
+        Else
             ucrBase.OKEnabled(True)
-        `End If
-    `End Sub
+        End If
+    End Sub
 
     `This handles the ClickReset event of ucrBase, which is triggered when the Reset button is clicked. Here we set the defaults, set the R code for the controls and run TestOKEnabled().
-    `Private Sub ucrBase_ClickReset(sender As Object, e As EventArgs) Handles ucrBase.ClickReset
+    Private Sub ucrBase_ClickReset(sender As Object, e As EventArgs) Handles ucrBase.ClickReset
         SetDefaults()
         SetRCodeForControls(True)
         TestOKEnabled()
-    `End Sub
+    End Sub
 
     `This handles the ControlContentsChanged event of ucrSummaryTestReceiver. This event is triggered when the contents of the receiver control changes in any way. Which is why it is necessary to run TestOKEnabled() on this event.
-    `Private Sub Controls_ControlContentsChanged(ucrChangedControl As ucrCore) Handles ucrSummaryTestReceiver.ControlContentsChanged
+    Private Sub Controls_ControlContentsChanged(ucrChangedControl As ucrCore) Handles ucrSummaryTestReceiver.ControlContentsChanged
         TestOKEnabled()
-    `End Sub
-`End Class
+    End Sub
+End Class
 ```
 
 ## Key Principles – Code Repetition and Consistency
