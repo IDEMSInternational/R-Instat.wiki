@@ -41,19 +41,17 @@ c)	Copy the URL to your repository.
 |-----------------|  
 |![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/clone.jpg)|  
 
-10. From your start menu, open Visual Studio. You will find an interface like the one below. On the bottom left side of the screen, click on Team Explorer to view GitHub connections manager.   
+10. From your start menu, open Visual Studio. You will find an interface like the one below. On the right side of the screen, click on **Clone a repository**. Paste the link you copied from github to **Repository location**. Then Click **clone**. This will take some times. A nother method is shown in figure 5 below. To get there, click on **Continue without code**.
 
 |Figure 4: Explorer|  
 |------------------|  
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Explorer.jpg)|  
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Explorer.PNG)|
 
 11. The Team Explorer should be similar to the screenshot below. Click on the Manage Connections button, the green plug-like button on the top of the team explorer window. Then Click on the Clone link and paste the URL you copied from GitHub on the yellow textbox, then click the Clone button below it. (This might take some minutes)  
 
 |Figure 5: Team Explorer|  
 |-----------------------|    
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/TeamExplorer.JPG)|  
-
- 
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Team%20Explorer.PNG)|
 ## Testing work done by other developers  
 Every developer is assigned programming tasks. Once they have made all required changes to the software, they carry out the following processes;  
 1.	They commit the changes   
