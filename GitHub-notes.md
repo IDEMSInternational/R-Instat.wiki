@@ -22,6 +22,8 @@ In R-Instat PR #6557, some files had been accidentally changed and added to the 
         - ace8d37e6665513f12a7afc0c70b1c2185b4af20
     - Check out, from the fork commit, all the files that you wish to roll back
         - $ git checkout ace8d37e6665513f12a7afc0c70b1c2185b4af20 -- dlgImportDataset.vb dlgNewDataFrame.vb dlgOpenNetCDF.vb dlgVisualizeData.vb ucrFilePath.vb
+    - Note: If '--fork-point' does not work then you can use the branch name instead, e.g.:
+        - git merge-base master pr/6558-french-translation-updates-prepare-menu-up-to-view-labels-levels
 - In Visual Studio
     - Go to Git changes tab
         - Commit and push the changed files
