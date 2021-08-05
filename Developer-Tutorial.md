@@ -43,9 +43,9 @@ c)	Copy the URL to your repository.
 
 10. From your start menu, open Visual Studio. You will find an interface like the one below. On the right side of the screen, click on **Clone a repository**. Paste the link you copied from github to **Repository location**. Then Click **clone**. This will take some times. A nother method is shown in figure 5 below. To get there, click on **Continue without code**.
 
-|Figure 4: Explorer|  
+|Figure 4: Visual Studio Interface|  
 |------------------|  
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Explorer.PNG)|
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/VB.PNG)|
 
 11. The Team Explorer should be similar to the screenshot below. Click on the Manage Connections button, the green plug-like button on the top of the team explorer window. Then Click on the Clone link and paste the URL you copied from GitHub on the yellow textbox, then click the Clone button below it. (This might take some minutes)  
 
