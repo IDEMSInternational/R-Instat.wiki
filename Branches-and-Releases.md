@@ -34,7 +34,7 @@ _Incremented if:_
 _Incremented if:_
 * Small bug fixes only (Hotfix)
 * Changes made to an old supported version
-* Translations
+* Translation changes
  
 ## Release Branches
 
