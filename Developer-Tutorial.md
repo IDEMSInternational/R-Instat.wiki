@@ -8,8 +8,6 @@
 >Key Principles – code repetition and consistency    
 >Testing your dialog     
 
-
-
 ## Getting Setup
 To setup for R-Instat development, you need the following on your laptop:
  
@@ -52,6 +50,16 @@ c)	Copy the URL to your repository.
 |Figure 5: Team Explorer|  
 |-----------------------|    
 |![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Team%20Explorer.PNG)|
+
+## Installing Package System.Data.SQLite
+
+After pulling changes from R-Instat master into your branch during testing process, something pops up that will not allow you to proceed with the process. This bug appears when you start R-Instat.See the figure below:
+
+|Figure 6: Bug produced before installing Package System.Data.SQLite|
+|----------------------|
+
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/dll_bug.PNG)|
+
 ## Testing work done by other developers  
 Every developer is assigned programming tasks. Once they have made all required changes to the software, they carry out the following processes;  
 1.	They commit the changes   
