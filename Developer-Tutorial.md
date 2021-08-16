@@ -53,12 +53,23 @@ c)	Copy the URL to your repository.
 
 ## Installing Package System.Data.SQLite
 
-After pulling changes from R-Instat master into your branch during testing process, something pops up that will not allow you to proceed with the process. This bug appears when you start R-Instat.See the figure below:
+After pulling changes from R-Instat master into your branch during testing process, something pops up that will not allow you to proceed with the process. This bug appears when you start R-Instat.See the figure below:  
+  
+|Figure 6: Bug produced before installing Package System.Data.SQLite|    
+|----------------------------------------|  
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/dll_bug.PNG)|  
 
-|Figure 6: Bug produced before installing Package System.Data.SQLite|
-|----------------------|
+To install this package, open visual studio and then click on **Tools >NuGet Package Manager>Package Manager Console** as shown in the figure below;  
 
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/dll_bug.PNG)|
+|Figure 7: Installation Process|  
+|------------------------|  
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/installation.PNG)|  
+
+After that now type **Install-Package System.Data.SQLite** as highlighted below and Enter. The screen will remain dormant for a while before the installation process begins, just give it time.
+
+|Figure 8: Install-Package System.Data.SQLite|  
+|-------------------------|  
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Highlight.PNG)|  
 
 ## Testing work done by other developers  
 Every developer is assigned programming tasks. Once they have made all required changes to the software, they carry out the following processes;  
@@ -73,12 +84,12 @@ To get yourself set up to do the testing
 1.	Open your visual Studio 2019  
 2.	From your visual studio, (Assuming you downloaded and installed GitHub Extension for Visual Studio), go to **View>Other Windows>Github**   
    
-|Figure 6: Testing|    
+|Figure 9: Testing|    
 |-----------------|      
 |![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Testing.jpg)|   
 3.	You should now see a new tab – Github-  on your left-hand side pane with Team Explorer and Solution Explorer.   
 
-|Figure 7: Github Extension|  
+|Figure 10: Github Extension|  
 |--------------------------|
 | ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Extension.jpg)|   
 
@@ -86,20 +97,20 @@ To get yourself set up to do the testing
 5.	For example, if I want to test the first PR on the list, which was opened by **Shadrack Kibet** – I need to double click on it.   
 6.	The pane will load the changes made by Shadrack as shown below  
 
-|Figure 8: Merging a pull request|  
+|Figure 11: Merging a pull request|  
 |--------------------------------|  
 |![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/pane.jpg)|  
 7.	To pull the changes to your local machine, click on the link **Check out to pr/5858-enabled-summary**. This means that it will create a branch locally which will have these changes. If a dialog comes up saying there are changes in some files made outside of your solution, and asks to reload – Select **Reload All**.  
 8.	Now a new branch has been created in your local machine with the changes from Shadrack. You can confirm this by clicking on the **Team Explorer then Branches**. You will realize there is a new branch with a name similar to Shadrack’s PR title. #  
 
-|Figure 9: Creating a branch|  
+|Figure 12: Creating a branch|  
 |----------------------|   
 |![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Branches.jpg)|  
 
 9.	Now you are all set, click on start and test the changes made.   
 10.	Once you are certain the changes work as required, Click on the GitHub tab again and click on the **Add a review** you can leave a review or a comment using the text box that appears as shown below. Three things you can do are – Comment only to just add a comment- Approve- Meaning the changes work okay and no bugs were found, Request changes- meaning the changes work but not as per the specifications, and so more changes are needed.  
 
-|Figure 10: Adding a review|  
+|Figure 13: Adding a review|  
 |------------------|
 |![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Review.jpg)|   
 
@@ -108,19 +119,19 @@ To get yourself set up to do the testing
 In R-Instat, we use modal dialog boxes (Windows Forms) as a way of interacting with the user to retrieve information. Below are examples of dialog boxes in R-Instat. The main controls of our dialogs include a Selector, Receiver (Single or Multiple), and the Base Buttons. Other controls are added as needed.  
 The selector contains available variables (or other objects e.g. graphs) from a data frame. Receivers indicate the selected variable for use in the analysis.  
 
-|Figure 11: Components of a dialog|  
+|Figure 14: Components of a dialog|  
 |----------------------|  
 |![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/dialog.JPG)|  
 
 Now, let’s look at how to create your first dialog.   
 1.	Open Visual Studio and load up the Instat project. From the **Project** menu, click **Add Windows Form** and give it an appropriate name from the dialog that appears. All our dialogs start with the prefix dlg. For our case, let’s call our dialog **dlgSummaryTest** and click **Add**.   
 
-|Figure 12: Creating a dialog|  
+|Figure 15: Creating a dialog|  
 |-----------------|   
 |![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Firstdlg.jpg)|  
 
 
-|Figure 13: Naming a dialog|  
+|Figure 16: Naming a dialog|  
 |--------------------------|
 |![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Summarydlg.jpg)|  
 
@@ -131,7 +142,7 @@ c)	Minimizebox to False
 d)	Text to an appropriate dialog name, in this case, I will call it “Summary Test”  
 e)	Start Position to CenterScreen   
 
-|Figu 14: Setting the properties of a dialog|  
+|Figu 17: Setting the properties of a dialog|  
 |-----------------------|
 ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Properties.JPG)  
 
@@ -146,7 +157,7 @@ To add controls on the dialog;-
 2.	On top of the ucrSummaryTestReceiver, add a control from the toolbar called Label by dragging it in the same way. Change its Name property to **lblSelectedColumn** and the Text property to “Selected Column” (the value of text property is what the user will see on the control). Naming conventions for VB.NET controls may be found here which we mostly follow:-  https://msdn.microsoft.com/en-us/library/aa263493(v=vs.60).aspx  
 3.	You should now have a dialog looking like this  
 
-|Figure 15: A dialog with controls|  
+|Figure 18: A dialog with controls|  
 |-------------------|   
 |![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/dlgWitcontrls.jpg)| 
  
@@ -169,7 +180,7 @@ To add code to a dialog, double click on the dialog or press F7 to view its code
  
 Below is the code for our dialog which makes the dialog functional. 
 
-|Figure 16: Adding Code to Dialog|
+|Figure 19: Adding Code to Dialog|
 |----------------------------|
 |![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/summarytest2.PNG)|  
 
