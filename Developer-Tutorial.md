@@ -53,11 +53,11 @@ c)	Copy the URL to your repository.
 
 ## Installing Package System.Data.SQLite
 
-After pulling changes from R-Instat master into your branch during testing process, something pops up that will not allow you to proceed with the process. This bug appears when you start R-Instat.See the figure below:  
-  
-|Figure 6: Bug produced before installing Package System.Data.SQLite|    
-|----------------------------------------|  
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/dll_bug.PNG)|  
+After pulling changes from R-Instat master into your branch during testing process, something pops up that will not allow you to proceed with the process. This bug appears when you start R-Instat.See the figure below;      
+
+|Figure 6: Bug produced before installing Package System.Data.SQLite|        
+|----------------------|      
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/dll_bug.PNG)|      
 
 To install this package, open visual studio and then click on **Tools >NuGet Package Manager>Package Manager Console** as shown in the figure below;  
 
