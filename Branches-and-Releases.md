@@ -38,12 +38,12 @@ _Incremented if:_
  
 ## Release Branches
 
-image 
+![image](https://user-images.githubusercontent.com/84872334/130774742-422e84bd-1270-4f02-b13f-bafd92aede4a.png)
 
 _Changes made in release branches to be merged into Master branch. No changes should be merged into the release branch to help keep the release branch stable._
 
 ## Feature Branches
 
-image
+![image](https://user-images.githubusercontent.com/84872334/130774881-0040de28-99a2-496d-9687-6610bf39e82c.png)
 
 _Feature branch should be kept up to date with Master to avoid merge conflicts later. Only once all development is completed on the feature branch should the code be merged back into the Master. At this point the specific feature branch should not be used again._
