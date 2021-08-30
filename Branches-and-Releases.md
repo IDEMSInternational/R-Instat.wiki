@@ -6,7 +6,7 @@ This represents repositories for all projects. Note this does not include develo
 This is where all the development is completed. It will never have a stable version as new development will always be done here.
 
 ## Feature Branch
-This will be for large new features where multiple developers will need to work on it at once. Or where the development for the feature is expected to take a long time with many braking changes. This should be used sparingly as most changes can just be done on the developer's clone of the project.
+This will be for large new features where multiple developers will need to work on it at once. Or where the development for the feature is expected to take a long time with many breaking changes. This should be used sparingly as most changes can just be done on the developer's clone of the project.
 
 ## Release Branches
 A new branch will be created for each release. The branch will be created as soon as there is a release candidate. Testing may be done after the branch is created and new bug fixes can be added and then merged back to the Master. 
