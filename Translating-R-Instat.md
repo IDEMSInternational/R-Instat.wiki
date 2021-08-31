@@ -1,7 +1,6 @@
 By default, the R-Instat user interface displays English language text. The Options dialog allows the user to change to a different language. Currently, the user can select English, French or Portuguese. This page describes how to maintain or improve the current translations. It also describes how to add a new language (e.g. Russian).
 
-The R-Instat translations are generated and managaed through the CrowdIn translation system.
-TODO
+The R-Instat translations are generated and managed through the CrowdIn translation system. A demonstration oh how to use the CrowdIn system (Danny Parsons, 30 August 2021) can be found [here](https://drive.google.com/file/d/1yoPdxL_Dj2id7uvCZkNrPPyC8SfMNDoL/view?usp=sharing).
 
 ## Technical Notes
 
