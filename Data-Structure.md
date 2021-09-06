@@ -1,5 +1,5 @@
-Contains Data sets which are not available in the R-Instat library.  
-Contains reports on how to access and download  the data sets from different websites.  
+Contains Data sets that are not available in the R-Instat library.  
+Contains reports on how to access and download the data sets from different websites.  
 Contains some analysis of the data sets from some countries.   
 
 1. MICS SURVEY DATA  
@@ -13,6 +13,6 @@ They are on the MICS site and there is a separate discussion topic on them. Thes
 * This will take two to three business days for the account to be verified.  
 * Once the account is verified, you will then be able to access the data files, reports, and screenshots from different countries.  
  
-
+I have uploaded some of the reports and data files downloaded from the MICS site for some countries. These files are not available in R-Insta's library.  
   
 
