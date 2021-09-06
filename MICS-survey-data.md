@@ -1,0 +1,1 @@
+ They are on the MICS site and there is a separate discussion topic on them. These are survey data available in SPSS files, together with full analyses also available.
