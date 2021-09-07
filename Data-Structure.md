@@ -13,6 +13,9 @@ They are on the MICS site and there is a separate discussion topic on them. Thes
 * This will take two to three business days for the account to be verified.  
 * Once the account is verified, you will then be able to access the data files, reports, and screenshots from different countries.  
  
-I have uploaded some of the reports and data files downloaded from the MICS site for some countries. These files are not available in R-Insta's library.  
+I have uploaded some of the reports and data files downloaded from the MICS site for Kenya(Kakamega County). You can access these files here   https://github.com/africanmathsinitiative/R-Instat-Help/tree/master/Kenya-MICS-Files.    
+These files are not available in R-Instat's library but can be imported directly into R-Instat using the  **File** > **Open From File**.   
+
+
   
 
