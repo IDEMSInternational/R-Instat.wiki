@@ -12,13 +12,29 @@ We have uploaded some of the reports and data files downloaded from the MICS sit
 These files are not available in R-Instat's library but can be imported directly into R-Instat using the **File > Open From File** dialog.
  
 ### IPUMS DATA
-IPUMS provides census and survey data from around the world integrated across time and space.
+IPUMS provides census and survey data from around the world integrated across time and space. Here we describe the steps required to access the data available from IPUMS and the extraction procedures.  
+Access to the [IPUMS-International] documentation is freely available without restriction; however, users must apply for access to the data. 
+The application system requires a description of an applicant's proposed research and asks for the user's institutional affiliation and other information to verify identity.   
  
+Applicants are required to agree to a number of conditions to use the data. Access to the system enables a user to extract data from any country in the database. To apply for access to visit http://international.ipums.org/international-action/menu. 
+
+Below are the steps to access the data;  
  
+**Step 1:** Go to www.ipums.org   
+This is a website where you can access many years of micro-data. The IPUMS staff have integrated the micro-data samples so that you can easily select the variables you need for your analysis.   
+**Step 2:** Click on where you want to access data depending on which data you need; you can click on IPUMS International for census microdata and IPUMS Global health for health data e.t.c.  
+**Step 3:** Familiarize Yourself with which Variables are Available.   
+Click on “Browse & Select Data” in the Data sidebar menu. This will bring you to a webpage where you can browse variables by Household, Person, alphabetical listing, or via a keyword search.    
+**Step 4:** Decide which Sample You Need   
+Once you determine which variables you want, you have to decide which sample you need. In part, this is based on what variables are available in each sample.  
+**Step 5:** Choose the Sample(s) and Variables for your Extract   
+**Step 6:** Create the Extract  
+**Step 7:** Download the data, codebook, and command files. When you get the email from IPUMS there will be a link. Click on the link to go to the download page.  
  
- 
- 
- 
+After downloading the data you can now extract your data from the compressed files. IPUMS gives you the data in compressed format (the ".tar.gz" extension) in order to make the download faster. Before you can open the data in R-Instat, you must uncompress or unzip this file.   
+These files are not available in R-Instat's library but can be imported directly into R-Instat using the File > Open From File dialog.
+
+We have also uploaded some of the reports and data files, and you can access these files here https://github.com/africanmathsinitiative/R-Instat-Help/tree/master/IPUM%20Files.
  
  
 
