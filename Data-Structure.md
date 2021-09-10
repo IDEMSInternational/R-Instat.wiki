@@ -31,7 +31,7 @@ We downloaded the Uganda procurement data and to access this dataset, use this l
 
 This file is in two formats, download the .csv format. Once downloaded, extract the zipped file so that you can easily import them into R-Instat using the  **File>Import From File** dialog.  
 The procurement dataset from Uganda has 47759 observations and 268 variables.  
-We have uploaded some of the reports and data files. You can access these files here https://github.com/africanmathsinitiative/R-Instat-Help/tree/master/Kenya-MICS-Files.     
+We have uploaded some of the reports and data files. You can access these files here https://github.com/africanmathsinitiative/R-Instat-Help/tree/master/Procurement%20Data%20Files.     
 These files are not available in R-Instat's library but can be imported directly into R-Instat using the **File > Open From File** dialog.
 
 ### KENYA OPEN DATA(KNBS)
@@ -43,6 +43,6 @@ To access the data from this site click on this link The DHS Program - Quality i
 3. It will take two to three business days for the account to be verified.
 4. Finally, once the account has been verified, you will be able to access and download the data files, reports, and questionnaires.
 
-We have uploaded some of the reports and data files downloaded from the DHS site. You can access these files here https://github.com/africanmathsinitiative/R-Instat-Help/tree/master/Kenya-MICS-Files.    
+We have uploaded some of the reports and data files downloaded from the DHS site. You can access these files here https://github.com/africanmathsinitiative/R-Instat-Help/tree/master/KNBS%20Files.    
 These files are not available in R-Instat's library but can be imported directly into R-Instat using the **File > Open From File** dialog.
  
