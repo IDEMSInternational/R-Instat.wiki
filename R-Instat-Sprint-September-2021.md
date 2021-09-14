@@ -46,83 +46,171 @@ Set up with R and R-Instat. Did data testing and Visualization with Zack.
 
 
 Dennis
+
+
 Worked on improving the one-way frequency table. Added row name numbers, improved the one- way frequency dialog and created Climsoft dialogue.
 
 Ann
+
 Improved ‘geom_smooth’ and made a few changes on the option. Discussed the dialogue with Roger and he suggested on adding family parameter in the ‘glm’ and ‘gam’ methods. 
 
 Esther
+
+
 Worked on the issue on ‘geom_mosaic’ and need Danny to discuss the issue before proceeding. Today, she will research on heat maps and Choropleth plots to add as an option in the rug plot.
 
 Vitalis
+
+
 Worked with Ivan on improving stack dialog by adding unnest function and replacing melt function with pivot longer function.
 
 Issouff 
+
+
 Worked on the graphic dialogue. Has a meeting planned today with Roger on code reviewing. He will be also working on bar chart dialog and sub dialog.
 
 Francis 
+
+
 Worked on conceptualizing the agriculture tab. He will have a discussion with Roger and David today to get ideas on how to proceed further.
 
 Derrick 
+
+
 He worked on the parenting website. Experienced power loss but he will be looking forward to finish his work today.
 
 Lily Clements
+
+
 Wrote functions, generally copy and pasting. Lily will be working today with Haward on the issue on dumbbell and ‘ggslope’ plots.
 
 
 Danny
+
+
 Selected column functionalities. He will be having discussions on some tasks with people who need support.
 
 David 
+
+
 Currently hasn’t had any discussions with anyone but he is looking forward to have some today.
 
 Stephen
+
+
 Peer reviewed some pull requests. Handled translation mechanism issues raised by Patrick, he will be working on that today.
 
 Roger
+
+
 Continuing the discussion, testing and evaluating things. He will be having a meeting with the data team. He also commended the new interns for the good work.
 
 
 **Wednesday, 8th September, 2021**
+
 Stephen
+
+
 Peer reviewed some pull requests and making comments. He will continue with the same today
+
 Victor
+
+
 Making changes in the climatic menu. Added the compare column dialog to column to climatic > Tidy and examine menu. Added a new language to the covid-19 parenting website
+
 Issouf
+
+
 Worked on Agricultural Design: Finding elements to program different designs. He will be working on the dame today. 
+
 Patrick
+
+
 Worked on creating a new data frame dialog that creates a data frame. He worked on the script window whereby he added two buttons.  Also worked on final test on symbols. He worked with Dennis in Improving one way frequency table dialog. He worked with Esther on Heat map Dialog. He also worked with Dennis in renaming some menus in the main form. Today he will be conceptualizing a new setup dialog with Rodger and Danny
+
 Antoine
+
 Worked on general graphics dialog. 	He also worked on Bar chart dialog whereby he added the Lollypop option. Today he is going to add the reorder function to the Bar chart.
+
 Francis
+
+
 Worked on designing a sketch dialog to be used on Agricultural Menu. Today he finishes up with the same.
+
 Wycklife
+
 He worked with variables and values in R-Instat. Listed dialogs to be used in the data form. Downloaded data files from different files, came up with specific objectives. Today he is looking at the general graphic dialog 
+
 Dennis
+
+
 He worked on improving the One-way frequency by adding saving control. He also handled two issues of misspelling of menus in the main form. Fixed an issue whereby one variable compare design had trouble loading in vb. Today he will be working on improving the one way frequency and fixing an issue whereby a sub dialog appears behind the main dialog
+
 Haward
+
+
 He worked with Lilly on line graph dialogue where by he added a line graph dialogue. Added a dumbbell dialogue. He also added a gg plot. He also worked with Esther on Heat map plot.
+
 Lilly Clement
+
+
 She worked on slop plots. Summary table function. She also worked on ggmisc package. Today she will be working on summary table as well as other tasks she is assigned to.
+
 Ivan
+
+
 He worked on pivot tables two variables which he has finished. He worked on reordering summaries and today he will be adding a pivot table on the three variables.
+
 Esther
+
+
 She worked on geo-mosaic plot table. She also worked on Haward and Shadrack on heat maps. Today she will be working o heat maps today.
+
 Anastasia
+
+
 She worked on geom_smooth on line plot. She also worked on rearranging specific items. 
+
+
 Cabrine
+
+
 She worked on the basics of R-Instat. She also worked on data frame and R-Instat. She also worked on exporting data and testing.
+
+
 Vitalis
+
+
 He worked with Ivan to add unnest_tokens function to Stack dialog. He also added pivot_longer function to replace melt function in the stack dialog.
+
+
 Danny
+
+
 He had discussions with some people to solve some issues. He will be conducting further discussion on solving some issues today
+
+
 Shadrack
+
+
 He worked on moving the  rag plot dialog. He also supported Ann with changes on smoothing on line plot. Today he is looking at improving options on various graphs dialog.
+
+
 Derrick
+
+
 He worked on the R-Instat website. He also had discussions with Victor on the changes to be made on the R-Instat website. He will be working on the same today as well as handling any issue that arises
+
+
 David
+
+
 He commented on various work. He asked the data team members from Kenya and Lilly to help Cabrine. He also suggested metadata to be analyzed in R-Instat.
+
+
 Roger
+
+
 He looked at various pull requests and held discussions on solving certain issues. Today he will be doing handling pull requests and testing the changes made.
 
 **Thursday, 9th September, 2021**
