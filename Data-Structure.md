@@ -1,5 +1,5 @@
 This file contains data sets that are not available in the R-Instat library but can be accessed from the links given here. In this report, we have described how to access and download the data sets from the different websites namely, MICS Survey data, IPUMS data, Procurement(corruption) data, and Kenya Open data(KNBS). Additionally, there are some analyses of the data sets from some countries.
-This information is also available on the GitHub wiki page [here](https://github.com/africanmathsinitiative/R-Instat/wiki/Data-Structure).
+
 ### MICS SURVEY DATA
 These survey data are on the MICS site and, there is a separate discussion topic on them on Github. The data are available in SPSS files together with full analyses of the data. In order to access the data, click on [Surveys](https://mics.unicef.org/surveys).   
 * Process of downloading data sets from MICS site.
