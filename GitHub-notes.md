@@ -1,5 +1,10 @@
 If you have tips for other IDEMS developers, related to Git or GitHub, then you can add them to this page.
 
+# Be aware that GitHub does not generate notification emails for emojis
+@lloyddewit 05/10/21
+
+If you respond to a GitHub comment with just an emoji, then GitHub will not send a notification email. Therefore, if you want somebody to be informed about your comment, then it's best to tag them (e.g. @developerName) and add a text comment.
+
 # How to remove files from a PR
 @lloyddewit 02/08/21
 
