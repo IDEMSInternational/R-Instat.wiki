@@ -51,6 +51,14 @@ c)	Copy the URL to your repository.
 |-----------------------|    
 |![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Team%20Explorer.PNG)|
 
+12. You will also need to download the R packages used in R-Instat.
+
+a) open `R-Instat\instat\static\InstatObject\R\RSetup.R` in RStudio and run everything before the line:
+
+`load_R_Instat_packages <- function() {`
+
+b) Then run `packages_not_installed()` and install all these packages i.e. `install.packages(packages_not_installed())`.
+
 ## Installing Package System.Data.SQLite
 
 After pulling changes from R-Instat master into your branch during testing process, something pops up that will not allow you to proceed with the process. This bug appears when you start R-Instat.See the figure below;      
