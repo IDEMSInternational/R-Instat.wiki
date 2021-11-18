@@ -9,6 +9,12 @@ pkgs <- c("reshape2", "lubridate","plyr", "dplyr", "rtf", "openxlsx", "ggplot2",
 
 install.packages(pkgs)
 ```
+Note from @lloyddewit 18/11/21:
+I'm using R version 4.1.0 I needed to perform some manual steps to install the `mmtable2` package. These steps are documented in the `RSetup.R` file:
+
+
+![image](https://user-images.githubusercontent.com/57253949/142451137-e0b70682-f3ad-4d56-861d-40e02ffdf324.png)
+
 
 3. After all the packages have installed close all instances of R/RStudio before running your development version of R-Instat.
 
