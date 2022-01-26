@@ -1,20 +1,17 @@
 # Setting up your R environment
 
-1. Download the version of R currently bundled with R-Instat. This is currently [4.0.3](https://cran.r-project.org/bin/windows/base/R-4.0.3-win.exe) and can be [downloaded here](https://cran.r-project.org/bin/windows/base/R-4.0.3-win.exe). You can check `strRBundledVersion` in [clsRLink.vb](https://github.com/africanmathsinitiative/R-Instat/blob/master/instat/clsRLink.vb) to confirm this.
+1. Download the version of R currently bundled with R-Instat. You can check the value of `strRBundledVersion` in [clsRLink.vb](https://github.com/africanmathsinitiative/R-Instat/blob/master/instat/clsRLink.vb) to find the current version. Download R from CRAN https://cran.r-project.org/bin/windows/base/
 
-2. Install the R packages required for R-Instat. Do this in R or RStudio. The variable `pkgs` in [install_packages.R](https://github.com/africanmathsinitiative/R-Instat/blob/master/instat/static/InstatObject/R/install_packages.R) defines the list of required R package. Run the script below in R/RStudio to install all the required R packages.
-
+2. Install the R packages required for R-Instat. Do this in R or RStudio. The variable `pkgs` in [install_packages.R](https://github.com/africanmathsinitiative/R-Instat/blob/master/instat/static/InstatObject/R/install_packages.R) defines the list of required R package. Run the line that start `pkgs <-` to define the list of packages and then run the following line to install all the packages.
 ``` r
-pkgs <- c("reshape2", "lubridate","plyr", "dplyr", "rtf", "openxlsx", "ggplot2", "extRemes", "GGally", "agridat", "DAAG", "FactoMineR", "plotrix", "candisc", "R6", "openair", "circular", "survival", "Evapotranspiration", "clifro", "devtools", "factoextra", "circlize", "CircStats", "gridExtra", "ggfortify", "rio", "readxl", "lme4", "dummies", "ggthemes", "lazyeval", "stringr", "httr", "jsonlite", "fitdistrplus", "visreg", "climdex.pcic", "mosaic", "ncdf4", "getPass", "RMySQL", "DBI", "EnvStats", "signmedian.test", "sjPlot", "sjmisc", "plotly", "svglite", "htmlTable", "rje", "tidyr", "faraway", "ncdf.tools", "rrefine", "dae", "gapminder", "questionr", "nycflights13", "Lahman", "RcppRoll", "cmsaf", "sjlabelled", "maptools", "RColorBrewer", "colorRamps", "mapdata", "rworldmap", "rworldxtra", "e1071", "robustbase", "wakefield", "Hmisc", "SPEI", "agricolae", "sf", "weathermetrics", "geosphere", "ggmosaic", "readODS", "ggalt", "ggpmisc", "treemapify", "stringdist", "imputeTS", "chillR", "patchwork", "changepoint", "trend", "pbs", "visdat")
-
 install.packages(pkgs)
 ```
-Note from @lloyddewit 18/11/21:
-I'm using R version 4.1.0 I needed to perform some manual steps to install the `mmtable2` package. These steps are documented in the `RSetup.R` file:
 
+Also install the `mmtable2` package, which needs to be installed separately as it is not currently available on CRAN:
 
-![image](https://user-images.githubusercontent.com/57253949/142451137-e0b70682-f3ad-4d56-861d-40e02ffdf324.png)
-
+``` r
+devtools::install_github("ianmoran11/mmtable2")
+```
 
 3. After all the packages have installed close all instances of R/RStudio before running your development version of R-Instat.
 
