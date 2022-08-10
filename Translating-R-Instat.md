@@ -10,7 +10,47 @@ The document and video are aimed at CrowdIn translators. The R-Instat CrowdIn pr
 
 This section contains notes for CrowdIn managers.
 
-TODO
+### Updating the English text in CrowdIn
+1. In Visual Studio, open your local R-Instat development project
+2. Ensure the local master is synchronized with remote, and make and checkout a new temporary branch
+3. Open the corresponding JSON file in the `translations/en` folder
+
+![image](https://user-images.githubusercontent.com/57253949/183869939-863a95eb-71bf-493b-b9fb-9c45e6b2fc1a.png)
+
+4. Insert, update or delete the corresponding record(s) in the JSON file. Ensure that you follow the correct format
+
+![image](https://user-images.githubusercontent.com/57253949/183871278-4302414b-395f-43d3-80fc-9642d8e6947a.png)
+
+5. Save the updated JSON file. Note: You do **not** need to commit your changes or push to GitHub.
+6. In CrowdIn, open the R-Instat project and select the 'Content' tab
+
+![image](https://user-images.githubusercontent.com/57253949/183877194-683dd646-2708-478e-856b-579fa58ef5f6.png)
+
+7. For the file you updated, click on the `Update` button
+
+![image](https://user-images.githubusercontent.com/57253949/183876234-73ab4984-17cb-44e9-9ef4-5953a3db6a29.png)
+
+8. Select the JSON file you just updated. CrowdIn will then load the changes and then report the number of inserts/updates/deletes
+9. Your local JSON file is now no longer needed so you can delete the branch
+10. Now you need to wait for CrowdIn to open/update a corresponding PR in the R-Instat GitHub repository. You may need to wait a number of hours for this. When the PR is created/updated, then you can follow the steps in the section below.
+
+### Merging updated translations from CrowdIn to R-Instat
+
+1. When CrowdIn detects changes in either the English or translated text, then it updates the corresponding JSON files and pushes these changes to a PR in the R-Instat GitHub repository
+
+![image](https://user-images.githubusercontent.com/57253949/183878853-440ee7ec-0011-4ee9-966e-91bfe326494b.png)
+
+2. Review the changes in the PR, and if OK merge the PR. Note that this will only update the JSON files. If you rebuild and run R-Instat, then you will not see the translation changes. We first need to update the translation database (see steps below).
+3. In Visual Studio, open your local R-Instat development project. Ensure the local master is synchronized with remote, and make and checkout a new branch.
+4. For each updated JSON file, create an equivalent tab-separated csv with the format below. Note: do not use a comma as a separator because this causes issues with English text that contains a comma.
+5. You can use a script or an editor to reformat the file from JSON to tab-separated. Tip: If you use VS code, then you can replace characters with tabs by selecting regex mode.
+6. Save the tab-separated csv files to a temporary folder
+7. Open [DB Browser](https://sqlitebrowser.org/) (or another SQLite client)
+8. Open `translations/rInstatTranslations.db`
+9. Import the tab-separated csv files 
+10. Write the database
+11. In Visual Studio, push the updated database to GitHub
+12. In GitHub, create a PR. Set title to 'Merged CrowdIn changes from PR #xxxx into translations table in database' and assign label 'skip-releasenotes'.
 
 
 ## Technical Notes
