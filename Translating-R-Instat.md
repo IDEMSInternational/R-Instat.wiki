@@ -1,8 +1,21 @@
-By default, the R-Instat user interface displays English language text. The Options dialog allows the user to change to a different language. Currently, the user can select English, French or Portuguese. This page describes how to maintain or improve the current translations. It also describes how to add a new language (e.g. Russian).
+By default, the R-Instat user interface displays English language text. The Options dialog allows the user to change to a different language. Currently, the user can select English, French, Portuguese or Swahili. This page describes how to maintain or improve the current translations. It also describes how to add a new language (e.g. Russian).
 
-The R-Instat translations are generated and managed through the CrowdIn translation system. A guide to using CrowdIn can be found [here](https://docs.google.com/document/d/1Dhx_InG9kyUOA4C9iBL-qTWcsN8sQfQwJ7t4mRJyOp4/edit) and a video demonstration can be found [here](https://drive.google.com/file/d/1yoPdxL_Dj2id7uvCZkNrPPyC8SfMNDoL/view?usp=sharing) (Danny Parsons, 30 August 2021).
+The R-Instat translations are generated and managed through the CrowdIn translation system. A guide to using CrowdIn can be found [here](https://docs.google.com/document/d/1Dhx_InG9kyUOA4C9iBL-qTWcsN8sQfQwJ7t4mRJyOp4/edit) and a video demonstration can be found [here](https://drive.google.com/file/d/1yoPdxL_Dj2id7uvCZkNrPPyC8SfMNDoL/view?usp=sharing) (Danny Parsons, 30 August 2021). This video has more detail than the document.
+
+## CrowdIn Manager notes
+
+The document and video are aimed at CrowdIn translators. The R-Instat CrowdIn project also has an owner and manager roles.
+
+![image](https://user-images.githubusercontent.com/57253949/183846540-fa70c789-9917-4f1d-9532-addf9256db98.png)
+
+This section contains notes for CrowdIn managers.
+
+TODO
+
 
 ## Technical Notes
+
+This section contains additional technical notes.
 
 ### Comments below are taken from Issue #6696, 26 August 2021
 
