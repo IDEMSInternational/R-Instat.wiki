@@ -2,7 +2,7 @@ By default, the R-Instat user interface displays English language text. The Opti
 
 The R-Instat translations are generated and managed through the CrowdIn translation system. A guide to using CrowdIn can be found [here](https://docs.google.com/document/d/1Dhx_InG9kyUOA4C9iBL-qTWcsN8sQfQwJ7t4mRJyOp4/edit) and a video demonstration can be found [here](https://drive.google.com/file/d/1yoPdxL_Dj2id7uvCZkNrPPyC8SfMNDoL/view?usp=sharing) (Danny Parsons, 30 August 2021). This video has more detail than the document.
 
-## CrowdIn Manager notes
+## CrowdIn Manager Notes
 
 The document and video above are aimed at CrowdIn translators. The R-Instat CrowdIn project also has an owner and manager roles.
 
