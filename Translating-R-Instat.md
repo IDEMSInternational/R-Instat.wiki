@@ -4,7 +4,7 @@ The R-Instat translations are generated and managed through the CrowdIn translat
 
 ## CrowdIn Manager Notes
 
-The document and video above are aimed at CrowdIn translators. The R-Instat CrowdIn project also has an owner and manager roles.
+The document and video above are aimed at CrowdIn translators. The R-Instat CrowdIn project also has manager roles.
 
 ![image](https://user-images.githubusercontent.com/57253949/183846540-fa70c789-9917-4f1d-9532-addf9256db98.png)
 
@@ -63,6 +63,47 @@ This section contains notes for CrowdIn managers.
 11. In Visual Studio, push the updated database to GitHub.
 12. In GitHub, create a PR. Set title to 'Merged CrowdIn changes from PR #xxxx into translations table in database' and assign label 'skip-releasenotes'.
 
+### Adding a new language to CrowdIn
+
+1. In CrowdIn, open the RInstat project and go to the 'Home' tab.
+
+2. Click 'Languages', select the language you wish to add (e.g. 'Russian') and click 'Update'.
+
+      ![image](https://user-images.githubusercontent.com/57253949/184322479-8cd90946-262a-4971-ba51-564f24b924bb.png)
+
+3. On the 'Home' tab, click 'Pre-translation' and select 'via MT'.
+
+      ![image](https://user-images.githubusercontent.com/57253949/184321817-2fd1229d-55a3-4b83-b968-79b9f6cca8cb.png)
+
+4. CrowdIn should report how many machine translations it made.
+
+      ![image](https://user-images.githubusercontent.com/57253949/184322900-a7aec4d1-2ac1-42f7-9b3f-498317f973e4.png)
+
+5. You now need to approve the machine translations. On the 'Home' tab, click on the language you just added.
+
+      ![image](https://user-images.githubusercontent.com/57253949/184325105-c1012e8a-b0a8-4e6c-badf-c175538dc1f1.png)
+
+6. Select the file to approve.
+
+      ![image](https://user-images.githubusercontent.com/57253949/184325568-a1e2ecb0-efb7-4bc9-bc7e-40c521365d89.png)
+
+7. Click on the 'hamburger' button in the top-left corner to open the main menu. Select 'View' and 'Side-by-Side'.
+
+      ![image](https://user-images.githubusercontent.com/57253949/184326497-5cb518d4-9cd2-4d3b-8697-4ec4d2de5d08.png)
+
+8. Click on the checkbox in the top-left corner; click on ‘Select all x items matching the current filter’ and then click on the tick in middle to approve all translations.
+
+      ![image](https://user-images.githubusercontent.com/57253949/184326925-805e33cc-845b-424c-8421-fadaf767ac5a.png)
+
+9. Repeat the above steps for each of the files you wish to approve.
+
+10. When you've approved all the machine translations, then you need to wait for CrowdIn to open/update a corresponding PR in the R-Instat GitHub repository. You may need to wait a number of hours for this. When the PR is opened/updated, then you can follow the normal steps to merge the new translations into the database (see section above).
+
+11. You also need to add the new language to the R-Instat Options dialog. First find the `<language>-<country/region>` code (e.g. 'ru-RU'). A list of valid codes is [here](https://docs.microsoft.com/en-us/openspecs/windows_protocols/ms-lcid/a9eac961-e77d-41a6-90a5-ce1a8b0cdb9c).
+
+      ![image](https://user-images.githubusercontent.com/57253949/184328609-ec8431c7-aa74-4e7c-a7bd-433b4792d636.png)
+
+12. Update the R-Instat `dlgOptions.vb` file. [PR #7764](https://github.com/africanmathsinitiative/R-Instat/pull/7764) gives an example of the changes needed.
 
 ## Technical Notes
 
