@@ -42,7 +42,7 @@ This section contains notes for CrowdIn managers.
 
 2. Review the changes in the PR. If the PR is OK, then add the label 'skip-releasenotes' and merge the PR. Note that this will only update the JSON files. If you rebuild and run R-Instat, then you will not see the translation changes. We first need to update the translation database (see steps below).
 3. In Visual Studio, open your local R-Instat development project. Ensure the local master is synchronized with remote, and make and checkout a new branch.
-4. For each updated JSON file, create an equivalent tab-separated csv file. Each line should have the format `<EnglishText><tab><2-letterLanguageCode><tab><TranslatedText>`. Note: do not use a comma as a separator because this causes issues with English text that contains a comma.
+4. For each updated JSON file, create an equivalent tab-separated file. Each line should have the format `<EnglishText><tab><2-letterLanguageCode><tab><TranslatedText>`. Note: do not use a comma as a separator because this causes issues with English text that contains a comma.
 
       ![image](https://user-images.githubusercontent.com/57253949/184075952-07fb97ee-83f2-4f55-b90c-d7a1e1a00677.png)
 
@@ -50,14 +50,16 @@ This section contains notes for CrowdIn managers.
 
       ![image](https://user-images.githubusercontent.com/57253949/184076365-d0a8f898-ca03-4f61-9f07-3dad87bed02d.png)
 
-6. Save the tab-separated csv files to a temporary folder.
+6. Save the tab-separated files to a temporary folder.
 7. Open [DB Browser](https://sqlitebrowser.org/) (or another SQLite client).
 8. Open `translations/rInstatTranslations.db`.
-9. Import the tab-separated csv files.
+9. Import the tab-separated files.
+
+      ![image](https://user-images.githubusercontent.com/57253949/184299233-6be64190-120d-46e6-88bb-60fe2080ae18.png)
 
       ![image](https://user-images.githubusercontent.com/57253949/184076532-c97e8028-56f8-491a-a8a6-4ac80526b4e4.png)
 
-10. Write the database.
+10. Write and close the database.
 11. In Visual Studio, push the updated database to GitHub.
 12. In GitHub, create a PR. Set title to 'Merged CrowdIn changes from PR #xxxx into translations table in database' and assign label 'skip-releasenotes'.
 
