@@ -63,6 +63,31 @@ This section contains notes for CrowdIn managers.
 11. In Visual Studio, push the updated database to GitHub.
 12. In GitHub, create a PR. Set title to 'Merged CrowdIn changes from PR #xxxx into translations table in database' and assign label 'skip-releasenotes'.
 
+### Suggested process when there are multiple translation issues to resolve
+
+If R-Instat UI text is changed/added, then the changed/added text will probably no longer translate. To resolve this, follow the steps above.
+
+Typically, PRs are merged without their associated translation changes. Over a period of months, the translation issues build up. At one point we decide to fix all these translation issues in one go (often prior to creating an R-Instat release for a non-English customer). In this situation, rather than working on each issue individually, it is more efficient to tackle the translations through mass production with different phases:
+
+1. In each issue, for each text string not translated, check if the English text string is in the English JSON file. If not, then add it to to the JSON file. If it was already in the JSON file, then make a note (include the dialog/menu where the problem occurred). When this has been done for all the issues, create a PR for the changed JSON file.
+
+    - Note: Some parts of R-Instat have no translation mechanism implemented (e.g. message boxes and drop-down lists). Please see list in [issue #3721](https://github.com/africanmathsinitiative/R-Instat/issues/3721#issuecomment-842906960) . You don't need to mention these types of issues on the list.
+
+2. Upload to CrowdIn.
+
+3. In CrowdIn, translate new strings to French
+
+4. Merge new translations into database
+
+5. For each text string added to the JSON file, check if the translation now works. If yes (and no other problems), then close the issue. If not, then make a note.
+
+6. For each text string on the lists from phase 1 and phase 5, check that the associated control is correctly listed in the 'form_controls' table in the database. If not, then add to table and retest. Check if the translation now works. If yes (and no other problems), then close the issue. If not, then make a note.
+
+7. Resolve any remaining missing translations and close issues where possible (hopefully the above steps will resolve the vast majority of problems)
+
+8. Fix any positional problems (e.g. French text too long) and close issues where possible
+
+
 ### Adding a new language to CrowdIn
 
 1. In CrowdIn, open the RInstat project and go to the 'Home' tab.
