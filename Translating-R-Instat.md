@@ -32,7 +32,7 @@ This section contains notes for CrowdIn managers.
 
 8. Select the JSON file you just updated. CrowdIn will load the changes and then report the number of inserts/updates/deletes.
 9. Your local JSON file is now no longer needed so you can delete the branch.
-10. In CrowdIn, add/approve the translations for the newly added English text. if you want a machine pre-translation, then follow the instructions [here](https://support.crowdin.com/pre-translation-via-machine/). 
+10. In CrowdIn, add/approve the translations for the newly added English text. If you want a machine pre-translation, then follow the instructions [here](https://support.crowdin.com/pre-translation-via-machine/). 
 11. Now you need to wait for CrowdIn to open/update a corresponding PR in the R-Instat GitHub repository. When the PR is opened/updated, then you can follow the steps in the section below.
 
 ### Merging updated translations from CrowdIn to R-Instat
