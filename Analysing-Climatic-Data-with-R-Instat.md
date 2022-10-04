@@ -1,4 +1,4 @@
-# 1)	Introduction
+# 1)	Introductio
 R-Instat is designed as a general statistics package.  All the calculations are made through the statistical system called R.  In addition, there is a special climatic menu.
 Currently the methods are in the climatic menu are mainly designed for daily data.  This guide uses an example of daily data for two stations in Guinea (Conakry) each of which was supplied with four elements.  These data are in the R-Instat library and hence the examples in this guide can be followed by users who wish.
 The guide called “Preparing climatic data for analysis” covers the initial stages, up to the facilities for quality control of the data.  This guide continues with the production of climatic summaries and graphs. 
