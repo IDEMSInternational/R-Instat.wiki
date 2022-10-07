@@ -61,6 +61,9 @@ b) Then run `packages_not_installed()` and install all these packages i.e. `inst
 
 ## Installing Package System.Data.SQLite
 
+**Note from Lloyd 07/10/22**
+TODO: This section needs updating. If you install SQLite manually, then ensure that you install version 1.0.113, not a later version.
+
 After pulling changes from R-Instat master into your branch during testing process, something pops up that will not allow you to proceed with the process. This bug appears when you start R-Instat.See the figure below;      
 
 |Figure 6: Bug produced before installing Package System.Data.SQLite|        
