@@ -55,15 +55,16 @@ This section contains notes for CrowdIn managers.
 6. Save the tab-separated files to a temporary folder.
 7. Open [DB Browser](https://sqlitebrowser.org/) (or another SQLite client).
 8. Open `translations/rInstatTranslations.db`.
-9. Import the tab-separated files.
+9. Delete all rows in the `translations` table associated with the languages you are about to import (ensures that any translations no longer needed are removed). 
+10. Import the tab-separated files.
 
       ![image](https://user-images.githubusercontent.com/57253949/184299233-6be64190-120d-46e6-88bb-60fe2080ae18.png)
 
       ![image](https://user-images.githubusercontent.com/57253949/184076532-c97e8028-56f8-491a-a8a6-4ac80526b4e4.png)
 
-10. Write and close the database.
-11. In Visual Studio, push the updated database to GitHub.
-12. In GitHub, create a PR. Set title to 'Merged CrowdIn changes from PR #xxxx into translations table in database' and assign label 'skip-releasenotes'.
+11. Write and close the database.
+12. In Visual Studio, push the updated database to GitHub.
+13. In GitHub, create a PR. Set title to 'Merged CrowdIn changes from PR #xxxx into translations table in database' and assign label 'skip-releasenotes'.
 
 ### Suggested process when there are multiple translation issues to resolve
 
