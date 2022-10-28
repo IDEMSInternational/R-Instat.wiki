@@ -22,6 +22,7 @@ This section contains notes for CrowdIn managers.
       ![image](https://user-images.githubusercontent.com/57253949/183871278-4302414b-395f-43d3-80fc-9642d8e6947a.png)
 
 5. Save the updated JSON file. Note: You do **not** need to commit your changes or push to GitHub.
+**TODO: @lloyddewit 27/10/22. Steps 5 to 9 may not be needed. If we merge the JSON files to master branch, then CrowdIn may detect the changes automatically and update the strings in CrowdIn. Test and update Wiki as needed.**
 6. In CrowdIn, open the R-Instat project and select the 'Content' tab.
 
       ![image](https://user-images.githubusercontent.com/57253949/183877194-683dd646-2708-478e-856b-579fa58ef5f6.png)
