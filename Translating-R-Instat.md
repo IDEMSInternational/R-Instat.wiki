@@ -21,8 +21,9 @@ This section contains notes for CrowdIn managers.
 
       ![image](https://user-images.githubusercontent.com/57253949/183871278-4302414b-395f-43d3-80fc-9642d8e6947a.png)
 
-5. Save the updated JSON file. Note: You do **not** need to commit your changes or push to GitHub.
-**TODO: @lloyddewit 27/10/22. Steps 5 to 9 may not be needed. If we merge the JSON files to master branch, then CrowdIn may detect the changes automatically and update the strings in CrowdIn. Test and update Wiki as needed.**
+5. Save the updated JSON file. Now you have two options. 
+  - Option 1 (recommended): Commit changes, push to GitHub and make a new PR. When the PR is merged to the master branch, then CrowdIn should detect this, update its repository for all languages and make a PR for all the non-English JSON file changes. You can then jump to step 10 below.
+  - Option 2: In this option, you do not commit your changes or push to GitHub. Instead you update CrowdIn manually. You may choose this option if you do not want to wait for CrowdIn to detect the English JSON changes in the master branch. For this option, continue with step 6 below.
 6. In CrowdIn, open the R-Instat project and select the 'Content' tab.
 
       ![image](https://user-images.githubusercontent.com/57253949/183877194-683dd646-2708-478e-856b-579fa58ef5f6.png)
