@@ -91,17 +91,17 @@ this:
 
 ### 2. A first task - Importing data from the library
 
-* Go to ***File > Open From Library***.   
+* Go to ***File > Import From Library***.  Alternatively, click on ***Import From Library*** in the start page.
 * Click on the ***From Package*** dropdown and choose ***ggplot2***.   
 * Choose the first example,
-***diamonds*** as shown in Fig. 8. You should see that a second
-***Help*** button is now enabled, just below the list of data sets.  
+***diamonds*** as shown in Fig. 2. You should see that
+***R Help*** button is now enabled, just below the list of data sets.  
 * Click on that button to get further information about the data set.
 This help is shown in a window in a browser. (It is the data set used by 
 Hadley Wickham, the author of ggplot2, for many of the
 examples in his own documentation.)
 
-| Fig. 2. Using a library dataset| |
+| Fig. 2. Using a library dataset| Selecting a dataset |
 | ------------- |-----------|
 | <img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/menu%20File%20open%20from%20library.png" width="300" height = "300"> | <img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/dialogue%20Open%20from%20library.png" width="400" height = "400">|
 
@@ -122,7 +122,7 @@ just 1000 rows. It is just a window onto part of the data frame which is stored 
 |<img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/right-click%20bottom.png" width="300" height = "300"> | <img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/R%20Viewer%20with%20dialonds.png" width="550" height = "400">|
 
 
-There are 10 columns (variables) of data in this file, of which 7 are **numeric** and 3  are **categorical**.  R calls categorical columns **factors** and they are denoted by an "f" after the column name.  These categorical columns are actually ordered, for example the second column, namely the **cut** of the diamonds ranges from **Fair** to **Ideal**.  Ordered categorical columns are denoted by "**(o.f)**" after the column name in R-Instat.
+There are 10 columns (variables) of data in this file, of which 7 are **numeric** and 3  are **categorical**.  R calls categorical columns **factors** and they are denoted by an "F" after the column name.  These categorical columns are actually ordered, for example, the second column, namely the **cut** of the diamonds ranges from **Fair** to **Ideal**.  Ordered categorical columns are denoted by "**(O.F)**" after the column name in R-Instat.
 
 These data are already well prepared for analysis, so we go straight to R-Instat's Describe menu and show some graphs.
    
@@ -136,7 +136,7 @@ just select all the columns and then click on ***Add***, Fig. 5.
 | ------------- |-----------|
 |![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/describe%20one%20variable%20graph%20menu.png) | ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20one%20variable%20graph%20dialogue.png)|
 
-In the dialog in Fig. 5 the radio button changed from ***Facets*** to
+In the dialog in Fig. 5, the radio button changed from ***Facets*** to
 ***Combine Graph***, see Fig. 6. That is because the selected variables are of
 different data types. Some columns are categorical while others are numeric.
 
@@ -150,16 +150,16 @@ You may already be familiar with boxplots?  We explain a little about them later
 
 Often, the results from using a dialogue can be improved, so you wish to use it again. You could use the same menu options as in Fig. 5, but there is a quicker way.
 
-* Click on the little dialogue picture on the toolbar, see Fig. 7, which takes you  back to the previous dialogue.  (Or the next icon lets you return to any of the recently used dialogues.)
+* Click on the little dialogue picture on the toolbar, see Fig. 7, which takes you back to the previous dialogue.  (Or the next icon lets you return to any of the recently used dialogues.)
 
 | Fig. 7. Use the toolbar to return to a dialogue|Or to any of the recent dialogues |
 | ------------- |-----------|
 |![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Last%20dialogue.png) | ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Last%2010%20dialogues.png)|
   
-You see the dialogue has "remembered" the settings just as you left it, when you pressed OK.  This is often what you want.
+You see the dialogue has "remembered" the settings just as you left it when you pressed OK.  This is often what you want.
 
 * But this time press the **Reset** button at the bottom of the dialogue, to clear all the settings.  
-* Then omit the first 4 variables and select the last 6, (from to put into the receiver.  
+* Then omit the first 4 variables and select the last 6, (from ***depth*** to ***z*** put into the receiver).  
 
 As these are all numeric columns the radio buttons on the right have permitted you to do a facetted graph, so you can see what this is!
 
@@ -167,7 +167,7 @@ As these are all numeric columns the radio buttons on the right have permitted y
 * Name it **one-var diamonds**  (Notice you are including a "dash" and a space.)  
 * Now click **OK**
 
-The dialogue didn't work.  Instead it gives a message that "The name cannot contain a space" (or a dash).  It is the name of an object in R and these are not allowed.
+The dialogue didn't work.  Instead, it gives a message that "The name cannot contain a space" (or a dash).  It is the name of an object in R and these are not allowed.
 
 * Click on **OK** to clear the message box.   
 * Change the name to **OneVarDiamonds** or perhaps **one_var_diamonds**, Fig. 8, and click **OK** again.
@@ -176,7 +176,7 @@ The dialogue didn't work.  Instead it gives a message that "The name cannot cont
 | ------------- |-----------|
 |<img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20one%20variable%20graph%20dialogue%20completed%20again.png" width="300" height = "300"> | <img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20one%20variabel%20graph%20diamonds%202.png" width="550" height = "350">|
 
-This shows a **faceted** graph, Fig. 8.  This is a multiple graph where the y-axis, by default is the same for all the graphs.  This is often what is wanted for a multiple graph, because you don't then need the axis to be labelled for each variable.  However it isn't what we need here.  The different variables have very different scales and we need to reflect this in the graph.
+This shows a **faceted** graph, Fig. 8.  This is a multiple graph where the y-axis, by default is the same for all the graphs.  This is often what is wanted for a multiple graph, because you don't then need the axis to be labelled for each variable.  However, it isn't what we need here.  The different variables have very different scales and we need to reflect this in the graph.
 
 * Return to the same dialogue again.   
 * Click on the **Graph Option**s button.
@@ -203,6 +203,9 @@ You now see a sub-dialogue with just 2 tabs, Fig. 9. One tab allows you to chang
 | Fig. 11. The View Graph results|Including a numerical summary |
 | ------------- |-----------|
 |<img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20view%20graph%20diamonds%20all.png" width="550" height = "350"> | <img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20view%20graph%20diamonds%201.png" width="300" height = "300">|
+
+* To save the plot, click ***Maximize*** to get the maximised window of the plot.
+* Then click on ***File*** then ***Save*** and then choose the name, location and file format and then save.
  
 ### 4. Some summaries 
 
