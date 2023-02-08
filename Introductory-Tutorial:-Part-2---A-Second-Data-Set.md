@@ -57,7 +57,7 @@ The daily data are now ready to be summarized to produce the yearly means.
 
 * Complete the dialogue as shown in Fig. 19, i.e. **tmin and tmax** into the main receiver '**Variable(s) to Summarise:**', **year** into the other receiver '**Summarise By:**' , and the option ticked to **Omit Missing Values**.
 
-* Then press the **Summaries... ** button to move to the sub-dialogue, Fig. 21.
+* Then press the **Summaries...** button to move to the sub-dialogue, Fig. 21.
 
 * Complete the sub-dialogue as shown in Fig 21, i.e. with only two summaries for the **N Non Missing** and the **Mean**. Then press **Return**.
 
@@ -73,7 +73,7 @@ Fig. 21 also shows we now have **2 data frames**, one at the daily level and the
 
 We have one final small preparatory step to do first.  This is because the Year column in the Summary data is a factor column.  For the graphs we need it to be numeric again.  It is often convenient to have both!
 
-* Use **Prepare > Column: Calculate > Duplicate Column** (or right click and choose the appropriate item), Fig. 22.
+* Use **Prepare > Data Frame > Duplicate Column...** (or right click and choose the appropriate item), Fig. 22.
 
 * Complete the dialogue as shown in Fig. 23.  Press **OK** to produce another column called **year1**.
 
@@ -83,11 +83,11 @@ We have one final small preparatory step to do first.  This is because the Year 
 
 At last we are ready to produce the graphs.
 
-* Use **Describe > Specific > Line Plot**, Fig. 24. 
+* Use **Describe > Graphs > Line Plot...**, Fig. 24. 
 
-* Complete the dialogue as shown in Fig. 25 for the **mean_Tmax**. Press **OK**.
+* Complete the dialogue as shown in Fig. 25 for the **mean_tmin**. Press **OK**.
 
-| Fig. 24 Describe > Specific > Line Plot| Fig 25. Line Plot dialog|
+| Fig. 24 Describe > Graphs > Line Plot| Fig 25. Line Plot dialog|
 | ------------- |-----------|
 |![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/wiki/Introductory-Tutorial/dod13.png)|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/wiki/Introductory-Tutorial/dod14.png)|
 
