@@ -12,7 +12,7 @@ This is daily climatic data from Dodoma in Tanzania, from 1935 to 2013.  (Footno
 | ------------- |-----------|
 |![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/wiki/Introductory-Tutorial/dod1.png) | ![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/wiki/Introductory-Tutorial/dod2.png)|       
 
-* Use **File > Open from Library**. Take the option to **Load from Instat Collection** and then press **Browse**.
+* Use **File > Import from Library...**. Take the option to **Load from Instat Collection** and then press **Browse**.
 
 * Choose **Climatic** and open **Tanzania**.
 
@@ -22,7 +22,7 @@ This is daily climatic data from Dodoma in Tanzania, from 1935 to 2013.  (Footno
 
 **OR**
 
-* Use File > Open from Library. Take the option to Load from Instat Collection and then press Browse.
+* Use File > Import from Library. Take the option to Load from Instat Collection and then press Browse.
 
 * Choose **Climatic** and select the Excel file **climatic_guide_datasets**.
 
@@ -41,25 +41,25 @@ The first step is to **change the Year column**, which is numeric, into a catego
 
 * Go to the **Year** column and to the top (name) row.  **Right-Click**, Fig. 18.
 
-* Click on **Convert to Ordered Factor**.  See Fig.19 for the resulting data the year column now has o.f in brackets standing for ordered factor.
+* Click on **Convert to Ordered Factor**.  See Fig.19 for the resulting data the year column now has O.F in brackets standing for ordered factor.
 
 | Fig. 18. Convert to ordered factor| Fig. 19. The resulting data|
 | ------------- |-----------|
 |![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/wiki/Introductory-Tutorial/dod5.png) | ![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/wiki/Introductory-Tutorial/dod6.png)|
 
-The daily data are now ready to be summarised to produce the yearly means.
+The daily data are now ready to be summarized to produce the yearly means.
 
-* Open the **Prepare > Data: Reshape > Column Summaries** dialogue, Fig 20.
+* Open the **Prepare > Data Reshape > Column Summaries...** dialogue, Fig 20.
 
-| Fig. 20. Prepare > Data: Reshape > Column Summaries | Fig 21. Column Summaries Dialog|
+| Fig. 20. Prepare > Data Reshape > Column Summaries... | Fig 21. Column Summaries Dialog|
 | ------------- |-----------|
 |![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/wiki/Introductory-Tutorial/dod7.png)|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/wiki/Introductory-Tutorial/dod8.png)|
 
-* Complete the dialogue as shown in Fig. 19, i.e. **tmin and tmax** into the main receiver, **year** into the other receiver, and the option ticked to **Omit Missing Values**.
+* Complete the dialogue as shown in Fig. 19, i.e. **tmin and tmax** into the main receiver '**Variable(s) to Summarise:**', **year** into the other receiver '**Summarise By:**' , and the option ticked to **Omit Missing Values**.
 
-* Then press the **Summaries button** to move to the sub-dialogue, Fig. 21.
+* Then press the **Summaries... ** button to move to the sub-dialogue, Fig. 21.
 
-* Complete the sub-dialogue as shown in Fig 21, i.e. with only two summaries for the **N Not Missing** and the **Mean**. Then press **Return**.
+* Complete the sub-dialogue as shown in Fig 21, i.e. with only two summaries for the **N Non Missing** and the **Mean**. Then press **Return**.
 
 * Press **OK** to produce the summaries, Fig. 22.
 
