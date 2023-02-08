@@ -3,9 +3,9 @@ This tutorial guide follows on from Part 1 and Part 2 of the introductory tutori
 
 ### 1. The efc data set
 
-&#8594; If you are continuing from the previous example then use **File > Close Data File** as before.
+&#8594; If you are continuing from the previous example then use **File > Close Data Book** as before.
 
-&#8594; Go to ***File ⇒ Open From Library***. 
+&#8594; Go to ***File ⇒ import From Library***. 
 
 &#8594; Press on **Load from R** and select the package **sjmisc**.  
 
