@@ -103,7 +103,7 @@ examples in his own documentation.)
 
 | Fig. 2. Using a library dataset| Selecting a dataset |
 | ------------- |-----------|
-| ![](https://raw.githubusrcontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Fig2_File_menu.png) | <img src="![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Fig2_load_dataframe_ggplot2.png)" width="400" height = "400">|
+| ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Fig2_File_menu.png) | ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Fig2_load_dataframe_ggplot2.png) |
 
 * Now return to the dialog, *select the **diamonds** dataset again* and
 press ***OK***.  
