@@ -207,7 +207,7 @@ You now see a sub-dialogue with just 2 tabs, Fig. 9. One tab allows you to chang
 * To save the plot, click ***Maximize*** to get the maximised window of the plot.
 
 |Maximising output| |
-|------|
+|------|----|
 |![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Maximise_plot.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/maximised_viewofplot.png)|
 
 * Then click on ***File*** then ***Save*** and then choose the name, location and file format and then save.
