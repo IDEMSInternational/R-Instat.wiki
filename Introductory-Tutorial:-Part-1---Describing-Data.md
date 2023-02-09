@@ -205,6 +205,7 @@ You now see a sub-dialogue with just 2 tabs, Fig. 9. One tab allows you to chang
 |<img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20view%20graph%20diamonds%20all.png" width="550" height = "350"> | ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Fig11_numerical_description.png)|
 
 * To save the plot, click ***Maximize*** to get the maximised window of the plot.
+
 |Maximising output|
 |------|
 |![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Maximise_plot.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/maximised_viewofplot.png)|
