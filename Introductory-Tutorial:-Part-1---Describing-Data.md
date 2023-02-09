@@ -110,7 +110,7 @@ press ***OK***.
 
 | Fig. 3 The diamonds data |
 | ------------- |
-| ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/data%20diamonds.png)|
+| ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Fig3_The_diamonds_data.png)|
 
 * Scroll to the bottom of the data to see it appears to have
 just 1000 rows. It is just a window onto part of the data frame which is stored in full in R.  
@@ -119,7 +119,7 @@ just 1000 rows. It is just a window onto part of the data frame which is stored 
 
 | Fig. 4. Viewing a data set| |
 | ------------- |-----------|
-|<img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/right-click%20bottom.png" width="300" height = "300"> | <img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/R%20Viewer%20with%20dialonds.png" width="550" height = "400">|
+|<img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/right-click%20bottom.png" width="300" height = "300"> | ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Fig4_view_diamonds_dataframe.png)|
 
 
 There are 10 columns (variables) of data in this file, of which 7 are **numeric** and 3  are **categorical**.  R calls categorical columns **factors** and they are denoted by an "F" after the column name.  These categorical columns are actually ordered, for example, the second column, namely the **cut** of the diamonds ranges from **Fair** to **Ideal**.  Ordered categorical columns are denoted by "**(O.F)**" after the column name in R-Instat.
@@ -134,7 +134,7 @@ just select all the columns and then click on ***Add***, Fig. 5.
 
 | Fig. 5. One Variable graphs dialogue| |
 | ------------- |-----------|
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/describe%20one%20variable%20graph%20menu.png) | ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20one%20variable%20graph%20dialogue.png)|
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Fig5_One_variable_graph_dialogue.png) | ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20one%20variable%20graph%20dialogue.png)|
 
 In the dialog in Fig. 5, the radio button changed from ***Facets*** to
 ***Combine Graph***, see Fig. 6. That is because the selected variables are of
