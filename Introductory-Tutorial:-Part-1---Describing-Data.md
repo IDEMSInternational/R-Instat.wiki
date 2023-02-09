@@ -154,7 +154,7 @@ Often, the results from using a dialogue can be improved, so you wish to use it 
 
 | Fig. 7. Use the toolbar to return to a dialogue|Or to any of the recent dialogues |
 | ------------- |-----------|
-|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Last%20dialogue.png) | ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Last%2010%20dialogues.png)|
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Fig7_Return_to_dialogue.png) | ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Fig7_recent_dialogues.png)|
   
 You see the dialogue has "remembered" the settings just as you left it when you pressed OK.  This is often what you want.
 
