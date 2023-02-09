@@ -194,7 +194,7 @@ You now see a sub-dialogue with just 2 tabs, Fig. 9. One tab allows you to chang
 
 | Fig. 10. The Describe menu again|With the View Graph dialogue |
 | ------------- |-----------|
-|<img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20menu%20view%20graph.png" width="250" height = "250"> | <img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20view%20graph%20dialogue.png" width="550" height = "350">|
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Fig10_Describe_menu.png) | <img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20view%20graph%20dialogue.png" width="550" height = "350">|
 
 
 * Press **OK** to show the graphs in a separate (interactive) window, Fig. 11.    
@@ -202,7 +202,7 @@ You now see a sub-dialogue with just 2 tabs, Fig. 9. One tab allows you to chang
 
 | Fig. 11. The View Graph results|Including a numerical summary |
 | ------------- |-----------|
-|<img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20view%20graph%20diamonds%20all.png" width="550" height = "350"> | <img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20view%20graph%20diamonds%201.png" width="300" height = "300">|
+|<img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20view%20graph%20diamonds%20all.png" width="550" height = "350"> | ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Fig11_numerical_description.png)|
 
 * To save the plot, click ***Maximize*** to get the maximised window of the plot.
 * Then click on ***File*** then ***Save*** and then choose the name, location and file format and then save.
@@ -217,7 +217,7 @@ Often analyses involve numerical as well as graphical summaries.
 
 | Fig. 12. The One Variable Summarise dialogue|With some results |
 | ------------- |-----------|
-|<img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20one%20variable%20summary.png" width="300" height = "300"> | <img src="https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Describe%20one%20variable%20summary%20results.png" width="450" height = "300">|       
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Fig12_describe_one_variable.png) | ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Fig12_withsome_results.png)|       
 
 This is almost right, but the variable marked in a red box in Fig. 12 is not quite clear.  It has more than 7 levels (categories), so the remaining ones have been put together.
 
