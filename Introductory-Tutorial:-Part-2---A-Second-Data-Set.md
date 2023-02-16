@@ -45,7 +45,7 @@ The first step is to **change the Year column**, which is numeric, into a catego
 
 | Fig. 18. Convert to ordered factor| Fig. 19. The resulting data|
 | ------------- |-----------|
-|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/wiki/Introductory-Tutorial/dod5.png) | ![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/wiki/Introductory-Tutorial/dod6.png)|
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/import%20RDS%20file.png) | ![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/wiki/Introductory-Tutorial/dod6.png)|
 
 The daily data are now ready to be summarized to produce the yearly means.
 
