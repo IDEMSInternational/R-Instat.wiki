@@ -33,17 +33,17 @@ This is daily climatic data from Dodoma in Tanzania, from 1935 to 2013.  (Footno
 
  | Fig. 17 Opening the Dodoma sheet  |Fig. 18 Dodoma Dataset|
 | ------------- |------------|
-| ![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/wiki/Introductory-Tutorial/dod3.png)|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/wiki/Introductory-Tutorial/dod4.png)|
+| ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/import%20RDS%20file.png)| ![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/dataview%20for%20rds.png)|
 
 An initial objective is to provide time series graphs for the **annual mean temperatures**, both maximum and minimum .  The data are daily, and have first to be averaged to an annual level.  
 
 The first step is to **change the Year column**, which is numeric, into a category, or **factor** type of column.  
 
-* Go to the **Year** column and to the top (name) row.  **Right-Click**, Fig. 18.
+* Go to the **Year** column and to the top (name) row.  **Right-Click**, Fig. 19.
 
-* Click on **Convert to Ordered Factor**.  See Fig.19 for the resulting data the year column now has O.F in brackets standing for ordered factor.
+* Click on **Convert to Ordered Factor**.  See Fig.20 for the resulting data the year column now has O.F in brackets standing for ordered factor.
 
-| Fig. 18. Convert to ordered factor| Fig. 19. The resulting data|
+| Fig. 19. Convert to ordered factor| Fig. 20. The resulting data|
 | ------------- |-----------|
 |![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/import%20RDS%20file.png) | ![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/wiki/Introductory-Tutorial/dod6.png)|
 
