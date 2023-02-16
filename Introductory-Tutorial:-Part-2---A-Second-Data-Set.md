@@ -10,7 +10,7 @@ This is daily climatic data from Dodoma in Tanzania, from 1935 to 2013.  (Footno
 
 | Fig. 16. Closing the previous data file| To start again |
 | ------------- |-----------|
-|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/wiki/Introductory-Tutorial/dod1.png) | ![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/wiki/Introductory-Tutorial/dod2.png)|       
+|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/wiki/Introductory-Tutorial/dod1.png) |![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/Fig1_R-instat_mainiterface.png) |       
 
 * Use **File > Import from Library...**. Take the option to **Load from Instat Collection** and then press **Browse**.
 
