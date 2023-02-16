@@ -89,7 +89,7 @@ At last we are ready to produce the graphs.
 
 | Fig. 24 Describe > Graphs > Line Plot| Fig 25. Line Plot dialog|
 | ------------- |-----------|
-|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/wiki/Introductory-Tutorial/dod13.png)|![](https://raw.githubusercontent.com/berylwaswa/R-Instat-Help/master/wiki/Introductory-Tutorial/dod14.png)|
+|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/line%20plot.png)|![](https://raw.githubusercontent.com/africanmathsinitiative/R-Instat-Help/master/wiki/Introductory-Tutorial/line%20plot%20edits.png)|
 
 The resulting graph is shown in Fig. 26.
 
