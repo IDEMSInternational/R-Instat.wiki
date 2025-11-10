@@ -27,15 +27,16 @@ INNODEMS is a Kenyan-based innovation hub that contributes to the development an
 
 [INNODEMS](https://innodems.org/)
 
+
 ## Why R-Instat?
-•	**Accessible Design**: Built for users with low computer literacy, R-Instat simplifies statistical workflows.
 
-•	**Conceptual Learning**: Encourages good statistical practices by focusing on understanding rather than memorization.
+- **Accessible Design**: R-Instat is built for people who would like to exploring data visually. Whether you're new to R, a bit “R-shy,” or already comfortable with R, the software offers a flexible, intuitive interface that supports learning, exploration, and powerful analysis.  
 
-•	**African Relevance**: Developed primarily within Africa, with features tailored to local data needs (e.g., climate, education, agriculture).
+- **Conceptual Learning**: Encourages good statistical practices by focusing on understanding and exploration rather than memorizing formulas or syntax. 
+ 
+- **African Relevance**: Developed primarily within Africa, R-Instat includes features tailored to local data needs—such as climate analysis, education, and agriculture.  
 
-•	**Global Standards**: Aiming for internationally recognized quality so that countries like Ghana, Ethiopia, and Tanzania can confidently adapt or adopt the tools.
-
+- **Global Standards**: R-Instat is being developed to meet internationally recognized quality benchmarks, making it adaptable for diverse educational and professional contexts around the world.
 
 
 * [About Us](https://r-instat.org/)
