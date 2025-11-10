@@ -1,8 +1,13 @@
 #  Welcome to the R-Instat Wiki
 
-R-Instat is a free, open-source statistical software designed to make data analysis accessible, intuitive, and impactful—especially for users with limited computing experience. Built on the powerful R programming language, R-Instat combines the flexibility of R with a user-friendly interface inspired by Instat+, enabling learners and professionals to focus on concepts rather than complex theory.
+R-Instat is free, open-source statistical software designed for exploring data visually.
+Built on the powerful R programming language, R-Instat combines the flexibility of R with a user-friendly interface inspired by Instat+. This design enables learners and professionals to focus on concepts rather than complex theory, making statistical analysis more intuitive and accessible.
 
-This Wiki is your gateway to understanding the tools, teams, and vision behind R-Instat.
+R-Instat provides a front-end to R that broadens its reach—especially across Africa—by simplifying access to advanced statistical tools. It supports informed decision-making across disciplines and education levels, from classrooms to community projects.
+
+We believe good statistical understanding should be easy to learn and available to everyone. Developed primarily by African talent and shaped by multilingual collaboration, R-Instat reflects local needs while aiming for global standards.
+
+Use this Wiki to explore features, learn how to use the software, and contribute to its growth.
 
 ## A Pan-African Collaboration
 R-Instat is not just a software—it’s the result of a long-standing collaboration between African and international partners committed to advancing statistical literacy and education. The project brings together educators, developers, and researchers working across institutions to build tools that are practical, inclusive, and locally relevant: 
