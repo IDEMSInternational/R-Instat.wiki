@@ -10,6 +10,8 @@ R-Instat is more than software—it’s a movement rooted in African innovation 
 ### African Maths Initiative (AMI)
 A Kenyan NGO founded by mathematicians and educators, AMI works to strengthen mathematical culture and capacity across Africa. AMI leads the development of R-Instat and other open-source tools, empowering communities through education, outreach, and research.
 
+[AMI](https://www.africanmathsinitiative.net/)
+
 ### IDEMS International
 IDEMS (Innovative Development, Education and Mathematical Sciences) is a UK-based Community Interest Company that supports AMI through mentorship, technical guidance, and collaborative software development. IDEMS helps bridge global expertise with local impact, ensuring sustainable growth and capacity building.
 
