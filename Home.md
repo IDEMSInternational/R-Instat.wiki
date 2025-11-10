@@ -1,4 +1,4 @@
-#  Welcome to R-Instat Wiki
+#  Welcome to the R-Instat Wiki
 
 R-Instat is a free, open-source statistical software designed to make data analysis accessible, intuitive, and impactful—especially for users with limited computing experience. Built on the powerful R programming language, R-Instat combines the flexibility of R with a user-friendly interface inspired by Instat+, enabling learners and professionals to focus on concepts rather than complex theory.
 
