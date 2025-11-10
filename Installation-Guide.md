@@ -1,5 +1,5 @@
 ## Downloading R-Instat
-Download R-Instat from this link: http://www.r-instat.org/Download
+Download R-Instat from this link: https://r-instat.org/
 
 R-Instat is currently a Windows only software for Windows 7 or later. Mac and Linux users could use R-Instat through a virtual Windows machines.
 
