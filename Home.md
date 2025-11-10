@@ -5,7 +5,7 @@ R-Instat is a free, open-source statistical software designed to make data analy
 This Wiki is your gateway to understanding the tools, teams, and vision behind R-Instat.
 
 ## A Pan-African Collaboration
-R-Instat is more than software—it’s a movement rooted in African innovation and global collaboration. This software is designed to support improved statistical literacy in Africa and beyond, through work undertaken primarily within Africa. The project is driven by a network of organizations committed to transforming statistical literacy and education across the continent:
+R-Instat is not just a software—it’s the result of a long-standing collaboration between African and international partners committed to advancing statistical literacy and education. The project brings together educators, developers, and researchers working across institutions to build tools that are practical, inclusive, and locally relevant: 
 
 ### African Maths Initiative (AMI)
 A Kenyan NGO founded by mathematicians and educators, AMI works to strengthen mathematical culture and capacity across Africa. AMI leads the development of R-Instat and other open-source tools, empowering communities through education, outreach, and research.
