@@ -9,6 +9,10 @@ We believe good statistical understanding should be easy to learn and available 
 
 Use this Wiki to explore features, learn how to use the software, and contribute to its growth.
 
+# How to contact us  
+For general enquiries about R-Instat send us an email to r-instat@africanmathsinitiative.net.  
+To get in touch with the developers use the email adi@africanmathsinitiative.net
+
 ## A Pan-African Collaboration
 R-Instat is not just a software—it’s the result of a long-standing collaboration between African and international partners committed to advancing statistical literacy and education. The project brings together educators, developers, and researchers working across institutions to build tools that are practical, inclusive, and locally relevant: 
 
