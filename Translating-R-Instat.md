@@ -1,4 +1,6 @@
-By default, the R-Instat user interface displays English language text. The Options dialog allows the user to change to a different language. Currently, the user can select English, French, Portuguese or Swahili. This page describes how to maintain or improve the current translations. It also describes how to add a new language (e.g. Russian).
+By default, the R-Instat user interface displays English language text. The Options dialog allows the user to change to a different language. Currently, the user can select English, French, Portuguese, Russian, Italian, Spanish or Swahili. This page describes how to maintain or improve the current translations. It also describes how to add a new language (e.g. Russian).
+
+All R-Instat forms in Visual Studio are passed to _autoTranslate_ in the **Translations.vb** file. Controls will only be translated if they are added to the form_controls table in rInstatTranslations.db. The text contained in the control's **Tag** property will be the translated text. All text strings sent to Crowdin can be found in translations/en/r_instat_menus.json and translations/en/r_instat_not_menus.json. 
 
 The R-Instat translations are generated and managed through the CrowdIn translation system. A guide to using CrowdIn can be found [here](https://docs.google.com/document/d/1Dhx_InG9kyUOA4C9iBL-qTWcsN8sQfQwJ7t4mRJyOp4/edit) and a video demonstration can be found [here](https://drive.google.com/file/d/1yoPdxL_Dj2id7uvCZkNrPPyC8SfMNDoL/view?usp=sharing) (Danny Parsons, 30 August 2021). This video has more detail than the document.
 
@@ -13,11 +15,11 @@ This section contains notes for CrowdIn managers.
 ### Updating the English text in CrowdIn
 1. In Visual Studio, open your local R-Instat development project.
 2. Ensure the local master is synchronized with remote, and make and checkout a new temporary branch.
-3. Open the corresponding JSON file in the `translations/en` folder.
+3. Open the corresponding JSON file in the `translations/en` folder. Note that here we have two JSON files  **r_instat_menus.json** and **r_instat_not_menus.json**. r_instat_menus.json is the file containing words related to menus (Data Frame, Check Data, Calculator, etc.) and dialog boxes (View Data..., Sort..., Boxplot..., Filter Rows...). The r_instat_not_menus.json file is for words contained in dialogues and sub-dialogues, such as labels and control texts. 
 
       ![image](https://user-images.githubusercontent.com/57253949/183869939-863a95eb-71bf-493b-b9fb-9c45e6b2fc1a.png)
 
-4. Insert, update or delete the corresponding record(s) in the JSON file. Ensure that you follow the correct format.
+4. Insert, update or delete the corresponding record(s) in the JSON file. Ensure that you follow the correct format. JSON files are case sensitive, so please follow exactly what you see and keep the alphabetical order.
 
       ![image](https://user-images.githubusercontent.com/57253949/183871278-4302414b-395f-43d3-80fc-9642d8e6947a.png)
 
@@ -110,7 +112,7 @@ Typically, PRs are merged without their associated translation changes. Over a p
 
 5. You now need to approve the machine translations. On the 'Home' tab, click on the language you just added.
 
-      ![image](https://user-images.githubusercontent.com/57253949/184325105-c1012e8a-b0a8-4e6c-badf-c175538dc1f1.png)
+   <img width="650" height="315" alt="image" src="https://github.com/user-attachments/assets/85e30e29-fca2-4d11-885c-f3ed34b91fcd" />
 
 6. Select the file to approve.
 
