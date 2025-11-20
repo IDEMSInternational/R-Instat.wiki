@@ -19,7 +19,7 @@ To setup for R-Instat development, you need the following on your laptop:
    
 |Figure 1: Installation|  
 |--------------------|  
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Installation.PNG)|   
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/vs_setup_bootstrapper_zMjRBAyFsd.png)|   
 6.	After all the files are downloaded another dialog similar to the one below will pop up. Please check **.NET desktop development** and at the bottom select **Download then install** (the highlighted ones) and click install.  
   
 |Figure2: .NET Desktop Development|  
