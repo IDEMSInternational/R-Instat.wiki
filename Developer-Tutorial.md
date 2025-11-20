@@ -24,7 +24,7 @@ To setup for R-Instat development, you need the following on your laptop:
   
 |Figure2: .NET Desktop Development|  
 |---------------------|    
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/.NET.jpg)|    
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/setup_net.png)|    
  
 7.	Create a GitHub account if you don’t have one already at https://github.com/  
   
