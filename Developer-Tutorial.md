@@ -11,16 +11,16 @@
 ## Getting Setup
 To setup for R-Instat development, you need the following on your laptop:
  
-1. R (must be the latest version) which you could download from https://cran.r-project.org/
-2. RStudio which you could download from https://www.rstudio.com/products/rstudio/download/
-3. Visual Studio Community 2019 (https://visualstudio.microsoft.com/vs/) The download file is small but the installation process requires continuous internet access to the end.    
-4. Once the small installer has downloaded, navigate to where it has been downloaded, and run it.   
-5. You will see a similar dialog to the one below. It will be downloading necessary files for installation  
+1. R (must be the latest version), which you could download from https://cran.r-project.org/
+2. RStudio, which you could download from https://www.rstudio.com/products/rstudio/download/
+3. Visual Studio Community 2022 (https://visualstudio.microsoft.com/vs/) The download file is small but the installation process requires continuous internet access to the end.    
+4. Once the small installer has downloaded, navigate to where it has been downloaded and run it.   
+5. You will see a similar dialog to the one below. It will download the necessary files for installation  
    
 |Figure 1: Installation|  
 |--------------------|  
 |![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/vs_setup_bootstrapper_zMjRBAyFsd.png)|   
-6.	After all the files are downloaded another dialog similar to the one below will pop up. Please check **.NET desktop development** and at the bottom select **Download then install** (the highlighted ones) and click install.  
+6.	After all the files are downloaded, another dialog similar to the one below will pop up. Please check **.NET desktop development** and at the bottom select **Download then install** (the highlighted ones) and click install.  
   
 |Figure2: .NET Desktop Development|  
 |---------------------|    
