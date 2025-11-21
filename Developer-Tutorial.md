@@ -43,7 +43,7 @@ c)	Copy the URL to your repository.
 
 |Figure 4: Visual Studio Interface|  
 |------------------|  
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/VB.PNG)|
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/vb.jpg)|
 
 11. The Team Explorer should be similar to the screenshot below. Click on the Manage Connections button, the green plug-like button on the top of the team explorer window. Then Click on the Clone link and paste the URL you copied from GitHub on the yellow textbox, then click the Clone button below it. (This might take some minutes)  
 
