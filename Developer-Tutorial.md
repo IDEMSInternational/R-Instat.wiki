@@ -406,6 +406,14 @@ Here we outline the steps for reviewing a pull request (PR) that introduces or u
 - Add a comment summarizing your findings.
 - Click **Submit Review**.
 
+###  7. Important Guidelines for AI Use
+
+Many developers now use several AI tools to check their code, notably Gimini_code_assit. This practice is a positive one, as it can provide optimal suggestions and make software maintenance easier. However, developers should use it as one step in their process, not as the final step. 
+
+Developers must verify all AI contributions themselves, ensure that these contributions are consistent with R-Instat's vb.Net coding system, and ensure that the contribution works. 
+It is also important to clearly indicate which contributions come from AI.
+
+If a developer believes that an AI suggestion might be good but is unsure or does not understand it, it would be wise to seek the opinion of another developer. This encourages knowledge sharing and promotes learning.
 
 
 
