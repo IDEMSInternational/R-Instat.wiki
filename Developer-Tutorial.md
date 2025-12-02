@@ -363,3 +363,50 @@ If it works, then now look at the R code in the output window.
 If you are familiar with R, then you will see that some of it looks like standard R code, like the summary(...) line. And some is not standard R, like the first line which includes the *InstatDataObject* part.  This is because R-Instat stores all the data, metadata and objects used in a session in an *InstatDataObject*, a class we created in R to store the data in a way R-Instat can easily access. Hence, before running any standard R commands, we often have to extract the data we want from the *InstatDataObject*.
 
 Notice also that the parameters *maxsum* and *na.rm* are fixed at 7 and FALSE. But what if the user wants to change these? We could have added a numeric input control for specifying *maxsum* and a checkbox for *na.rm*. This is what we did in the real dialog for summary, *dlgDescribeOneVariable*. If you find this in the project and you will see the extra controls on the design, and looking at the code you will see some similar code to our example above, but with more code for other options that are available on the dialog. A good exercise would now be to look at this code and try to understand everything that it does.
+
+## Reviewing a Pull Request for a Dialog in R-Instat
+
+Here we outline the steps for reviewing a pull request (PR) that introduces or updates a dialog in R-Instat. We describe how to test the dialog functionality and submit a review on GitHub.
+
+### 1. Understand the Purpose of the PR
+
+- Navigate to the PR on GitHub. Read the description to understand what issue or feature the PR addresses. Identify what the dialog is meant to fix or improve.
+
+### 2. Access the Command Line Instructions
+
+- Scroll down the PR page. Click **“View command line instructions.”**
+- A box will appear with two steps. Click the copy icon next to **Step 1**.
+
+###  3. Switch to the PR Branch in Visual Studio
+
+- Open **Visual Studio**. Go to the **Git** menu and select **“Open in Command Prompt.”**
+- Paste the copied command (Ctrl+V) into the prompt. This will switch to the branch associated with the PR.
+- If the branch already exists locally, you may need to switch manually.
+
+### 4. Fetch the Latest Changes
+
+- After switching branches, press **Enter** to fetch the latest updates. This ensures you are testing the most recent version of the dialog.
+
+###  5. Test the Dialog in R-Instat
+
+- Click **Start** in Visual Basic (VB) to launch R-Instat.
+- In R-Instat:
+  - Check if the issue has been resolved.
+  - Confirm that the dialog appears and functions correctly.
+  - Ensure the layout and behavior meet expectations.
+
+###  6. Submit Your Review on GitHub
+
+- Return to the PR page on GitHub.
+- Click **“Files Changed”**, then select **“Review Changes.”**
+- Choose one of the following options:
+  -  **Comment** – Leave feedback without approving or rejecting.
+  -  **Approve** – Confirm that everything works as expected.
+  -  **Request Changes** – Flag issues that need to be addressed.
+- Add a comment summarizing your findings.
+- Click **Submit Review**.
+
+
+
+
+
