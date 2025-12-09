@@ -39,15 +39,13 @@ c)	Copy the URL to your repository.
 |-----------------|  
 |![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/clone.jpg)|  
 
-10. From your start menu, open Visual Studio. You will find an interface like the one below. On the right side of the screen, click on **Clone a repository**. Paste the link you copied from github to **Repository location**. Then Click **clone**. This will take some times. A nother method is shown in figure 5 below. To get there, click on **Continue without code**.
+10. From your start menu, open Visual Studio. You will find an interface like the one below. On the right side of the screen, click on **Clone a repository**. It will open a window as shown in below in Figure 5. Paste the link you copied from github to **Repository location**. Then Click **clone**. This will take some time.
 
 |Figure 4: Visual Studio Interface|  
 |------------------|  
 |![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/vb.jpg)|
 
-11. The Team Explorer should be similar to the screenshot below. Click on the Manage Connections button, the green plug-like button on the top of the team explorer window. Then Click on the Clone link and paste the URL you copied from GitHub on the yellow textbox, then click the Clone button below it. (This might take some minutes)  
-
-|Figure 5: Team Explorer|  
+|Figure 5: Clone a repository|  
 |-----------------------|    
 |![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Team%20Explorer.PNG)|
 
@@ -58,6 +56,17 @@ a) open `R-Instat\instat\static\InstatObject\R\RSetup.R` in RStudio and run ever
 `load_R_Instat_packages <- function() {`
 
 b) Then run `packages_not_installed()` and install all these packages i.e. `install.packages(packages_not_installed())`.
+
+c) Download R Tools44: https://cran.r-project.org/bin/windows/Rtools/rtools44/files/rtools44-6459-6401.exe
+
+d) Run the following lines in R studio to Install the 4 major R-Instat IDEMS Packages:
+
+```
+devtools::install_github("IDEMSInternational/instatClimatic", upgrade = "always")
+devtools::install_github("IDEMSInternational/instatExtras", upgrade = "always")
+devtools::install_github("IDEMSInternational/databook", upgrade = "always")
+devtools::install_github("IDEMSInternational/instatCalculations", upgrade = "always")
+```
 
 ## Installing Package System.Data.SQLite
 
@@ -82,48 +91,8 @@ After that now type **Install-Package System.Data.SQLite** as highlighted below 
 |-------------------------|  
 |![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Highlight.PNG)|  
 
-## Testing work done by other developers  
-Every developer is assigned programming tasks. Once they have made all required changes to the software, they carry out the following processes;  
-1.	They commit the changes   
-2.	They push the changes   
-3.	They open a Pull Request so that it can be merged into the master 
-(Don’t worry about them for the moment, you will learn them as you go by)   
-
-You can view the list of open R-Instat Pull requests here - https://github.com/africanmathsinitiative/R-Instat/pulls. Each of these pull requests includes some changes to the software that need to be checked/reviewed before they are merged into the master.   
- 
-To get yourself set up to do the testing   
-1.	Open your visual Studio 2019  
-2.	From your visual studio, (Assuming you downloaded and installed GitHub Extension for Visual Studio), go to **View>Other Windows>Github**   
-   
-|Figure 9: Testing|    
-|-----------------|      
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Testing.jpg)|   
-3.	You should now see a new tab – Github-  on your left-hand side pane with Team Explorer and Solution Explorer.   
-
-|Figure 10: Github Extension|  
-|--------------------------|
-| ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Extension.jpg)|   
-
-4.	This tab now shows a list of Pull Requests that have been opened by the developers. This list corresponds to the PRs on - https://github.com/africanmathsinitiative/R-Instat/pulls.    
-5.	For example, if I want to test the first PR on the list, which was opened by **Shadrack Kibet** – I need to double click on it.   
-6.	The pane will load the changes made by Shadrack as shown below  
-
-|Figure 11: Merging a pull request|  
-|--------------------------------|  
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/pane.jpg)|  
-7.	To pull the changes to your local machine, click on the link **Check out to pr/5858-enabled-summary**. This means that it will create a branch locally which will have these changes. If a dialog comes up saying there are changes in some files made outside of your solution, and asks to reload – Select **Reload All**.  
-8.	Now a new branch has been created in your local machine with the changes from Shadrack. You can confirm this by clicking on the **Team Explorer then Branches**. You will realize there is a new branch with a name similar to Shadrack’s PR title. #  
-
-|Figure 12: Creating a branch|  
-|----------------------|   
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Branches.jpg)|  
-
-9.	Now you are all set, click on start and test the changes made.   
-10.	Once you are certain the changes work as required, Click on the GitHub tab again and click on the **Add a review** you can leave a review or a comment using the text box that appears as shown below. Three things you can do are – Comment only to just add a comment- Approve- Meaning the changes work okay and no bugs were found, Request changes- meaning the changes work but not as per the specifications, and so more changes are needed.  
-
-|Figure 13: Adding a review|  
-|------------------|
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Review.jpg)|   
+## Using VB.Net - Creating a new Branch and Opening Existing dialog
+Most often, your first task will include adding a small feature or making a minor change in an existing dialog.
 
 
 ##  Using VB.Net – your first dialog.  
@@ -415,6 +384,48 @@ It is also important to clearly indicate which contributions come from AI.
 
 If a developer believes that an AI suggestion might be good but is unsure or does not understand it, it would be wise to seek the opinion of another developer. This encourages knowledge sharing and promotes learning.
 
+## Testing work done by other developers  
+Every developer is assigned programming tasks. Once they have made all required changes to the software, they carry out the following processes;  
+1.	They commit the changes   
+2.	They push the changes   
+3.	They open a Pull Request so that it can be merged into the master 
+(Don’t worry about them for the moment, you will learn them as you go by)   
+
+You can view the list of open R-Instat Pull requests here - https://github.com/africanmathsinitiative/R-Instat/pulls. Each of these pull requests includes some changes to the software that need to be checked/reviewed before they are merged into the master.   
+ 
+To get yourself set up to do the testing   
+1.	Open your visual Studio 2019  
+2.	From your visual studio, (Assuming you downloaded and installed GitHub Extension for Visual Studio), go to **View>Other Windows>Github**   
+   
+|Figure 9: Testing|    
+|-----------------|      
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Testing.jpg)|   
+3.	You should now see a new tab – Github-  on your left-hand side pane with Team Explorer and Solution Explorer.   
+
+|Figure 10: Github Extension|  
+|--------------------------|
+| ![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Extension.jpg)|   
+
+4.	This tab now shows a list of Pull Requests that have been opened by the developers. This list corresponds to the PRs on - https://github.com/africanmathsinitiative/R-Instat/pulls.    
+5.	For example, if I want to test the first PR on the list, which was opened by **Shadrack Kibet** – I need to double click on it.   
+6.	The pane will load the changes made by Shadrack as shown below  
+
+|Figure 11: Merging a pull request|  
+|--------------------------------|  
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/pane.jpg)|  
+7.	To pull the changes to your local machine, click on the link **Check out to pr/5858-enabled-summary**. This means that it will create a branch locally which will have these changes. If a dialog comes up saying there are changes in some files made outside of your solution, and asks to reload – Select **Reload All**.  
+8.	Now a new branch has been created in your local machine with the changes from Shadrack. You can confirm this by clicking on the **Team Explorer then Branches**. You will realize there is a new branch with a name similar to Shadrack’s PR title. #  
+
+|Figure 12: Creating a branch|  
+|----------------------|   
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Branches.jpg)|  
+
+9.	Now you are all set, click on start and test the changes made.   
+10.	Once you are certain the changes work as required, Click on the GitHub tab again and click on the **Add a review** you can leave a review or a comment using the text box that appears as shown below. Three things you can do are – Comment only to just add a comment- Approve- Meaning the changes work okay and no bugs were found, Request changes- meaning the changes work but not as per the specifications, and so more changes are needed.  
+
+|Figure 13: Adding a review|  
+|------------------|
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Review.jpg)|   
 
 
 
