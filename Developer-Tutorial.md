@@ -47,7 +47,7 @@ c)	Copy the URL to your repository.
 
 |Figure 5: Clone a repository|  
 |-----------------------|    
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Team%20Explorer.PNG)|
+|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Fig%205.jpg)|
 
 11. You will also need to download the R packages used in R-Instat.
 
