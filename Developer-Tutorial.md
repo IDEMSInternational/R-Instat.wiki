@@ -93,15 +93,18 @@ After that now type **Install-Package System.Data.SQLite** as highlighted below 
 |![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Highlight.PNG)|  
 
 ## Using VB.Net - Creating a new Branch and Opening Existing dialog
+
 Most often, your first task will include adding a small feature or making a minor change in an existing dialog. 
-Since Visual Studio starts with a **master** branch, it is important that you always create a new branch, based on the **master**, to work on for every issue. Click where master, is on the Bottom Right. On the opened tab select **New Branch**, a create new branch window opens. Type in **your new branch name**, confirm its **Based on Master and the checkout branch checkbox is checked**. Then click Create.
-Notice the new branch name at the Bottom Right, where you previously had master.
+Since Visual Studio starts with a **master** branch, it is important that you always create a new branch, based on the **master**, to work on for every issue. 
+1. Click on master, at the Bottom Right. On the opened tab select **New Branch**, a create new branch window opens. Type in **your new branch name**, confirm its **Based on Master and the checkout branch checkbox is checked**, as in the figure below. Then click Create. Notice the new branch name at the Bottom Right, where you previously had master.
 
-Once done you need to open the existing dialog. Most of R-Instat file names correspond to the actual name of the dialog. In this case, Open the Solution Explorer tab. use the search bar to search the name of the dialog file. 
+2. Once done you need to open the existing dialog. Most of R-Instat file names correspond to the actual name of the dialog. In this case, Open the Solution Explorer tab. Use the search bar to search the name of the dialog file. 
 
-However, in some instances the file names are totally different from the dialog names. The best approach is to know in which Menu it is located, then in the Solution Explorer search for **frmMain**, then navigate to the corresponding menustrip item, and double click on it. It opens the location where the dialog is linked in the .vb file. Get the name, and use it to search in the Solution Explorer to open the dialog.
+3. However, in some instances the file names are totally different from the dialog names. The best approach is to know in which Menu it is located, then in the Solution Explorer search for **frmMain**, then navigate to the corresponding menustrip item, and double click on it. 
 
-Before working on the dialog, go through the Next Topic to understand how the R-Instat dialogs are structured and how to add in features.
+4. It opens the location where the dialog is linked in the .vb file. Get the name, and use it to search in the Solution Explorer to open the dialog.
+
+5. Before working on the dialog, go through the Next Topic to understand how the R-Instat dialogs are structured and how to add in features.
 
 
 ##  Using VB.Net – your first dialog.  
@@ -490,3 +493,5 @@ TODO
 ## Translation mechanism
 This is the mechanism, used by all languages, that facilitates the switching and display of the different translations.
 TODO
+
+
