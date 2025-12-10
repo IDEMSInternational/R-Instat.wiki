@@ -49,7 +49,7 @@ c)	Copy the URL to your repository.
 |-----------------------|    
 |![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Team%20Explorer.PNG)|
 
-12. You will also need to download the R packages used in R-Instat.
+11. You will also need to download the R packages used in R-Instat.
 
 a) open `R-Instat\instat\static\InstatObject\R\RSetup.R` in RStudio and run everything before the line:
 
@@ -67,6 +67,7 @@ devtools::install_github("IDEMSInternational/instatExtras", upgrade = "always")
 devtools::install_github("IDEMSInternational/databook", upgrade = "always")
 devtools::install_github("IDEMSInternational/instatCalculations", upgrade = "always")
 ```
+12. Once the Cloning is done, and the above packages installed in R Studio, Visual studio opens with a branch called master at the bottom right corner. At the top, Click the Start button to run R-Instat for the first time.
 
 ## Installing Package System.Data.SQLite
 
@@ -92,7 +93,15 @@ After that now type **Install-Package System.Data.SQLite** as highlighted below 
 |![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Highlight.PNG)|  
 
 ## Using VB.Net - Creating a new Branch and Opening Existing dialog
-Most often, your first task will include adding a small feature or making a minor change in an existing dialog.
+Most often, your first task will include adding a small feature or making a minor change in an existing dialog. 
+Since Visual Studio starts with a **master** branch, it is important that you always create a new branch, based on the **master**, to work on for every issue. Click where master, is on the Bottom Right. On the opened tab select **New Branch**, a create new branch window opens. Type in **your new branch name**, confirm its **Based on Master and the checkout branch checkbox is checked**. Then click Create.
+Notice the new branch name at the Bottom Right, where you previously had master.
+
+Once done you need to open the existing dialog. Most of R-Instat file names correspond to the actual name of the dialog. In this case, Open the Solution Explorer tab. use the search bar to search the name of the dialog file. 
+
+However, in some instances the file names are totally different from the dialog names. The best approach is to know in which Menu it is located, then in the Solution Explorer search for **frmMain**, then navigate to the corresponding menustrip item, and double click on it. It opens the location where the dialog is linked in the .vb file. Get the name, and use it to search in the Solution Explorer to open the dialog.
+
+Before working on the dialog, go through the Next Topic to understand how the R-Instat dialogs are structured and how to add in features.
 
 
 ##  Using VB.Net – your first dialog.  
@@ -140,14 +149,33 @@ To add controls on the dialog;-
 |Figure 18: A dialog with controls|  
 |-------------------|   
 |![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/dlgWitcontrls.jpg)| 
+
+4. The naming convention in R-Instat for most of the common VB.NET controls which we mostly follow are as below:
  
+*  Receiver - ucrReceiverName or ucrNameReceiver
+*  Selector - ucrSelectorName or ucrNameSelector
+*  Checkbox - ucrChkName
+*  Save Control - ucrSaveName
+*  Base Control - ucrBase
+*  Label - lblName
+*  Input TextBox - ucrInputName
+*  Dropdown Input combobox - ucrInputName
+*  Nud - ucrNudName
+*  Command Button - cmdName
+*  Radio button - rdoName
+*  Panel - ucrPnlName
+*  Group - grpName
+*  Grid - grdName
+*  TabPage - tbpName
+*  Dialog - dlgName
+*  Sub Dialog - sdgName
 
 ## Adding Code to the dialog.   
 Once we have the design of our dialog created, we need to add functionality to it and the controls we’ve added. We can do this by adding code to the dialog to do what we want. 
 
 For our example we need our dialog to be able to give us a summary of a single column by using the **summary()** function in R. So how do we do this?
 
-To add code to a dialog, double click on the dialog or press F7 to view its code.  This opens the code editor with these lines. In VB.NET we use subroutines to do “things” when events happen. The below code is a subroutine called **dlgSummaryTest_Load** which handles the event **Load**. This means that any code inside this subroutine will be executed when the dialog Summary Test loads i.e. when the Load event happens. 
+To add code to a dialog, double click on the dialog or press F7 or Go to View (top menu) and select Code to view its code.  This opens the code editor with these lines. In VB.NET we use subroutines to do “things” when events happen. The below code is a subroutine called **dlgSummaryTest_Load** which handles the event **Load**. This means that any code inside this subroutine will be executed when the dialog Summary Test loads i.e. when the Load event happens. 
 
 ```r
 ``Public Class dlgSummaryTest  
@@ -333,7 +361,13 @@ If you are familiar with R, then you will see that some of it looks like standar
 
 Notice also that the parameters *maxsum* and *na.rm* are fixed at 7 and FALSE. But what if the user wants to change these? We could have added a numeric input control for specifying *maxsum* and a checkbox for *na.rm*. This is what we did in the real dialog for summary, *dlgDescribeOneVariable*. If you find this in the project and you will see the extra controls on the design, and looking at the code you will see some similar code to our example above, but with more code for other options that are available on the dialog. A good exercise would now be to look at this code and try to understand everything that it does.
 
-## Reviewing a Pull Request for a Dialog in R-Instat
+## Testing work done by other developers  
+Every developer is assigned programming tasks. Once they have made all required changes to the software, they carry out the following processes;  
+1.	They commit the changes   
+2.	They push the changes   
+3.	They open a Pull Request so that it can be merged into the master 
+
+You can view the list of open R-Instat Pull requests here - https://github.com/africanmathsinitiative/R-Instat/pulls. Each of these pull requests includes some changes to the software that need to be checked/reviewed before they are merged into the master.   
 
 Here we outline the steps for reviewing a pull request (PR) that introduces or updates a dialog in R-Instat. We describe how to test the dialog functionality and submit a review on GitHub.
 
@@ -384,14 +418,7 @@ It is also important to clearly indicate which contributions come from AI.
 
 If a developer believes that an AI suggestion might be good but is unsure or does not understand it, it would be wise to seek the opinion of another developer. This encourages knowledge sharing and promotes learning.
 
-## Testing work done by other developers  
-Every developer is assigned programming tasks. Once they have made all required changes to the software, they carry out the following processes;  
-1.	They commit the changes   
-2.	They push the changes   
-3.	They open a Pull Request so that it can be merged into the master 
-(Don’t worry about them for the moment, you will learn them as you go by)   
-
-You can view the list of open R-Instat Pull requests here - https://github.com/africanmathsinitiative/R-Instat/pulls. Each of these pull requests includes some changes to the software that need to be checked/reviewed before they are merged into the master.   
+## Testing work done by other developers in Older Visual Studio Version 2019   
  
 To get yourself set up to do the testing   
 1.	Open your visual Studio 2019  
@@ -428,4 +455,38 @@ To get yourself set up to do the testing
 |![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/Review.jpg)|   
 
 
+### More Information for Developers
+# Adding a new R package to R-Instat
+## When to add a new R package
+Adding a new R package requirement to R-Instat means users will have access to the functionalities of that package when they install R-Instat. However, it means increasing the size of the R-Instat installation, which can be significant depending on: the size of the package, the size of example data included, the number and size of dependencies of that package (which will also be included).
 
+Generally an R package should be added when:
+- A dialog needs to use a function from the package
+- The package includes particularly interesting or useful example data sets which we would like users to have access to e.g. students or to be able to mention in an R-Instat tutorial document/video
+
+In some rare cases we may wish to include an R package which satisfies neither of these but would be useful for users to have access to e.g. in the script window or in a half-way dialog where the package is not already explicitly mentioned. However, this should be done with caution and consider the benefits of adding this package for a potentially limited use case vs the increased installation size and dependencies created for all users. Note that users can also install their own R packages (with online access) from within R-Instat. Hence it may not be necessary to include the package as a dependency if the use case is small and the potential users will be able to install the R package themselves.
+
+## How to add a new R package
+To include a new R package add the package name to the file `instat\static\InstatObject\R\install_packages.R` in the variable `pkgs`. This defines the direct packages required in R-Instat. You do not need to include the dependencies of this package. This will be done automatically. Do not change any other part of this file.
+
+Include this change as part of your pull request where the change is needed e.g. adding or editing a dialog. If the package is being added just for its datasets or other use, make a pull request with this change.
+
+A separate process is required to make R-Instat check that this package exists on start up. One of the lead developers will make this change after you have added the package.
+
+By default, R-Instat does not load each package into the R environment on start up. This prevents potential conflicts and reduces start up time. Instead, package names are referred to explicitly e.g. `dplyr::filter()`. In the rare case that you also need your package to be loaded on start up, you can include this in the `packs_to_load` variable defined in `instat\static\InstatObject\R\Rsetup.R`. You also need to include a comment in this section to explain why the package is required to be loaded on start up.
+
+# Translations
+By default, the R-Instat user interface displays English language text. The Options dialog allows the user to change to a different language. Currently, the user can select English, French or Portuguese. This section describes how to maintain or improve the current translations. It also describes how to add a new language (e.g. Russian).
+
+The R-Instat translation system consists of three main areas:
+
+## The CrowdIn translation system
+Please see [Translating R-Instat](https://github.com/africanmathsinitiative/R-Instat/wiki/Translating-R-Instat) for further details.
+
+## Text positioning
+Translated text may be longer than the original English text. This means that text is overwritten by (or overwrites) other user interface elements. Therefore, the user interface needs to be tested with the translations, and any positioning issues need to be resolved.
+TODO
+
+## Translation mechanism
+This is the mechanism, used by all languages, that facilitates the switching and display of the different translations.
+TODO
