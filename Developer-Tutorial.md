@@ -409,7 +409,7 @@ It is also important to clearly indicate which contributions come from AI.
 
 If a developer believes that an AI suggestion might be good but is unsure or does not understand it, it would be wise to seek the opinion of another developer. This encourages knowledge sharing and promotes learning.
 
-## Testing work done by other developers in Older Visual Studio Version 2019   
+## Testing work done by other developers in Older Version Visual Studio 2019   
  
 To get yourself set up to do the testing   
 1.	Open your visual Studio 2019  
