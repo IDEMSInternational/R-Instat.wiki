@@ -19,25 +19,25 @@ To setup for R-Instat development, you need the following on your laptop:
    
 |Figure 1: Installation|  
 |--------------------|  
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/vs_setup_bootstrapper_zMjRBAyFsd.png)|   
+|![](https://github.com/IDEMSInternational/R-Instat-Help/blob/master/wiki/vs_setup_bootstrapper_zMjRBAyFsd.png)|   
 6.	After all the files are downloaded, another dialog similar to the one below will pop up. Please check **.NET desktop development** and at the bottom select **Download then install** (the highlighted ones) and click install.  
   
 |Figure2: .NET Desktop Development|  
 |---------------------|    
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/setup_net.png)|    
+|![](https://github.com/IDEMSInternational/R-Instat-Help/blob/master/wiki/setup_net.png)|    
  
 7.	Create a GitHub account if you don’t have one already at https://github.com/  
   
-8. 	Log in to your GitHub account and create your own fork of the R-Instat project at: https://github.com/africanmathsinitiative/R-Instat by clicking the fork button on your top right and selecting your account.  
+8. 	Log in to your GitHub account and navigate to the R-Instat project at: https://github.com/IDEMSInternational/R-Instat  
 
 9. Create a local copy of the R-Instat project on your machine (Cloning). To Clone follow this procedure: -   
-a)	Open your remote repository from https://github.com/yourusername/R-Instat. You will see an interface similar to the one below.  
+a)	Open the repository from https://github.com/IDEMSInternational/R-Instat You will see an interface similar to the one below.  
 b)	Click on the green Clone or download button on the right. A small box appears below it.   
 c)	Copy the URL to your repository.   
 
 |Figure 3: Cloning|  
 |-----------------|  
-|![](https://github.com/africanmathsinitiative/R-Instat-Help/blob/master/wiki/clone.jpg)|  
+|![](https://github.com/IDEMSInternational/R-Instat-Help/blob/master/wiki/clone.jpg)|  
 
 10. From your start menu, open Visual Studio. You will find an interface like the one below. On the right side of the screen, click on **Clone a repository**. It will open a window as shown in below in Figure 5. Paste the link you copied from github to **Repository location**. Then Click **clone**. This will take some time.
 
