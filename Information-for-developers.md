@@ -35,13 +35,54 @@ Generally an R package should be added when:
 In some rare cases we may wish to include an R package which satisfies neither of these but would be useful for users to have access to e.g. in the script window or in a half-way dialog where the package is not already explicitly mentioned. However, this should be done with caution and consider the benefits of adding this package for a potentially limited use case vs the increased installation size and dependencies created for all users. Note that users can also install their own R packages (with online access) from within R-Instat. Hence it may not be necessary to include the package as a dependency if the use case is small and the potential users will be able to install the R package themselves.
 
 ## How to add a new R package
-To include a new R package add the package name to the file `instat\static\InstatObject\R\install_packages.R` in the variable `pkgs`. This defines the direct packages required in R-Instat. You do not need to include the dependencies of this package. This will be done automatically. Do not change any other part of this file.
+To include a new R package add the package name to the file `instat/static/InstatObject/R/r_packages.json` add a new element.
 
-Include this change as part of your pull request where the change is needed e.g. adding or editing a dialog. If the package is being added just for its datasets or other use, make a pull request with this change.
+``` 
+   {
+      "name": "[name of package]",
+      "installed_from": "[location installed from i.e. CRAN, GitHub]",
+      "type": "[type of install]",
+      "priority": [order when installed],
+      "install_dependencies": [true/false],
+      "force": [true/defaults to false if not included]
+    }
+```
+Examples
+Install from CRAN
+``` 
+   {
+      "name": "[name of package]",
+      "installed_from": "https://cloud.r-project.org",
+      "type": "win.binary",
+      "priority": 30,
+      "install_dependencies": true
+    }
+```
+Set priority as 30, as all CRAN packages get installed together. 
+Set install_dependencies as true to make sure packages is installed correctly.
+Install from CRAN archive
+``` 
+   {
+      "name": "[name of package]",
+      "installed_from": "https://cran.r-project.org/src/contrib/Archive/[package URL .tar.gz]",
+      "type": "source",
+      "priority": [40?],
+      "install_dependencies": true
+    }
+```
+Set installed_from as the URL of the package source from CRAN archive
+Set priority as below or above 30 depending on which packages need to be installed first
+Install from GitHub
+``` 
+   {
+      "name": "[name of package]",
+      "installed_from": "[Github repo]",
+      "type": "github",
+      "priority": [priority],
+      "install_dependencies": true
+    }
+```
 
-A separate process is required to make R-Instat check that this package exists on start up. One of the lead developers will make this change after you have added the package.
-
-By default, R-Instat does not load each package into the R environment on start up. This prevents potential conflicts and reduces start up time. Instead, package names are referred to explicitly e.g. `dplyr::filter()`. In the rare case that you also need your package to be loaded on start up, you can include this in the `packs_to_load` variable defined in `instat\static\InstatObject\R\Rsetup.R`. You also need to include a comment in this section to explain why the package is required to be loaded on start up.
 
 # Translations
 By default, the R-Instat user interface displays English language text. The Options dialog allows the user to change to a different language. Currently, the user can select English, French or Portuguese. This section describes how to maintain or improve the current translations. It also describes how to add a new language (e.g. Russian).
