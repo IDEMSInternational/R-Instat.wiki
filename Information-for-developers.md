@@ -47,8 +47,8 @@ To include a new R package add the package name to the file `instat/static/Insta
       "force": [true/defaults to false if not included]
     }
 ```
-Examples
-Install from CRAN
+### Examples
+**Install from CRAN**
 ``` 
    {
       "name": "[name of package]",
@@ -58,30 +58,33 @@ Install from CRAN
       "install_dependencies": true
     }
 ```
-Set priority as 30, as all CRAN packages get installed together. 
-Set install_dependencies as true to make sure packages is installed correctly.
-Install from CRAN archive
+* Set priority as 30, as all CRAN packages get installed together. 
+* Set install_dependencies as true to make sure packages is installed correctly.
+**Install from CRAN archive**
 ``` 
    {
       "name": "[name of package]",
       "installed_from": "https://cran.r-project.org/src/contrib/Archive/[package URL .tar.gz]",
       "type": "source",
       "priority": [40?],
-      "install_dependencies": true
+      "install_dependencies": [true/false]
     }
 ```
-Set installed_from as the URL of the package source from CRAN archive
-Set priority as below or above 30 depending on which packages need to be installed first
-Install from GitHub
+* Set installed_from as the URL of the package source from CRAN archive.
+* Set priority as below or above 30 depending on which packages need to be installed first.
+**Install from GitHub**
 ``` 
    {
       "name": "[name of package]",
       "installed_from": "[Github repo]",
       "type": "github",
       "priority": [priority],
-      "install_dependencies": true
+      "install_dependencies": [true/false]
+      "force": [true/false]
     }
 ```
+* Set installed_from as the Github repo. i.e. "IDEMSInternational/databook".
+* Set priority as below or above 30 depending on which packages need to be installed first.
 
 
 # Translations
